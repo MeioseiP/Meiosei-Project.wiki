@@ -13,3 +13,8 @@
 # Bijou Story
 # Chrysanthemum night
 # Other
+![20240830_075757](https://github.com/user-attachments/assets/ab49aaf3-7917-4ac2-89a1-f6307f4e403c)
+[Daichi](https://github.com/MeioseiP/meioseiproject/wiki/Daichi)
+
+![20240830_075822](https://github.com/user-attachments/assets/28db657c-2217-49e6-a413-c3d3bde5330c)
+[Kane](https://github.com/MeioseiP/meioseiproject/wiki/Kane)
