@@ -13,3 +13,5 @@
  Sells rather strange objects in his shop.
 
 ## Relationships:
+![20240830_075822](https://github.com/user-attachments/assets/d9be5c5d-12d9-4aff-bc25-6e07687abfe5)
+[Kane](https://github.com/MeioseiP/meioseiproject/wiki/Kane)
