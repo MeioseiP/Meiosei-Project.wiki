@@ -2,3 +2,11 @@
 # **_☆Welcome!☆_**
 
 # Meiosei Project is an indie project by an amateur artist MeioseiP. Please, enjoy!☆
+
+# About
+> Characters
+> Works
+> Guidelines
+> Links
+
+# Edit list
