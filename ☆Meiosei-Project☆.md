@@ -6,7 +6,7 @@
 ![1716307257062](https://github.com/user-attachments/assets/fd70c98b-e1a0-4cdf-a2d1-8ca41196fec1)
 
 # About
-* Characters
+* [Characters](https://github.com/MeioseiP/meioseiproject/wiki/Characters)
 * [Works](https://github.com/MeioseiP/meioseiproject/wiki/Works)
 * Inspiration
 * Guidelines
