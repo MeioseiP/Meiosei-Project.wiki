@@ -12,4 +12,4 @@
 #  Shannyao Anmei, despite being one of the oldest deities of Matanisiga, is not known for being mature. His chaotic and fun-seeking nature was a cause for many incidents in Matanisiga, including world destruction, flood, drought, genocide...
  However, not so long ago, one powerful deity ordered Shannyao to protect Matanisiga and watch over it under penalty of death, and since then the incidents have stopped...?
 
-# Relationships:
+## Relationships:
