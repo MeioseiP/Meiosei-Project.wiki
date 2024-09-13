@@ -9,3 +9,5 @@
  Goddess Fleur is known to be their leader.
 
 ## Relationships:
+![20240830_074120](https://github.com/user-attachments/assets/e23207a5-7c5b-4684-84a6-e5e221002089)
+[Hell Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Hell-Mimuh)
