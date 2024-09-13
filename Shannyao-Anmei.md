@@ -1,4 +1,4 @@
-![20240830_074401](https://github.com/user-attachments/assets/bdda3ef1-1d19-4912-a896-624b4b88da3b)
+![shannyaoanmei](https://github.com/user-attachments/assets/5b758541-ec59-4262-9136-3aa4fc306776)
 > Something interesting is about to happen!☆
 # Race: spirit/deity
 # Gender: male
