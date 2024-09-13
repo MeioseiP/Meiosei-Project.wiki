@@ -2,6 +2,7 @@
 > ...no, I won't give you a discount.
 
 ## Race: slug
+## Age: 26
 ## Gender: male
 ## Pronouns: he/him, they/them
 ## Favourite drink: freen tea
