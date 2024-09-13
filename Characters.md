@@ -7,6 +7,9 @@
 
 ![20240830_074120](https://github.com/user-attachments/assets/24d7f434-4546-462f-9760-fd8d0ea0f609)
 [Hell Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Hell-Mimuh)
+
+![20240830_074401](https://github.com/user-attachments/assets/dd74f278-4baa-4f12-aa4e-afd080eebe81)
+[Shannyao Anmei](https://github.com/MeioseiP/meioseiproject/wiki/Shannyao-Anmei)
 # Bijou Story
 # Chrysanthemum night
 # Other
