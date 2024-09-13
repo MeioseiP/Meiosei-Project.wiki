@@ -8,4 +8,4 @@
 
 ## Relationships:
 ![20240830_073855](https://github.com/user-attachments/assets/64d3b46f-e2b7-45cd-b507-1411fa4cbee5)
-https://github.com/MeioseiP/meioseiproject/wiki/Mimuh
+[Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Mimuh)
