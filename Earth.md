@@ -1,0 +1,21 @@
+![earth](https://github.com/user-attachments/assets/1c6136cf-fc61-4997-a08b-231e1f8049a2)
+> I feel sleepy...
+
+## Race: astral (planet-type)
+## Age: countless/adult
+## Gender: female
+## Pronouns: she/her
+## Favourite food: moss
+## Weapon of choice: pipe
+## Hobby: sleeping
+## Favourite animal: rabbits
+## Birthday: 22 april
+## Year of creation: 2022
+
+#  Earth is a lazy and chill astral, who takes everything easy. Maybe even "way too" easy, as she sleeps all day long and procrastinates a lot.
+She studies physics at college, but because of her laziness her grades are not high. Still, Earth is a nice girl, and she rarely ever gets angry and doesn't hold grudges for long.
+ 
+ Likes puns and has a weird obsession with moss.
+
+## Relationships:
+![20240830_075719](https://github.com/user-attachments/assets/c093e8d9-616e-43fb-9b45-746a7ebfdf5b)
