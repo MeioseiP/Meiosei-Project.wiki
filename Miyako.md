@@ -14,3 +14,5 @@
  Anyway, Miyako is a weird one. And also he is very lazy.
 
 ## Relationships:
+![20240830_070727](https://github.com/user-attachments/assets/af5709e4-e441-4e30-b84f-7111f2c1021e)
+[Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
