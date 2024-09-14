@@ -16,3 +16,9 @@
 ## Relationships:
 ![20240830_070130](https://github.com/user-attachments/assets/d969a7d1-d66b-4779-9923-e43fc2821783)
 [Miyako](https://github.com/MeioseiP/Meiosei-Project/wiki/Miyako)
+
+![20240830_075738](https://github.com/user-attachments/assets/67028b23-c7f7-48a9-a276-28e7031ad75e)
+[Jupiter](https://github.com/MeioseiP/Meiosei-Project/wiki/Jupiter)
+
+![20240830_075403](https://github.com/user-attachments/assets/fc5db044-ac39-45cd-8269-3ea8b25754e9)
+[Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
