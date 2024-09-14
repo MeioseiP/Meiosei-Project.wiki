@@ -12,8 +12,7 @@
 ## Birthday: 22 april
 ## Year of creation: 2022
 
-#  Earth is a lazy and chill astral, who takes everything easy. Maybe even "way too" easy, as she sleeps all day long and procrastinates a lot.
-She studies physics at college, but because of her laziness her grades are not high. Still, Earth is a nice girl, and she rarely ever gets angry and doesn't hold grudges for long.
+#  Earth is a lazy and chill astral, who takes everything easy. Maybe even "way too" easy, as she sleeps all day long and procrastinates a lot. She studies physics at college, but because of her laziness her grades are not high. Still, Earth is a nice girl, and she rarely ever gets angry and doesn't hold grudges for long.
  
  Likes puns and has a weird obsession with moss.
 
