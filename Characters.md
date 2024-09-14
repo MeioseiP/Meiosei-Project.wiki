@@ -2,6 +2,8 @@
 ![20240830_070130](https://github.com/user-attachments/assets/6c2c1d4c-a0af-40ad-beea-8f23fc072591)
 [Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
 
+![20240830_070727](https://github.com/user-attachments/assets/c9297db2-5aeb-4c41-9692-a3d9132baf1c)
+[Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
 
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
