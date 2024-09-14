@@ -11,4 +11,4 @@
 * [Inspirations](https://github.com/MeioseiP/Meiosei-Project/wiki/Inspirations)
 * [Guidelines](https://github.com/MeioseiP/Meiosei-Project/wiki/Guidelines)
 * [Links](https://github.com/MeioseiP/Meiosei-Project/wiki/Links)
-* [Edit history](https://github.com/MeioseiP/Meiosei-Project/wiki/Edit history)
+* [Edit history](https://github.com/MeioseiP/Meiosei-Project/wiki/Edit-history)
