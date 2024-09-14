@@ -27,6 +27,14 @@
 ![20240830_074401](https://github.com/user-attachments/assets/dd74f278-4baa-4f12-aa4e-afd080eebe81)
 [Shannyao Anmei](https://github.com/MeioseiP/meioseiproject/wiki/Shannyao-Anmei)
 # Bijou Story
+![20240830_075845](https://github.com/user-attachments/assets/ceb541a8-5a35-4db4-aba5-57ca05c0bf15)
+[Graphitee](https://github.com/MeioseiP/Meiosei-Project/wiki/Graphitee)
+
+![20240830_081610](https://github.com/user-attachments/assets/6191ccea-7d9c-4c67-9894-7cb06df4e7f3)
+[Gemmy](https://github.com/MeioseiP/Meiosei-Project/wiki/Gemmy)
+
+![20240830_075907](https://github.com/user-attachments/assets/aac129dd-f429-40b6-856c-72f6a47fbded)
+[Emerald](https://github.com/MeioseiP/Meiosei-Project/wiki/Emerald)
 # Chrysanthemum night
 # Other
 ![20240830_075757](https://github.com/user-attachments/assets/ab49aaf3-7917-4ac2-89a1-f6307f4e403c)
