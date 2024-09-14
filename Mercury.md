@@ -14,6 +14,7 @@
 
 ## Relationships:
 ![20240830_075738](https://github.com/user-attachments/assets/e0761c7f-5570-487c-a997-4053167c12c9)
+[Jupiter](https://github.com/MeioseiP/Meiosei-Project/wiki/Jupiter)
 
 ![20240830_070727](https://github.com/user-attachments/assets/37970f13-460b-4a10-b25c-9d0f9c70ceef)
 [Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
