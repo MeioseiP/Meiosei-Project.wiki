@@ -1,0 +1,17 @@
+![Solpstice portrait!!!♡♡♡](https://github.com/user-attachments/assets/43a8c74b-5f3d-46c7-8b74-06645cceedde)
+> Everything will be alright!☆
+
+## Race: astral (star-type)
+## Age: countless/adult
+## Gender: male
+## Pronouns: he/him, they/them
+## Favourite food: pancakes
+## Weapon of choice: Sun Staff
+## Favourite animal: quetzal bird
+## Year of creation: 2022
+
+#  A star astral, who is a ruler of the Solar System. Because of problematic actions of the previous star, who ruled of Solar Systems, other stars don't trust Solstice and treat him and his fellow astrals of the Solar System.
+ Still, Solstice is a kindhearted astral and he is friendly to others around him. He is, however, too innocent to be a ruler, but at least he is trying his best.
+
+## Relationships:
+
