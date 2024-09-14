@@ -14,4 +14,5 @@
  Still, Solstice is a kindhearted astral and he is friendly to others around him. He is, however, too innocent to be a ruler, but at least he is trying his best.
 
 ## Relationships:
+![20240830_070130](https://github.com/user-attachments/assets/d969a7d1-d66b-4779-9923-e43fc2821783)
 
