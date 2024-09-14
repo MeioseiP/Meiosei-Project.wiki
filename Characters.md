@@ -8,6 +8,12 @@
 ![20240830_075403](https://github.com/user-attachments/assets/993d09cd-4cdd-4772-beb6-00e72ccb405e)
 [Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
 
+![20240830_075656](https://github.com/user-attachments/assets/551f2454-5691-4477-a1f3-b77e53579295)
+[Earth](https://github.com/MeioseiP/Meiosei-Project/wiki/Earth)
+
+![20240830_075719](https://github.com/user-attachments/assets/d0566b25-bbfa-45d1-920e-70cd3d5363d8)
+[Mars](https://github.com/MeioseiP/Meiosei-Project/wiki/Mars)
+
 ![20240830_075738](https://github.com/user-attachments/assets/0797dd13-c417-4912-91c3-649f491305a2)
 [Jupiter](https://github.com/MeioseiP/Meiosei-Project/wiki/Jupiter)
 
