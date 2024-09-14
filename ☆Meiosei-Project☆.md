@@ -8,7 +8,7 @@
 # About
 * [Characters](https://github.com/MeioseiP/meioseiproject/wiki/Characters)
 * [Works](https://github.com/MeioseiP/meioseiproject/wiki/Works)
-* Inspiration
+* [Inspirations](https://github.com/MeioseiP/Meiosei-Project/wiki/Inspirations)
 * Guidelines
 * Links
 
