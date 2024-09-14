@@ -18,3 +18,4 @@
 
 ## Relationships:
 ![20240830_075719](https://github.com/user-attachments/assets/c093e8d9-616e-43fb-9b45-746a7ebfdf5b)
+[Mars](https://github.com/MeioseiP/Meiosei-Project/wiki/Mars)
