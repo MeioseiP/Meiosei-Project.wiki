@@ -1,6 +1,8 @@
 # Good Night, Little Star!
 ![20240830_070130](https://github.com/user-attachments/assets/6c2c1d4c-a0af-40ad-beea-8f23fc072591)
 [Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
+![20240830_070727](https://github.com/user-attachments/assets/2e3b56bf-b0f8-4296-b8ef-b65f31a2dcba)
+
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
 [Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Mimuh)
@@ -17,4 +19,4 @@
 [Daichi](https://github.com/MeioseiP/meioseiproject/wiki/Daichi)
 
 ![20240830_075822](https://github.com/user-attachments/assets/28db657c-2217-49e6-a413-c3d3bde5330c)
-[Kane](https://github.com/MeioseiP/meioseiproject/wiki/Kane)
+[Kane](https://github.com/MeioseiP/meioseiproject/wiki/Kane)[Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
