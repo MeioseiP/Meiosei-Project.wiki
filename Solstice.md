@@ -15,4 +15,4 @@
 
 ## Relationships:
 ![20240830_070130](https://github.com/user-attachments/assets/d969a7d1-d66b-4779-9923-e43fc2821783)
-
+[Miyako](https://github.com/MeioseiP/Meiosei-Project/wiki/Miyako)
