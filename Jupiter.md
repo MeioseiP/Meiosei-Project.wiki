@@ -7,7 +7,7 @@
 ## Pronouns: he/him, they/them
 ## Favourite food: starfruit pie
 ## Weapon of choice: Solar Scroll
-## Hobby: doing household choirs
+## Hobby: doing housework
 ## Year of creation: 2022
 
 #  The oldest astral of the Solar System. Jupiter is very polite and friendly to others, though he may be too much of a softie, to the point of acting like a people-pleaser. Jupiter's duty is to protect Solar System's barrier from the System's enemy astrals, but, he often lets his guard down and bakes pies and drinks tea with his friends and family all day long.
