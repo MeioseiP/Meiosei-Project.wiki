@@ -1,5 +1,8 @@
 # 2024
 ***
+![20220628_220319](https://github.com/user-attachments/assets/465fcdeb-cfa0-49db-aa9b-c9d7f8b3ef1c)
+(One of oldest drawings of Miyako... I made it in June 2022! He looks like Niko from OneShot in this one...)
+***
 ![20230401_122221](https://github.com/user-attachments/assets/71d65cc3-7139-422c-8c47-a02498ad2251)
 (Drawing of my ocs Miyako and Solstice from 2023 www)
 
