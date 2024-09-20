@@ -1,5 +1,14 @@
 ### And here you can view my artworks...
+
+***
+
 [OC art](https://github.com/MeioseiP/Meiosei-Project/wiki/OC-art)
+***
+
 [Fanart](https://github.com/MeioseiP/Meiosei-Project/wiki/Fanart)
+***
+
 [Doodles](https://github.com/MeioseiP/Meiosei-Project/wiki/Doodles)
+***
+
 [Pixel art](https://github.com/MeioseiP/Meiosei-Project/wiki/Pixel-art)
