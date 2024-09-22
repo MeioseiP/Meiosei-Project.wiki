@@ -1,5 +1,8 @@
 # 2024
 ***
+![where's your head at](https://github.com/user-attachments/assets/4653b32c-f533-4b43-a4f0-abdae351f6eb)
+(22.09.2024)
+***
 ![20220628_220319](https://github.com/user-attachments/assets/465fcdeb-cfa0-49db-aa9b-c9d7f8b3ef1c)
 (20.09.2024)(One of oldest drawings of Miyako... I made it in June 2022! He looks like Niko from OneShot in this one, hihi)
 ***
