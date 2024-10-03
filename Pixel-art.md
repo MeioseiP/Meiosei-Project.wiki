@@ -1,5 +1,8 @@
 # 2024
 ***
+![gemmythegem](https://github.com/user-attachments/assets/25509389-23b1-44d2-bcbb-f39511aab796)
+(03.10.2024)(Pixel brush test in Ibis Paint X! Weirdly enough, I don't remember when exactly I have created Gemmy and for what reason, but I got used to him, so.)
+***
 ![where's your head at](https://github.com/user-attachments/assets/4653b32c-f533-4b43-a4f0-abdae351f6eb)
 (22.09.2024)
 ***
