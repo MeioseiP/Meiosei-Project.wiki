@@ -1,2 +1,4 @@
 # 2024
 ***
+![Nebulamancers☆Natsuki](https://github.com/user-attachments/assets/e7cc89a3-ef9c-48e2-8dab-49e949ff3ed1)
+(10.10.2024)(Nebulamancers has been a big source of inspiration for me for the last 2 years. Even though, the project got cancelled, I hope that "The Solar Emissary" will come out one day (it has such great potential). I realise, that my artstyle and characters do look similar to Pyohato's, but I am working on it...😓)
