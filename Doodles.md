@@ -1,5 +1,11 @@
 # 2024
 ***
+![20240106_004017](https://github.com/user-attachments/assets/a9f0cb4d-4000-49bb-82b2-bbe7eb439c96)
+(20.10.2024) (☆The precious stones☆ A drawing that I made this january (old). I will add portraits to Ruby, Almaz and Sapphire in the future updates.)
+***
+![20240811_203001](https://github.com/user-attachments/assets/62069d16-1e21-42fa-8d70-94b749eee164)
+(20.10.2024) (I was feeling motivated, so I drew my new original character Iris! I decided to add some blood for fun, but it looks more like ketchup in here and I got lost in my own lineart...)
+***
 ![20241020_185832](https://github.com/user-attachments/assets/3232fd44-dbe2-40b7-86c3-080f76cc9838)
 ![20241017_204758](https://github.com/user-attachments/assets/28d0d899-4952-4d33-97a3-1e5dc2514fd8)
 (20.10.2024) (A footage of me trying to make an UTAU voicebank. I was struggling with adding a description and an image to my vb, but I managed! I am planning on releasing my voicebank later this year, but I must admit, it may be glitchy and may need some extra otoing.)
