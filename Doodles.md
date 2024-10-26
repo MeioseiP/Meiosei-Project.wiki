@@ -1,5 +1,8 @@
 # 2024
 ***
+![rabbit](https://github.com/user-attachments/assets/36ada33d-4f6d-4ca9-897f-3719e113f158)
+(26.10.2024) (A moon rabbit!☆ Drew it as a vent, but now I forgot, what I was sad about.)
+***
 ![20240106_004017](https://github.com/user-attachments/assets/a9f0cb4d-4000-49bb-82b2-bbe7eb439c96)
 (20.10.2024) (☆The precious stones☆ A drawing that I made this january (old). I will add portraits to Ruby, Almaz and Sapphire in the future updates.)
 ***
