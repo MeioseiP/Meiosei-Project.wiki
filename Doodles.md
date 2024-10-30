@@ -1,7 +1,7 @@
 # 2024
 ***
 ![have a nice day](https://github.com/user-attachments/assets/e1096108-774f-415c-8114-d42eac7f34e8)
-(30.10.2024) (😐)
+(30.10.2024) (😐) (https://youtu.be/kdWiQbvAgMY?si=MIyffFByHIxjIGOO)
 ***
 ![rabbit](https://github.com/user-attachments/assets/36ada33d-4f6d-4ca9-897f-3719e113f158)
 (26.10.2024) (A moon rabbit!☆ Drew it as a vent, but now I forgot, what I was sad about.)
