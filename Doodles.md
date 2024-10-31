@@ -1,5 +1,8 @@
 # 2024
 ***
+!(https://github.com/user-attachments/assets/652fbf50-5546-4126-95e2-7c2a87fad437)
+(31.10.2024) (Happy Halloween!🎃🦇 I thought that V2 update will be ready by the end of october, but I have one more unfinished character portrait... Still, V2 update is coming soon! Stay tuned.🌟)
+***
 ![have a nice day](https://github.com/user-attachments/assets/e1096108-774f-415c-8114-d42eac7f34e8)
 (30.10.2024) (😐) (https://youtu.be/kdWiQbvAgMY?si=MIyffFByHIxjIGOO)
 ***
