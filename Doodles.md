@@ -1,6 +1,6 @@
 # 2024
 ***
-!(https://github.com/user-attachments/assets/652fbf50-5546-4126-95e2-7c2a87fad437)
+![Spooky scary☆](https://github.com/user-attachments/assets/65a06480-8f7f-4103-8683-911029039ade)
 (31.10.2024) (Happy Halloween!🎃🦇 I thought that V2 update will be ready by the end of october, but I have one more unfinished character portrait... Still, V2 update is coming soon! Stay tuned.🌟)
 ***
 ![have a nice day](https://github.com/user-attachments/assets/e1096108-774f-415c-8114-d42eac7f34e8)
