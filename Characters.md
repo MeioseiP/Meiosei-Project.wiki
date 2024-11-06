@@ -1,6 +1,6 @@
 # Good Night, Little Star!
 ![20240830_070130](https://github.com/user-attachments/assets/6c2c1d4c-a0af-40ad-beea-8f23fc072591)
-[Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
+(#1)[Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
 
 ![20240830_070727](https://github.com/user-attachments/assets/c9297db2-5aeb-4c41-9692-a3d9132baf1c)
 [Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
