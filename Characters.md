@@ -139,45 +139,49 @@
 
 (#66) [Nanaya](https://github.com/MeioseiP/meioseiproject/wiki/Nanaya)
 
-(#67) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
+(#67) [Beirut](https://github.com/MeioseiP/meioseiproject/wiki/Beirut)
 
-(#68) [Betelgeuse](https://github.com/MeioseiP/meioseiproject/wiki/Betelgeuse)
+(#68) [Cancri A.E.](https://github.com/MeioseiP/meioseiproject/wiki/Cancri-A.E.)
 
-(#69) [CoRoT-7A](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A)
+(#69) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
 
-(#70) [CoRoT-7B](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B)
+(#70) [Betelgeuse](https://github.com/MeioseiP/meioseiproject/wiki/Betelgeuse)
 
-(#71) [CoRoT-7b](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b)
+(#71) [CoRoT-7A](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A)
 
-(#72) [CoRoT-7c](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c)
+(#72) [CoRoT-7B](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B)
 
-(#73) [CoRoT-7d](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d)
+(#73) [CoRoT-7b](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b)
 
-(#74) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A (Ananse))
+(#74) [CoRoT-7c](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c)
 
-(#75) [TRAPPIST-1b (Baawamnde)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1b (Baawamnde))
+(#75) [CoRoT-7d](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d)
 
-(#76) [TRAPPIST-1c (Chiwara)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1c (Chiwara))
+(#76) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A (Ananse))
 
-(#77) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+(#77) [TRAPPIST-1b (Baawamnde)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1b (Baawamnde))
 
-(#78) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+(#78) [TRAPPIST-1c (Chiwara)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1c (Chiwara))
 
-(#79) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+(#79) [TRAPPIST-1d (Ditaolane)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1d (Ditaolane))
 
-(#80) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+(#80) [TRAPPIST-1e (Ekwensu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1e (Ekwensu))
 
+(#81) [TRAPPIST-1f (Foroforondu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1f (Foroforondu))
 
+(#82) [TRAPPIST-1g (Gleti)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1g (Gleti))
 
+(#83) [TRAPPIST-1h (Hammadi)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A (Hammadi))
 
+(#84) [Methuselah](https://github.com/MeioseiP/meioseiproject/wiki/Methuselah)
 
+(#85) [Endovelicus](https://github.com/MeioseiP/meioseiproject/wiki/Endovelicus)
 
+(#86) [Kepler-452b (Terra)](https://github.com/MeioseiP/meioseiproject/wiki/Kepler 452-b (Terra))
 
+(#87) [Qingluan](https://github.com/MeioseiP/meioseiproject/wiki/Qingluan)
 
-
-
-
-
+(#88) [Shin'en](https://github.com/MeioseiP/meioseiproject/wiki/Shin'en)
 
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
