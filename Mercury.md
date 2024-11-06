@@ -18,3 +18,9 @@
 
 ![20240830_070727](https://github.com/user-attachments/assets/37970f13-460b-4a10-b25c-9d0f9c70ceef)
 [Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
+
+![20240830_075719](https://github.com/user-attachments/assets/c136d82d-e60c-4887-8b89-de816fda397b)
+[Mars](https://github.com/MeioseiP/meioseiproject/wiki/Mars)
+
+![20240918_130038](https://github.com/user-attachments/assets/69227b8e-2a2c-4f76-8d3b-7cac03dbc61c)
+[Venus](https://github.com/MeioseiP/meioseiproject/wiki/Venus)
