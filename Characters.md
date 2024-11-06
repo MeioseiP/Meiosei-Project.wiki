@@ -3,19 +3,19 @@
 (#1) [Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
 
 ![20240830_070727](https://github.com/user-attachments/assets/c9297db2-5aeb-4c41-9692-a3d9132baf1c)
-[Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
+(#2) [Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
 
 ![20240830_075403](https://github.com/user-attachments/assets/993d09cd-4cdd-4772-beb6-00e72ccb405e)
-[Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
+(#3) [Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
 
 ![20240830_075656](https://github.com/user-attachments/assets/551f2454-5691-4477-a1f3-b77e53579295)
-[Earth](https://github.com/MeioseiP/Meiosei-Project/wiki/Earth)
+(#4) [Earth](https://github.com/MeioseiP/Meiosei-Project/wiki/Earth)
 
 ![20240830_075719](https://github.com/user-attachments/assets/d0566b25-bbfa-45d1-920e-70cd3d5363d8)
-[Mars](https://github.com/MeioseiP/Meiosei-Project/wiki/Mars)
+(#5) [Mars](https://github.com/MeioseiP/Meiosei-Project/wiki/Mars)
 
 ![20240830_075738](https://github.com/user-attachments/assets/0797dd13-c417-4912-91c3-649f491305a2)
-[Jupiter](https://github.com/MeioseiP/Meiosei-Project/wiki/Jupiter)
+(#6) [Jupiter](https://github.com/MeioseiP/Meiosei-Project/wiki/Jupiter)
 
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
