@@ -185,13 +185,70 @@
 
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
-[Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Mimuh)
+(#89) [Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Mimuh)
 
 ![20240830_074120](https://github.com/user-attachments/assets/24d7f434-4546-462f-9760-fd8d0ea0f609)
-[Hell Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Hell-Mimuh)
+(#90) [Hell Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Hell-Mimuh)
 
 ![20240830_074401](https://github.com/user-attachments/assets/dd74f278-4baa-4f12-aa4e-afd080eebe81)
-[Shannyao Anmei](https://github.com/MeioseiP/meioseiproject/wiki/Shannyao-Anmei)
+(#91) [Shannyao Anmei](https://github.com/MeioseiP/meioseiproject/wiki/Shannyao-Anmei)
+
+(#92) [Killer](https://github.com/MeioseiP/meioseiproject/wiki/Killer)
+
+(#93) ???
+
+(#94) ???
+
+(#95) ???
+
+(#96) ???
+
+(#97) ???
+
+(#98) ???
+
+(#99) [Talayah](https://github.com/MeioseiP/meioseiproject/wiki/Talayah)
+
+(#100) ???
+
+(#101) [Marihuel](https://github.com/MeioseiP/meioseiproject/wiki/Marihuel)
+
+(#102) [Laelia](https://github.com/MeioseiP/meioseiproject/wiki/Laelia)
+
+(#103) [Alheli](https://github.com/MeioseiP/meioseiproject/wiki/Alheli)
+
+(#104) [Kernel d'Oro](https://github.com/MeioseiP/meioseiproject/wiki/Kernel-d'Oro)
+
+(#105) [Aalto](https://github.com/MeioseiP/meioseiproject/wiki/Aalto)
+
+(#106) [Chantara](https://github.com/MeioseiP/meioseiproject/wiki/Chantara)
+
+(#107) [Ammu](https://github.com/MeioseiP/meioseiproject/wiki/Ammu)
+
+(#108) [Amabuye Yagaciro](https://github.com/MeioseiP/meioseiproject/wiki/Amabuye-Yagaciro)
+
+(#109) [Edari Mantragatte](https://github.com/MeioseiP/meioseiproject/wiki/Edari-Mantragatte)
+
+(#110) [Hakuji](https://github.com/MeioseiP/meioseiproject/wiki/Hakuji)
+
+(#111) [Yami](https://github.com/MeioseiP/meioseiproject/wiki/Yami)
+
+(#112) [Fukou no Inu](https://github.com/MeioseiP/meioseiproject/wiki/Fukou-no-Inu)
+
+(#113) [Fleur de Morte](https://github.com/MeioseiP/meioseiproject/wiki/Fleur-de-Morte)
+
+(#114) ???
+
+(#115) ???
+
+(#116) ???
+
+(#117) [Laduru Rogaya](https://github.com/MeioseiP/meioseiproject/wiki/Laduru-Rogaya)
+
+(#118) ???
+
+(#119) ???
+
 # Bijou Story
 ![20240830_075845](https://github.com/user-attachments/assets/ceb541a8-5a35-4db4-aba5-57ca05c0bf15)
 [Graphitee](https://github.com/MeioseiP/Meiosei-Project/wiki/Graphitee)
