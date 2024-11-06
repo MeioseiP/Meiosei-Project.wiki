@@ -335,6 +335,41 @@
 
 # Chrysanthemum night
 
+(#160) [Fumiyo Kikuji](https://github.com/MeioseiP/meioseiproject/wiki/Fumiyo-Kikuji)
+
+(#161) [Gomi Terado](https://github.com/MeioseiP/meioseiproject/wiki/Gomi-Terado)
+
+(#162) [Momotaro](https://github.com/MeioseiP/meioseiproject/wiki/Momotaro)
+
+(#163) [Kimiko Amamiya](https://github.com/MeioseiP/meioseiproject/wiki/Kimiko-Amamiya)
+
+(#164) [Chul Byun](https://github.com/MeioseiP/meioseiproject/wiki/Chul-Byun)
+
+(#165) [Pumpkin](https://github.com/MeioseiP/meioseiproject/wiki/Pumpkin)
+
+(#166) [Jenny](https://github.com/MeioseiP/meioseiproject/wiki/Jenny)
+
+(#167) [Doufu Ru](https://github.com/MeioseiP/meioseiproject/wiki/Doufu-Ru)
+
+(#168) [Jun Guang](https://github.com/MeioseiP/meioseiproject/wiki/Jun-Guang)
+
+(#169) [Kiki](https://github.com/MeioseiP/meioseiproject/wiki/Kiki)
+
+(#170) [Tsukuyomi](https://github.com/MeioseiP/meioseiproject/wiki/Tsukuyomi)
+
+(#171) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+
+
+
+
+
+
+
+
+
+
+
+
 # Other
 ![20240830_075757](https://github.com/user-attachments/assets/ab49aaf3-7917-4ac2-89a1-f6307f4e403c)
 [Daichi](https://github.com/MeioseiP/meioseiproject/wiki/Daichi)
