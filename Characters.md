@@ -197,7 +197,7 @@
 ![20240830_074120](https://github.com/user-attachments/assets/24d7f434-4546-462f-9760-fd8d0ea0f609)
 (#91) [Hell Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Hell-Mimuh)
 
-![20240830_074401](https://github.com/user-attachments/assets/dd74f278-4baa-4f12-aa4e-afd080eebe81)
+![20241005_181338](https://github.com/user-attachments/assets/d12e60fb-5485-4651-a2c9-b82958395fe4)
 (#92) [Shannyao Anmei](https://github.com/MeioseiP/meioseiproject/wiki/Shannyao-Anmei)
 
 (#93) [Killer](https://github.com/MeioseiP/meioseiproject/wiki/Killer)
