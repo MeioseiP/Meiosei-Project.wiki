@@ -155,6 +155,28 @@
 
 (#74) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A (Ananse))
 
+(#75) [TRAPPIST-1b (Baawamnde)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1b (Baawamnde))
+
+(#76) [TRAPPIST-1c (Chiwara)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1c (Chiwara))
+
+(#77) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+
+(#78) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+
+(#79) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+
+(#80) [](https://github.com/MeioseiP/meioseiproject/wiki/)
+
+
+
+
+
+
+
+
+
+
+
 
 
 # Tanoku
