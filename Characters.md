@@ -251,13 +251,57 @@
 
 # Bijou Story
 ![20240830_075845](https://github.com/user-attachments/assets/ceb541a8-5a35-4db4-aba5-57ca05c0bf15)
-[Graphitee](https://github.com/MeioseiP/Meiosei-Project/wiki/Graphitee)
+(#120) [Graphitee](https://github.com/MeioseiP/Meiosei-Project/wiki/Graphitee)
 
 ![20240830_081610](https://github.com/user-attachments/assets/6191ccea-7d9c-4c67-9894-7cb06df4e7f3)
-[Gemmy](https://github.com/MeioseiP/Meiosei-Project/wiki/Gemmy)
+(#121) [Gemmy](https://github.com/MeioseiP/Meiosei-Project/wiki/Gemmy)
 
 ![20240830_075907](https://github.com/user-attachments/assets/aac129dd-f429-40b6-856c-72f6a47fbded)
-[Emerald](https://github.com/MeioseiP/Meiosei-Project/wiki/Emerald)
+(#122) [Emerald](https://github.com/MeioseiP/Meiosei-Project/wiki/Emerald)
+
+(#123) [Almaz](https://github.com/MeioseiP/meioseiproject/wiki/Almaz)
+
+(#124) [Ruby](https://github.com/MeioseiP/meioseiproject/wiki/Ruby)
+
+(#125) [Sapphire](https://github.com/MeioseiP/meioseiproject/wiki/Sapphire)
+
+(#126) [Padparadscha](https://github.com/MeioseiP/meioseiproject/wiki/Padparadscha)
+
+(#127) [Dolomite](https://github.com/MeioseiP/meioseiproject/wiki/Dolomite)
+
+(#128) [Salt](https://github.com/MeioseiP/meioseiproject/wiki/Salt)
+
+(#129) ???
+
+(#130) [Citrine](https://github.com/MeioseiP/meioseiproject/wiki/Citrine)
+
+(#131) [Detective Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Detective-Topaz)
+
+(#132) [Onyx](https://github.com/MeioseiP/meioseiproject/wiki/Onyx)
+
+(#133) [Sardonyx](https://github.com/MeioseiP/meioseiproject/wiki/Sardonyx)
+
+(#134) [Spinel](https://github.com/MeioseiP/meioseiproject/wiki/Spinel)
+
+(#135) [Benitoite](https://github.com/MeioseiP/meioseiproject/wiki/Benitoite)
+
+(#136) [Amethyst](https://github.com/MeioseiP/meioseiproject/wiki/Amethyst)
+
+(#137) [Lapis Lazuli](https://github.com/MeioseiP/meioseiproject/wiki/Lapis-Lazuli)
+
+(#138) [Corallie and Corallo](https://github.com/MeioseiP/meioseiproject/wiki/Corallie-and-Corallo)
+
+(#139) [Pebble](https://github.com/MeioseiP/meioseiproject/wiki/Pebble)
+
+(#140) [Jasper](https://github.com/MeioseiP/meioseiproject/wiki/Jasper)
+
+(#141) [Aquamarine](https://github.com/MeioseiP/meioseiproject/wiki/Aquamarine)
+
+
+
+
+
+
 # Chrysanthemum night
 # Other
 ![20240830_075757](https://github.com/user-attachments/assets/ab49aaf3-7917-4ac2-89a1-f6307f4e403c)
