@@ -19,6 +19,26 @@
 ![20240830_075738](https://github.com/user-attachments/assets/0797dd13-c417-4912-91c3-649f491305a2)
 (#7) [Jupiter](https://github.com/MeioseiP/Meiosei-Project/wiki/Jupiter)
 
+(#8) [Saturn](https://github.com/MeioseiP/meioseiproject/wiki/Saturn)
+
+(#9) [Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
+
+(#10) [Neptune](https://github.com/MeioseiP/meioseiproject/wiki/Neptune)
+
+(#11) [Pluto](https://github.com/MeioseiP/meioseiproject/wiki/Pluto)
+
+(#12) [Makemake](https://github.com/MeioseiP/meioseiproject/wiki/Makemake)
+
+(#13) [Eris](https://github.com/MeioseiP/meioseiproject/wiki/Eris)
+
+(#14) [Orcus](https://github.com/MeioseiP/meioseiproject/wiki/Orcus)
+
+(#15) [Sedna](https://github.com/MeioseiP/meioseiproject/wiki/Sedna)
+
+(#16) [Farfarout](https://github.com/MeioseiP/meioseiproject/wiki/Farfarout)
+
+(#17) [Phobos and Deimos](https://github.com/MeioseiP/meioseiproject/wiki/Phobos-and-Deimos)
+
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
 [Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Mimuh)
