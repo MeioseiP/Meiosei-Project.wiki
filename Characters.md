@@ -177,7 +177,7 @@
 
 (#85) [Endovelicus](https://github.com/MeioseiP/meioseiproject/wiki/Endovelicus)
 
-(#86) [Kepler-452b (Terra)](https://github.com/MeioseiP/meioseiproject/wiki/Kepler 452-b (Terra))
+(#86) [Kepler-452b (Terra)](https://github.com/MeioseiP/meioseiproject/wiki/Kepler-452-b (Terra))
 
 (#87) [Qingluan](https://github.com/MeioseiP/meioseiproject/wiki/Qingluan)
 
