@@ -13,3 +13,5 @@
  However, not so long ago, one powerful deity ordered Shannyao to protect Matanisiga and watch over it under penalty of death, and since then the incidents have stopped...?
 
 ## Relationships:
+
+[Killer](https://github.com/MeioseiP/meioseiproject/wiki/Killer)
