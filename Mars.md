@@ -20,3 +20,9 @@
 
 ![20240830_075403](https://github.com/user-attachments/assets/1fa224d9-7bb7-49d5-b9fb-9a34085dfaed)
 [Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
+
+![20240918_130038](https://github.com/user-attachments/assets/ee8f4c54-566e-4055-bc41-c029434e3e32)
+[Venus](https://github.com/MeioseiP/meioseiproject/wiki/Venus)
+
+![20240925_195737](https://github.com/user-attachments/assets/efa4d809-e2cf-469f-b54c-fdfbc269341d)
+[Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
