@@ -1,0 +1,1 @@
+(06.11.2024) Fixed one character's bio, that's all. Soon... 😈
