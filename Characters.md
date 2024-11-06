@@ -10,6 +10,7 @@
 ![20240830_075403](https://github.com/user-attachments/assets/993d09cd-4cdd-4772-beb6-00e72ccb405e)
 (#3) [Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
 
+![20240918_130038](https://github.com/user-attachments/assets/f91df05f-eb16-4deb-b89f-432bc985613c)
 (#4) [Venus](https://github.com./MeioseiP/Meiosei-Project/wiki/Venus)
 
 ![20240830_075656](https://github.com/user-attachments/assets/551f2454-5691-4477-a1f3-b77e53579295)
@@ -21,12 +22,16 @@
 ![20240830_075738](https://github.com/user-attachments/assets/0797dd13-c417-4912-91c3-649f491305a2)
 (#7) [Jupiter](https://github.com/MeioseiP/Meiosei-Project/wiki/Jupiter)
 
+![20241106_122244](https://github.com/user-attachments/assets/8d8ca880-cc6a-48d2-8f48-2525b5375a7e)
 (#8) [Saturn](https://github.com/MeioseiP/meioseiproject/wiki/Saturn)
 
+![20240925_195737](https://github.com/user-attachments/assets/66e7e7e6-aee1-4632-b883-b0880f3bfb30)
 (#9) [Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
 
+![20241004_163247](https://github.com/user-attachments/assets/ab8ee95d-44cb-403b-a0d1-7953752d3b0c)
 (#10) [Neptune](https://github.com/MeioseiP/meioseiproject/wiki/Neptune)
 
+![20241030_110445](https://github.com/user-attachments/assets/6f1b5c60-4d9b-4f46-b79f-a3ec36195d96)
 (#11) [Pluto](https://github.com/MeioseiP/meioseiproject/wiki/Pluto)
 
 (#12) [Makemake](https://github.com/MeioseiP/meioseiproject/wiki/Makemake)
@@ -353,6 +358,7 @@
 
 (#168) [Doufu Ru](https://github.com/MeioseiP/meioseiproject/wiki/Doufu-Ru)
 
+![20241106_121311](https://github.com/user-attachments/assets/1d5de261-a255-41fd-a819-fd4c256f4c77)
 (#169) [Jun Guang](https://github.com/MeioseiP/meioseiproject/wiki/Jun-Guang)
 
 (#170) [Kiki](https://github.com/MeioseiP/meioseiproject/wiki/Kiki)
