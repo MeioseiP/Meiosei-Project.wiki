@@ -275,34 +275,66 @@
 
 (#130) [Citrine](https://github.com/MeioseiP/meioseiproject/wiki/Citrine)
 
-(#131) [Detective Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Detective-Topaz)
+(#131) ???
 
-(#132) [Onyx](https://github.com/MeioseiP/meioseiproject/wiki/Onyx)
+(#132) [Detective Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Detective-Topaz)
 
-(#133) [Sardonyx](https://github.com/MeioseiP/meioseiproject/wiki/Sardonyx)
+(#133) [Onyx](https://github.com/MeioseiP/meioseiproject/wiki/Onyx)
 
-(#134) [Spinel](https://github.com/MeioseiP/meioseiproject/wiki/Spinel)
+(#134) [Sardonyx](https://github.com/MeioseiP/meioseiproject/wiki/Sardonyx)
 
-(#135) [Benitoite](https://github.com/MeioseiP/meioseiproject/wiki/Benitoite)
+(#135) [Spinel](https://github.com/MeioseiP/meioseiproject/wiki/Spinel)
 
-(#136) [Amethyst](https://github.com/MeioseiP/meioseiproject/wiki/Amethyst)
+(#136) [Benitoite](https://github.com/MeioseiP/meioseiproject/wiki/Benitoite)
 
-(#137) [Lapis Lazuli](https://github.com/MeioseiP/meioseiproject/wiki/Lapis-Lazuli)
+(#137) [Amethyst](https://github.com/MeioseiP/meioseiproject/wiki/Amethyst)
 
-(#138) [Corallie and Corallo](https://github.com/MeioseiP/meioseiproject/wiki/Corallie-and-Corallo)
+(#138) ???
 
-(#139) [Pebble](https://github.com/MeioseiP/meioseiproject/wiki/Pebble)
+(#139) [Corallie and Corallo](https://github.com/MeioseiP/meioseiproject/wiki/Corallie-and-Corallo)
 
-(#140) [Jasper](https://github.com/MeioseiP/meioseiproject/wiki/Jasper)
+(#140) [Pebble](https://github.com/MeioseiP/meioseiproject/wiki/Pebble)
 
-(#141) [Aquamarine](https://github.com/MeioseiP/meioseiproject/wiki/Aquamarine)
+(#141) [Jasper](https://github.com/MeioseiP/meioseiproject/wiki/Jasper)
 
+(#142) [Aquamarine](https://github.com/MeioseiP/meioseiproject/wiki/Aquamarine)
 
+(#143) [Amber](https://github.com/MeioseiP/meioseiproject/wiki/Amber)
 
+(#144) ???
 
+(#145) [Milky Quartz](https://github.com/MeioseiP/meioseiproject/wiki/Milky-Quartz)
 
+(#146) [Black Agate](https://github.com/MeioseiP/meioseiproject/wiki/Black-Agate)
+
+(#147) ???
+
+(#148) [Yellow Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Yellow-Topaz)
+
+(#149) [Iolite](https://github.com/MeioseiP/meioseiproject/wiki/Iolite)
+
+(#150) [Star Ruby](https://github.com/MeioseiP/meioseiproject/wiki/Star-Ruby)
+
+(#151) [Black Kyanite](https://github.com/MeioseiP/meioseiproject/wiki/Black-Kyanite)
+
+(#152) [Sinter Chalcedony](https://github.com/MeioseiP/meioseiproject/wiki/Sinter-Chalcedony)
+
+(#153) ???
+
+(#154) [Azurite](https://github.com/MeioseiP/meioseiproject/wiki/Azurite)
+
+(#155) [Azurite 2](https://github.com/MeioseiP/meioseiproject/wiki/Azurite-2)
+
+(#156) [Bixbite](https://github.com/MeioseiP/meioseiproject/wiki/Bixbite)
+
+(#157) ???
+
+(#158) ???
+
+(#159) ???
 
 # Chrysanthemum night
+
 # Other
 ![20240830_075757](https://github.com/user-attachments/assets/ab49aaf3-7917-4ac2-89a1-f6307f4e403c)
 [Daichi](https://github.com/MeioseiP/meioseiproject/wiki/Daichi)
