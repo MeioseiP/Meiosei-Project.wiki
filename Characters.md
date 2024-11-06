@@ -367,7 +367,7 @@
 
 (#175) [Yoshiki Onizuka](https://github.com/MeioseiP/meioseiproject/wiki/Yoshiki-Onizuka)
 
-(#176) [Daisuke Ishigaki](https://github.com/MeioseiP/meioseiproject/wiki/Daisuke Ishigaki)
+(#176) [Daisuke Ishigaki](https://github.com/MeioseiP/meioseiproject/wiki/Daisuke-Ishigaki)
 
 (#177) [Misato Kikuji](https://github.com/MeioseiP/meioseiproject/wiki/Misato-Kikuji)
 
