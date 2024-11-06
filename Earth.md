@@ -19,3 +19,7 @@
 ## Relationships:
 ![20240830_075719](https://github.com/user-attachments/assets/c093e8d9-616e-43fb-9b45-746a7ebfdf5b)
 [Mars](https://github.com/MeioseiP/Meiosei-Project/wiki/Mars)
+![20240918_130038](https://github.com/user-attachments/assets/b3f692a6-db8a-4885-b4cc-f70de0548d0d)
+[Venus](https://github.com/MeioseiP/meioseiproject/wiki/Venus)
+![20240925_195737](https://github.com/user-attachments/assets/2ee06653-f3ca-4572-9f8f-34ddb7db9902)
+[Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
