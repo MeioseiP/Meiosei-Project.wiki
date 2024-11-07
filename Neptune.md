@@ -8,7 +8,7 @@
 ## Favourite food: ???
 ## Weapon of choice: Astral Staff
 ## Hobby: channeling spirits?
-## Birthday: 
+## Birthday: 23 september
 ## Year of creation: 2022
 
 #   Neptune is a mysterous shaman, that lives near the outskirts of Solar System. Somehow, despite being polite, Neptune is feared by others so much, that there are rumors that the shaman planet ate astrals' flesh! They rarely talk to other astrals and spend their days doing cryptic rituals. So, if you need to talk with spirits, ask Neptune! ...if you are not afraid.
