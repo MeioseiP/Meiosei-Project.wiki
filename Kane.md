@@ -5,7 +5,8 @@
 ## Gender: male
 ## Pronouns: he/him
 ## Favourite drink: vodka
-## Weapon of choice: daggers
+## Weapon of choice: dagger
+## Birthday: 29 july
 ## Year of creation: 2022
 
 #  Because of his own naivety, Kane often gets pranked by others, mostly by his employer, Daichi. Kane is also quite hotheaded, which often gets him in trouble.
