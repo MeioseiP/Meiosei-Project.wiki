@@ -17,5 +17,6 @@
 ## Relationships:
 ![20240830_070130](https://github.com/user-attachments/assets/95150a12-8eed-41c4-acaf-f115f6c58346)
 [Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
+
 ![20240925_195737](https://github.com/user-attachments/assets/3fc00730-4fef-4d27-86b1-3a76a7159a6b)
 [Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
