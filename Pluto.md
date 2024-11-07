@@ -8,7 +8,7 @@
 ## Favourite drink: strawberry milkshake
 ## Weapon of choice: scythe!☆
 ## Favourite animal: dog
-## Birthday: 
+## Birthday: 18 february
 ## Year of creation: 2022
 
 #   Pluto is the one, who guards the Solar System's outskirts from intruders! ...Unfortunately, despite Pluto trying to do her best at her job, the true danger mostly comes, when she is having rest. Still, Pluto remains optimistic and doesn't let any mishaps (which happen to her quite often) break her!
