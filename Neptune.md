@@ -1,4 +1,4 @@
-![20241004_163247](https://github.com/user-attachments/assets/6e7dbffe-90e9-4e36-8da0-f7c0aab2497d)
+![Neptune](https://github.com/user-attachments/assets/fb44065c-218b-4c4c-aec5-ca055f60a0fc)
 > Blessings be upon you!☆
 
 ## Race: astral (planet-type)
