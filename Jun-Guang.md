@@ -15,6 +15,9 @@
  May not admit it, but has a big appetite.~
 
 ## Relationships:
+![20240830_075656](https://github.com/user-attachments/assets/5266488a-4a93-48f2-82ad-8cecccde3de6)
+[Earth](https://github.com/MeioseiP/meioseiproject/wiki/Earth)
+
 ![20240830_070130](https://github.com/user-attachments/assets/a0d154d6-f6ce-4a3a-b650-885613ff1f62)
 [Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
 
