@@ -7,6 +7,7 @@
 * Neptune
 * Pluto
 * Jun Guang
+
  And also Shannyao's portrait received a small update.
  That is all for now. Now excuse me, but I will take a small rest before drawing new characters for V3 (I am worried for my eyesight and back).
  See you later and have a nice day!☆
