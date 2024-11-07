@@ -1,6 +1,7 @@
  Voila! I am back! With a new update!!!
 > I can't believe it, it took me almost 9 hours to finish Uranus' portrait, aaaa-
- This time I have added numbers/codes to all my characters (adding new ones to the list will be a pain, but I will manage somehow.🤷‍♀️)
+ 
+This time I have added numbers/codes to all my characters (adding new ones to the list will be a pain, but I will manage somehow.🤷‍♀️)
  Added portraits of:
 * [Venus](https://github.com/MeioseiP/meioseiproject/wiki/Venus)
 * [Saturn](https://github.com/MeioseiP/meioseiproject/wiki/Saturn)
