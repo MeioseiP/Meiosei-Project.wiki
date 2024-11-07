@@ -18,3 +18,5 @@
 
 ![20240830_075403](https://github.com/user-attachments/assets/6311fbf2-8427-447f-abf8-5f1f38f281ea)
 [Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
+![20241106_122244](https://github.com/user-attachments/assets/ffe8627f-84e7-405f-8ef8-47db070ea4ad)
+[Saturn](https://github.com/MeioseiP/meioseiproject/wiki/Saturn)
