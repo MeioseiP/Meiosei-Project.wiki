@@ -8,6 +8,7 @@
 ## Favourite food: pancakes
 ## Weapon of choice: Sun Staff
 ## Favourite animal: quetzal bird
+## Birthday: 21 june
 ## Year of creation: 2022
 
 #  A star astral, who is a ruler of the Solar System. Because of problematic actions of the previous star, who ruled of Solar Systems, other stars don't trust Solstice and treat him and his fellow astrals of the Solar System.
