@@ -7,7 +7,8 @@
 ## Favourite drink: cola
 ## Weapon of choice: Scythe
 ## Hobby: Strolling~
-## Favourite animal: cats
+## Favourite animal: cat
+## Birthday: 22 june
 ## Year of creation: 2022
 
 #  Miyako travels a lot, but he never stays in one place for too long, so he can be called a "stray cat". However, he can often be spotted hanging out around the Solar System and Yoru no Mori. Though Miyako may seem mysterious and even creepy, he has never swung his scythe, that he always cares with himself, at anyone, or, at least, nobody has seen him doing so. Sometimes, Miyako even helps those, who get lost in Yoru no Mori...
