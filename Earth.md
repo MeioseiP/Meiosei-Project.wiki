@@ -21,5 +21,9 @@
 [Mars](https://github.com/MeioseiP/Meiosei-Project/wiki/Mars)
 ![20240918_130038](https://github.com/user-attachments/assets/b3f692a6-db8a-4885-b4cc-f70de0548d0d)
 [Venus](https://github.com/MeioseiP/meioseiproject/wiki/Venus)
+
+![20241106_121311](https://github.com/user-attachments/assets/f8094a77-cd39-42ac-840b-ce8d860571ff)
+[Jun Guang](https://github.com/MeioseiP/meioseiproject/wiki/Jun-Guang)
+
 ![20240925_195737](https://github.com/user-attachments/assets/2ee06653-f3ca-4572-9f8f-34ddb7db9902)
 [Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
