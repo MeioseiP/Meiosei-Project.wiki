@@ -31,4 +31,6 @@
 ### Do these terms apply to derivative characters/voices?
 ### *Yes, but when you create them, please, credit me
 
+# DOWNLOAD LINK
+
 [MIYAKO v1.zip](https://github.com/user-attachments/files/17735133/MIYAKO.v1.zip)
