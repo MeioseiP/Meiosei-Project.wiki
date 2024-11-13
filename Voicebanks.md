@@ -1,5 +1,6 @@
 # MIYAKO V1
 ![Miyako char portrait](https://github.com/user-attachments/assets/71c7bdb4-cd3f-474f-af32-349808e5c4f2)
+
 ***
  A Japanese CV female(?) voicebank with young and energetic sounding.
 ## About character:
