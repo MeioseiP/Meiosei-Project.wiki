@@ -14,6 +14,9 @@
 #   Neptune is a mysterous shaman, that lives near the outskirts of Solar System. Somehow, despite being polite, Neptune is feared by others so much, that there are rumors that the shaman planet ate astrals' flesh! They rarely talk to other astrals and spend their days doing cryptic rituals. So, if you need to talk with spirits, ask Neptune! ...if you are not afraid.
 
 ## Relationships:
+![20240830_070727](https://github.com/user-attachments/assets/967dbd83-6760-4990-bb5d-df7d6cebd03a)
+[Solstice](https://github.com/MeioseiP/meioseiproject/wiki/Solstice)
+
 ![20240830_075719](https://github.com/user-attachments/assets/8ce89c9d-4d2e-4cdc-997c-6c7248ce2eb2)
 [Mars](https://github.com/MeioseiP/meioseiproject/wiki/Mars)
 
