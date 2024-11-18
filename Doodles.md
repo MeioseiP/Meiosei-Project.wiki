@@ -1,5 +1,8 @@
 # 2024
 ***
+![saturn☆](https://github.com/user-attachments/assets/77d1e46a-ab0e-4e56-a22a-59f41abc6ce8)
+(18.11.2024) (A failed(?) attempt at artstyle practice. Compensating lack of Saturn art with this doodle.~☆ I am preparing a BIIIG drawing featuring many of my ocs, and I am kind of scared, but I will finish it!💪😎)
+***
 ![Spooky scary☆](https://github.com/user-attachments/assets/65a06480-8f7f-4103-8683-911029039ade)
 (31.10.2024) (Happy Halloween!🎃🦇 I thought that V2 update will be ready by the end of october, but I have one more unfinished character portrait... Still, V2 update is coming soon! Stay tuned.🌟)
 ***
