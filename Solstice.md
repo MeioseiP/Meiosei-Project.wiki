@@ -23,3 +23,6 @@
 
 ![20240830_075403](https://github.com/user-attachments/assets/fc5db044-ac39-45cd-8269-3ea8b25754e9)
 [Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
+
+![20241004_163247](https://github.com/user-attachments/assets/38a5ed5b-f04d-48ef-82d4-1f61ad3e02a8)
+[Neptune](https://github.com/MeioseiP/Meiosei-Project/wiki/Neptune)
