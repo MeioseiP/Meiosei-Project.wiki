@@ -1,5 +1,8 @@
 # 2024
 ***
+![jkjk (1)](https://github.com/user-attachments/assets/aa66c01f-6aef-4649-aa68-e71662ed0c68)
+(22.11.2024) (In December I might experience problems with the Internet, and I am a bit afraid that I will not be able to post in my blog because of that, but I hope that it will all end well.)
+***
 ![saturn☆](https://github.com/user-attachments/assets/77d1e46a-ab0e-4e56-a22a-59f41abc6ce8)
 (18.11.2024) (A failed(?) attempt at artstyle practice. Compensating bad quality of Saturn's portrait with this doodle.~☆ I am preparing a BIIIG drawing featuring many of my ocs, and I am kind of scared, but I will finish it!💪😎)
 ***
