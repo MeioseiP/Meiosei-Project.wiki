@@ -181,7 +181,7 @@
 
 (#84) [Methuselah](https://github.com/MeioseiP/meioseiproject/wiki/Methuselah)
 
-(#85) [Endovelicus](https://github.com/MeioseiP/meioseiproject/wiki/Endovelicus)
+(#85) [J1407b (Endovelicus)](https://github.com/MeioseiP/meioseiproject/wiki/J1407b (Endovelicus))
 
 (#86) [Kepler-452b (Terra)](https://github.com/MeioseiP/meioseiproject/wiki/Kepler-452-b (Terra))
 
