@@ -141,9 +141,9 @@
 
 (#64) [Gliese 915](https://github.com/MeioseiP/meioseiproject/wiki/Gliese-915)
 
-(#65) [Inanna](https://github.com/MeioseiP/meioseiproject/wiki/Inanna)
+(#65) [Inanna](https://github.com/MeioseiP/meioseiproject/wiki/59-Virginis (Inanna))
 
-(#66) [Nanaya](https://github.com/MeioseiP/meioseiproject/wiki/Nanaya)
+(#66) [Nanaya](https://github.com/MeioseiP/meioseiproject/wiki/GJ-504-b (Nanaya))
 
 (#67) [Beirut](https://github.com/MeioseiP/meioseiproject/wiki/Beirut)
 
@@ -153,15 +153,15 @@
 
 (#70) [Betelgeuse](https://github.com/MeioseiP/meioseiproject/wiki/Betelgeuse)
 
-(#71) [CoRoT-7A](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A)
+(#71) [CoRoT-7A (Tinia)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A (Tinia))
 
-(#72) [CoRoT-7B](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B)
+(#72) [CoRoT-7B (Uni)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B (Uni))
 
-(#73) [CoRoT-7b](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b)
+(#73) [CoRoT-7b (Suri)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b (Suri))
 
-(#74) [CoRoT-7c](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c)
+(#74) [CoRoT-7c (Hercle)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c (Hercle))
 
-(#75) [CoRoT-7d](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d)
+(#75) [CoRoT-7d (Menrva)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d (Menrva))
 
 (#76) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A (Ananse))
 
