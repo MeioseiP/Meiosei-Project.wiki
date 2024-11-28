@@ -1,0 +1,1 @@
+(28.11.2024) Added proper names to some astrals in the character list. Next week I will be a bit busy...😔
