@@ -1,5 +1,8 @@
 # 2024
 ***
+![colored ref](https://github.com/user-attachments/assets/157de53a-a542-4845-97c7-4e3b76171e0b)
+(02.12.2024) (Happy second day of winter, I suppose? I prefer summer... Anyway! An old roster of ocs!☆ I don't use some of them, because they do not match the setting of my universe anymore.😌 Kane is too pale in this art, it was the first time I tried drawing him in color...)
+***
 ![jkjk (1)](https://github.com/user-attachments/assets/aa66c01f-6aef-4649-aa68-e71662ed0c68)
 (22.11.2024) (In December I might experience problems with the Internet, and I am a bit afraid that I will not be able to post in my blog because of that, but I hope that it will all end well.)
 ***
