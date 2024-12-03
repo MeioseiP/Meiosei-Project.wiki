@@ -14,7 +14,7 @@
 
 #  Earth is a lazy and chill astral, who takes everything easy. Maybe even "way too" easy, as she sleeps all day long and procrastinates a lot. She studies physics at college, but because of her laziness her grades are not high. Still, Earth is a nice girl, and she rarely ever gets angry and usually doesn't hold grudges.
  
- Likes puns and has a weird obsession with moss.
+ Has a weird obsession with moss.
 
 ## Relationships:
 ![20240830_075719](https://github.com/user-attachments/assets/c093e8d9-616e-43fb-9b45-746a7ebfdf5b)
