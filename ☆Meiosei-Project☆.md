@@ -4,7 +4,7 @@
 # Meiosei Project is an indie project by an amateur artist MeioseiP. Please, enjoy!☆
 
 ![1716307257062](https://github.com/user-attachments/assets/fd70c98b-e1a0-4cdf-a2d1-8ca41196fec1)
-* [Important](https://github.com/MeioseiP/Meiosei-Project/wiki/Important)
+* [Important!](https://github.com/MeioseiP/Meiosei-Project/wiki/Important!)
 
 # About
 * [Characters](https://github.com/MeioseiP/meioseiproject/wiki/Characters)
