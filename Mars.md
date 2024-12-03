@@ -5,7 +5,6 @@
 ## Age: countless/adult
 ## Gender: male
 ## Pronouns: he/him
-## Favourite food: hotdog
 ## Favourite drink: energy drink
 ## Weapon of choice: axe
 ## Hobby: training
