@@ -1,2 +1,3 @@
 (03.12.2024) I have added a new article "Important" to the main page to help prevent some possible conflicts...
- Also made small in Earth's, Mars' and Uranus' character pages. (Hotdog is not Mars' favourite food anymore.😈)
+
+ Also made small changes in Earth's, Mars' and Uranus' character pages. (Hotdog is not Mars' favourite food anymore.😈)
