@@ -8,6 +8,7 @@
 ## Favourite food: instant noodles
 ## Hobby: playing videogames
 ## Least favourite animal: frog
+## Field of science: Oh, I am an expert in ALL of them!!!☆
 ## Birthday: 13 march
 ## Year of creation: 2023
 
