@@ -6,6 +6,7 @@
 * Horror elements
 * Religious themes
 * Mentions of SH or su×××de
+
  Note, that my content is not aimed at humiliating any group of people and similarities with real life events or people are mostly coincidental. Meiosei Project is not aimed at propagating any hateful beliefs and is created purely for entertainment purposes.
  Please, stay safe.
 # 2. Similarities to other people's artstyles
