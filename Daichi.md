@@ -9,8 +9,7 @@
 ## Hobby: smoking
 ## Year of creation: 2022
 
-#  A slug merchant with some weird interests...
- Daichi has a smug personality, and, despite being lazy, he somehow always gets his job done on time. He likes teasing others, mostly his employee, Kane, and Daichi often doesn't know, when to stop...
+#  A slug merchant with some weird interests... Daichi has a smug personality, and, despite being lazy, he somehow always gets his job done on time. He likes teasing others, mostly his employee, Kane, and Daichi often doesn't know, when to stop...
  Sells rather strange objects in his shop.
 
 ## Relationships:
