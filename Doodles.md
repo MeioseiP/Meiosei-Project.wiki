@@ -1,5 +1,8 @@
 # 2024
 ***
+![Screenshot_2024-12-16_081909](https://github.com/user-attachments/assets/531c9654-c675-4756-a467-7ac91f0aa80f)
+(16.12.2024) (It's taking me longer than I expected.)
+***
 ![colored ref](https://github.com/user-attachments/assets/157de53a-a542-4845-97c7-4e3b76171e0b)
 (02.12.2024) (Happy second day of winter, I suppose? I prefer summer... Anyway! An old roster of ocs!☆ I don't use some of them, because they do not match the setting of my universe anymore.😌 Kane is too pale in this art, it was the first time I tried drawing him in color...)
 ***
