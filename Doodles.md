@@ -1,10 +1,10 @@
 # 2024
 ***
 ![rhea](https://github.com/user-attachments/assets/5398f23e-8c26-4e95-ab02-256e905894e9)
-(21.12.2024) (Baby💖)
+(21.12.2024) (Baby💖) (Is too, made in 2023)
 ***
 ![Без названия391 (1)](https://github.com/user-attachments/assets/41652c31-4406-453c-a951-7d7a37b910be)
-(21.12.2024) (💪🕶)
+(21.12.2024) (💪🕶) (Made in 2023)
 ***
 ![Screenshot_2024-12-16_081909](https://github.com/user-attachments/assets/531c9654-c675-4756-a467-7ac91f0aa80f)
 (16.12.2024) (It's taking me longer than I expected.)
