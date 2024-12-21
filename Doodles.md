@@ -1,5 +1,8 @@
 # 2024
 ***
+![Без названия391 (1)](https://github.com/user-attachments/assets/41652c31-4406-453c-a951-7d7a37b910be)
+(21.12.2024) (💪🕶)
+***
 ![Screenshot_2024-12-16_081909](https://github.com/user-attachments/assets/531c9654-c675-4756-a467-7ac91f0aa80f)
 (16.12.2024) (It's taking me longer than I expected.)
 ***
