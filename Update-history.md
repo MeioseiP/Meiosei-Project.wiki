@@ -7,3 +7,4 @@
 * [(28.11.2024) Update 2.3](https://github.com/MeioseiP/Meiosei-Project/wiki/Update-v2.3)
 * [(01.12.2024) Update 2.4](https://github.com/MeioseiP/Meiosei-Project/wiki/Update-v2.4)
 * [(03.12.2024) Update 2.5](https://github.com/MeioseiP/Meiosei-Project/wiki/Update-v2.5)
+* [(21.12.2024) Update 2.6](https://github.com/MeioseiP/Meiosei-Project/wiki/Update-v2.6)
