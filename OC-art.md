@@ -1,5 +1,8 @@
 # 2024
 ***
+![DeaDreamer☆](https://github.com/user-attachments/assets/3717516a-3055-4763-8f39-77015bb33ef9)
+(22.12.2024) (Aaaaaaahh... I am to drop something sooner or later...😰)
+***
 ![Miyaya (1)](https://github.com/user-attachments/assets/9b0d93db-8ef0-43e4-ab29-c7a09923d72d)
 (12.12.2024) (Slightly older Miyako's portrait that I made in april! Miya looks tiny in this drawing... not like he is not, though—)
 ***
