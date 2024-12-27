@@ -1,9 +1,5 @@
 # 2024
 ***
-![Art Summary 2024](https://github.com/user-attachments/assets/bd7fb3be-061b-4df3-8e75-8c50deb7afd6)
-
-(27.12.2024) (An art summary thing?... I do not remember, where I got the template, so I am sorry, I do not know its original creator. This summer I did not make many digital drawings that are NOT character portraits, so I just put my character portraits. HELP, I have been drawing one drawing for more than 10 hours, and the saddest thing is that it is, like, only 60% completed...? Aaa...😩)
-***
 ![TheLegendarySquad☆](https://github.com/user-attachments/assets/99c9152d-92a2-4ed9-a557-8ae959ab91e6)
 (25.12.2024) (It's CHRISTMAS!!! >:D Unfortunately, I will get my presents only in December 31...) (Referencing >>> https://youtu.be/nhnr8RHMuog?si=hA29JAzT3XeYNoEz)
 ***
