@@ -1,5 +1,8 @@
 # 2024
 ***
+![abarya amabuye y'agaciro](https://github.com/user-attachments/assets/776e692a-4467-486c-8241-da4d7b9c5445)
+(27.12.2024) (>:333 Here she is, the rock eater.)
+***
 ![rhea](https://github.com/user-attachments/assets/5398f23e-8c26-4e95-ab02-256e905894e9)
 (21.12.2024) (Baby💖) (Is too, made in 2023)
 ***
