@@ -1,3 +1,11 @@
+# 2025
+***
+![2025!!!☆](https://github.com/user-attachments/assets/4ef27480-2265-4121-83f4-2d88f9ebeca7)
+
+(01.01.2025) (Happy New Year!!!🎁🥳 I wish you all happiness, love, wealth and health.☆ This year I will continue working on Meiosei Project — mainly planning my future games' plots in more details... yeah. 
+
+ I also started playing Pokemon Black 2 — my first Pokemon game! I think, I might as well draw some fanart of the game!~☆)
+
 # 2024
 ***
 ![Art Summary 2024](https://github.com/user-attachments/assets/f77b1e1f-b20c-4f8d-8ed6-df3ce117a6fc)
