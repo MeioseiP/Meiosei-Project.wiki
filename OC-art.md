@@ -3,7 +3,9 @@
 ![2025!!!☆](https://github.com/user-attachments/assets/4ef27480-2265-4121-83f4-2d88f9ebeca7)
 
 (01.01.2025) (Happy New Year!!!🎁🥳 I wish you all happiness, love, wealth and health.☆ This year I will continue working on Meiosei Project — mainly planning my future games' plots in more details... yeah. 
+
  I also started playing Pokemon Black 2 — my first Pokemon game! I think, I might as well draw some fanart of the game!~☆
+
  Oh, and also I bought myself 4 Fumofumo plushies (bootlegs, of course). I already have 8...😰 Probably will draw some Touhou fanart too!☆)
 
 # 2024
