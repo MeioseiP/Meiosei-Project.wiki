@@ -1,3 +1,9 @@
+# 2025
+***
+![krispy](https://github.com/user-attachments/assets/ebf11b43-3b0a-46d8-998d-6d7dfd8d7508)
+
+(05.01.2025) (Krispy💖💞 My favourite character from the game series, despite everything he did. Still, his lifeless eyes scare me.)
+
 # 2024
 ***
 ![Nebulamancers☆Natsuki](https://github.com/user-attachments/assets/e7cc89a3-ef9c-48e2-8dab-49e949ff3ed1)
