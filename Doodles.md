@@ -1,3 +1,8 @@
+# 2025
+***
+![Lorenzo!!  o](https://github.com/user-attachments/assets/9c5ad7d8-e0da-4e5f-98a3-1deab67c41f2)
+
+(09.01.2025) (The Parrot Pirate!!!🦜🏴‍☠️ An old drawing.)
 # 2024
 ***
 ![abarya amabuye y'agaciro](https://github.com/user-attachments/assets/776e692a-4467-486c-8241-da4d7b9c5445)
