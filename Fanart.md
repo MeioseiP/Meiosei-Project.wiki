@@ -1,9 +1,13 @@
 # 2025
 ***
+![story of Undertale](https://github.com/user-attachments/assets/8e5b2d9c-4e93-40f7-8928-801cc236171d)
+
+(14.01.2025) (The ghost is sad... maybe it can be cheered up by a hug? I do not know what is happening and I am scared... please, stay safe.💝)
+***
 ![krispy](https://github.com/user-attachments/assets/ebf11b43-3b0a-46d8-998d-6d7dfd8d7508)
 
 (05.01.2025) (Krispy💖💞 My favourite character from the game series, despite everything he did. Still, his lifeless eyes scare me.)
 # 2024
 ***
 ![Nebulamancers☆Natsuki](https://github.com/user-attachments/assets/e7cc89a3-ef9c-48e2-8dab-49e949ff3ed1)
-(10.10.2024)(Nebulamancers has been a big source of inspiration for me for the last 2 years. Even though, the project got cancelled, I hope that "The Solar Emissary" will come out one day (it has such great potential). I realise, that my artstyle and characters do look similar to Pyohato's, but I am working on it...😓)
+(10.10.2024) (Nebulamancers has been a big source of inspiration for me for the last 2 years. Even though, the project got cancelled, I hope that "The Solar Emissary" will come out one day (it has such great potential). I realise, that my artstyle and characters do look similar to Pyohato's, but I am working on it...😓)
