@@ -1,5 +1,9 @@
 # 2025
 ***
+![Garatea-chan](https://github.com/user-attachments/assets/152e7937-ffc1-4f41-8d2e-8731ccad82ac)
+
+(20.01.2025) (I am alright!!☆ I am thinking about making a comic about Galatea. It will contain some heavy topics, though...)
+***
 ![Lorenzo!!  o](https://github.com/user-attachments/assets/9c5ad7d8-e0da-4e5f-98a3-1deab67c41f2)
 
 (09.01.2025) (The Parrot Pirate!!!🦜🏴‍☠️ An old drawing.)
