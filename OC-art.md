@@ -1,5 +1,8 @@
 # 2025
 ***
+![death](https://github.com/user-attachments/assets/e454a73e-b9f7-4eff-b129-56d4377b03b8)
+(26.01.25) (Space Attorney...?) (I did it! I finally finished this drawing!🥳💫 I also wanted to add Betelgeuse in Damon Gant's costume and Eunomia (she is a judge after all), but then I thought that it will take me too much time to finish this artwork then. Overall, I am proud! Now, I am going to take a week break and start working on character portraits...⏰)
+***
 ![2025!!!☆](https://github.com/user-attachments/assets/4ef27480-2265-4121-83f4-2d88f9ebeca7)
 
 (01.01.2025) (Happy New Year!!!🎁🥳 I wish you all happiness, love, wealth and health.☆ This year I will continue working on Meiosei Project — mainly planning my future games' plots in more details... yeah. 
