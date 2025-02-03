@@ -11,4 +11,7 @@
 [Doodles](https://github.com/MeioseiP/Meiosei-Project/wiki/Doodles)
 ***
 
+[Mini-comics](https://github.com/MeioseiP/Meiosei-Project/wiki/Mini-comics)
+***
+
 [Pixel art](https://github.com/MeioseiP/Meiosei-Project/wiki/Pixel-art)
