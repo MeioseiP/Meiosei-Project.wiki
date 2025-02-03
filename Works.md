@@ -1,10 +1,12 @@
-# Voicebank: Miyako V1 (Yaay!☆)
+# Voicebanks
+
+* MIYAKO V1:
 
 https://github.com/MeioseiP/Meiosei-Project/wiki/Voicebanks
 
 # Good Night, Little Star! (1—3) (RPG game-series)
 
-*  Good Night, Little Star! 1: Space Mecha!☆
+* Good Night, Little Star! 1: Space Mecha!☆
 
 * Good Night, Little Star! 2: Into the Darkness
 
