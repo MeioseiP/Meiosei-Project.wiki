@@ -6,7 +6,7 @@
 ![1716307257062](https://github.com/user-attachments/assets/fd70c98b-e1a0-4cdf-a2d1-8ca41196fec1)
 * [Important!](https://github.com/MeioseiP/Meiosei-Project/wiki/Important!)
 
-# About
+# Content
 * [Characters](https://github.com/MeioseiP/meioseiproject/wiki/Characters)
 * [Voicebanks](https://github.com/MeioseiP/Meiosei-Project/wiki/Voicebanks)
 * [Works](https://github.com/MeioseiP/meioseiproject/wiki/Works)
@@ -16,3 +16,4 @@
 * [Links](https://github.com/MeioseiP/Meiosei-Project/wiki/Links)
 * [Update history](https://github.com/MeioseiP/Meiosei-Project/wiki/Update-history)
 
+(2024—2025)
