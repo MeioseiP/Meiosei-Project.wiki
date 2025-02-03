@@ -15,5 +15,3 @@
 * [Guidelines](https://github.com/MeioseiP/Meiosei-Project/wiki/Guidelines)
 * [Links](https://github.com/MeioseiP/Meiosei-Project/wiki/Links)
 * [Update history](https://github.com/MeioseiP/Meiosei-Project/wiki/Update-history)
-
-(2024—2025)
