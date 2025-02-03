@@ -1,5 +1,8 @@
 # 2025
 ***
+![Sans Earth (1)](https://github.com/user-attachments/assets/b2ee84f2-b8bf-4508-8269-357403328887)
+(03.02.2025) (Oh yes. My favourite planet... Sans.)
+***
 ![Garatea-chan](https://github.com/user-attachments/assets/152e7937-ffc1-4f41-8d2e-8731ccad82ac)
 
 (20.01.2025) (I am alright!!☆ I am thinking about making a comic about Galatea. It will contain some heavy topics, though...)
