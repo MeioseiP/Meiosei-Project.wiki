@@ -1,0 +1,2 @@
+You know... I have decided to rename "Good Night, Little Star!" series into "Cosmic Quest". The reason is I just think that, despite sounding AMAZING, GNLS' title does not really makes sense for the game series. "Cosmic Quest", however, deals with the problem much better. Has a bit of a Tumblr-ish vibe to it, but in a nostalgic kind of way. 
+![423310_1652793577](https://github.com/user-attachments/assets/97d9b591-7c6e-4bc0-8321-cdbaca1cbb22)
