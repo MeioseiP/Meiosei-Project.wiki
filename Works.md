@@ -4,17 +4,17 @@
 
 https://github.com/MeioseiP/Meiosei-Project/wiki/Voicebanks
 
-# Good Night, Little Star! (1—3) (RPG game-series)
+# Cosmic Quest (1—3) (RPG game-series)
 
-* Good Night, Little Star! 1: Space Mecha!☆
+* Cosmic Quest 1: Space Mecha!☆
 
-* Good Night, Little Star! 2: Into the Darkness
+* Cosmic Quest 2: Into the Darkness
 
-* Good Night, Little Star! 3: Insanity Festival
+* Cosmic Quest 3: Insanity Festival
 
-# Good Night, Little Star! 4: All Stars! (RPG game)
+# Cosmic Quest 4: All Stars Assemble! (RPG game)
 
-# Good Night, Little Star!: Blueberry Pie☆ (manga/webcomic)
+# Cosmic Quest: Blueberry Pie☆ (manga/webcomic)
 
 # Tanoku (shmup game-series)
 
