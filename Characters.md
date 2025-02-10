@@ -1,6 +1,6 @@
 ### With a portrait: 20
 ### Total amount: 185
-# Good Night, Little Star!
+# Cosmic Quest
 
 ![20240830_070130](https://github.com/user-attachments/assets/6c2c1d4c-a0af-40ad-beea-8f23fc072591)
 (#1) [Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
