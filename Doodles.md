@@ -1,5 +1,9 @@
 # 2025
 ***
+![deadreamer](https://github.com/user-attachments/assets/9d0d352c-15ff-4f91-b083-a5ffaec89d9e)
+
+(14.02.2025) (A beta sketch version of DeaDreamer's preview. You know... I wanted to be a VocaP, but I think that I better focus on games only. For now, at least. Maybe in the future I will make some UTAU covers and updates to my voicebank(s), but it is not going to be my priority.)
+***
 ![20241110_132443](https://github.com/user-attachments/assets/d3c5cf59-f936-4a7f-817d-c2ebca07f35c)
 
 (07.02.2025) =) (Old☆)
