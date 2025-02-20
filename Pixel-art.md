@@ -1,3 +1,11 @@
+# 2025
+***
+![1739819836270](https://github.com/user-attachments/assets/984a19fe-ec31-4e38-8888-1974ab88ac7c)
+![1739869758184](https://github.com/user-attachments/assets/7f26e1ee-b199-416d-bcf4-544ccad30527)
+![1739822388082](https://github.com/user-attachments/assets/a9535e7a-8c93-4d72-9c06-abc38aba338d)
+
+(20.02.2025) (Sprite concepts of Gliese 915, Sirius and Aldebaran for Cosmic Quest 4!!!☆ Haha, Siritsuki)
+
 # 2024
 ***
 ![gemmythegem](https://github.com/user-attachments/assets/25509389-23b1-44d2-bcbb-f39511aab796)
