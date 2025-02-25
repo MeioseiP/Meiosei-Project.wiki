@@ -1,5 +1,10 @@
 # 2025
 ***
+![you know what that means](https://github.com/user-attachments/assets/1ad7d1a2-19f4-45dc-8f6f-87e1253cb6ce)
+
+(25.02.2025) (YOU. ME. Oort Cloud. What are we getting for dinner? PLUTONIUM, of course!) (They are friends.♡) (I do not really like how it looks...)
+
+***
 ![deadreamer](https://github.com/user-attachments/assets/9d0d352c-15ff-4f91-b083-a5ffaec89d9e)
 
 (14.02.2025) (A beta sketch version of DeaDreamer's preview. You know... I wanted to be a VocaP, but I think that I better focus on games only. For now, at least. Maybe in the future I will make some UTAU covers and updates to my voicebank(s), but it is not going to be my priority.)
