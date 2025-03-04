@@ -2,7 +2,7 @@
 ***
 https://github.com/user-attachments/assets/ce4cf7f4-f925-4d71-80ea-c7a454001788
 
-(04.03.2025) (Lotus Eater Meme☆ I think that I will need to add some animated elements to my games, so I have decided to practice by making some... animation memes? Eh?... I have not tried animating for a long time.😓 But I think that it looks neat!☆ The character in the video is Milky Quartz. They are going to be an important character in Bijou Story 2!)
+(04.03.2025) (Lotus Eater Meme☆ (12 fps) Made in Flipaclip! I think that I will need to add some animated elements to my games, so I have decided to practice by making some... animation memes? Eh?... I have not tried animating for a long time.😓 But I think that it looks neat!☆ The character in the video is Milky Quartz. They are going to be an important character in Bijou Story 2!)
 
 ***
 ![you know what that means](https://github.com/user-attachments/assets/1ad7d1a2-19f4-45dc-8f6f-87e1253cb6ce)
