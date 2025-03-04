@@ -1,5 +1,11 @@
 # 2025
 ***
+
+https://github.com/user-attachments/assets/ce4cf7f4-f925-4d71-80ea-c7a454001788
+
+
+
+***
 ![you know what that means](https://github.com/user-attachments/assets/1ad7d1a2-19f4-45dc-8f6f-87e1253cb6ce)
 
 (25.02.2025) (YOU. ME. Oort Cloud. What are we getting for dinner? PLUTONIUM, of course!) (They are friends.♡) (I do not really like how it looks...)
