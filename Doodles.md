@@ -1,5 +1,9 @@
 # 2025
 ***
+![20250202_144819](https://github.com/user-attachments/assets/ea03e76b-726c-42eb-9f36-850d4b187fdd)
+
+(10.03.2025) (Only 1 character portrait is left for me to finish! So, update V3 will come out in 2 weeks approximately. And right now, here I present you... Brahe Fumu.☆ Or Fumbo. Or Mofu. Idk, how to call it. But here she is!💝 This is my first time sewing a plushie.~ I want to make a brother for her, but I do not have the time, nor the mindset. But maybe one day...)
+***
 https://github.com/user-attachments/assets/ce4cf7f4-f925-4d71-80ea-c7a454001788
 
 (04.03.2025) (Lotus Eater Meme☆ (12 fps) Made in Flipaclip! I think that I will need to add some animated elements to my games, so I have decided to practice by making some... animation memes? Eh?... I have not tried animating for a long time.😓 But I think that it looks neat!☆ The character in the video is Milky Quartz. They are going to be an important character in Bijou Story 2!)
