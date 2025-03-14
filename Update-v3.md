@@ -1,8 +1,9 @@
 # It. Is. Finally. Here!~☆
 ## I am glad to announce that the 3rd update of the site is here! It took me so long to finish it because of that one "Space Attorney" drawing, that took me eternity... The new characters in this update are:
-* Europa
-* Io
+* [Europa](https://github.com/MeioseiP/meioseiproject/wiki/Europa)
+* [Io](https://github.com/MeioseiP/meioseiproject/wiki/Io)
  
+## You can already find them on the site!💫
 I know, 2 characters is not many at all, but let me explain... Initially, I also wanted to add these 2 characters:
 
 1) Yukari Yudoku (He is based on Tian Shan ground squirrel. Yukari is a doctor.)
