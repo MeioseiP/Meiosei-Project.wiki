@@ -18,7 +18,7 @@ End_of_text
 
 ## Relationships:
 
-![20240830_070727](https://github.com/user-attachments/assets/967dbd83-6760-4990-bb5d-df7d6cebd03a)
+![20240830_075738](https://github.com/user-attachments/assets/f0749545-cfd7-4462-bc30-aac0a65267ad)
 [Jupiter](https://github.com/MeioseiP/meioseiproject/wiki/Jupiter)
 
 ![20250310_090746](https://github.com/user-attachments/assets/50d72873-9daf-46de-ac17-85fdb534de33)
