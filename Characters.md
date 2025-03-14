@@ -124,45 +124,45 @@
 
 (#48) [Fomalhaut](https://github.com/MeioseiP/meioseiproject/wiki/Fomalhaut)
 
-[Enaiposha (GJ 1214 b)](https://github.com/MeioseiP/meioseiproject/wiki/Enaiposha-(GJ-1214-b))
+(#49) [Enaiposha (GJ 1214 b)](https://github.com/MeioseiP/meioseiproject/wiki/Enaiposha-(GJ-1214-b))
 
-(#65) [Inanna (59 Virginis)](https://github.com/MeioseiP/meioseiproject/wiki/Inanna-(59-Virginis))
+(#50) [Inanna (59 Virginis)](https://github.com/MeioseiP/meioseiproject/wiki/Inanna-(59-Virginis))
 
-(#66) [Nanaya (GJ 504 b)](https://github.com/MeioseiP/meioseiproject/wiki/Nanaya-(GJ-504-b))
+(#51) [Nanaya (GJ 504 b)](https://github.com/MeioseiP/meioseiproject/wiki/Nanaya-(GJ-504-b))
 
-[Phoenicia](https://github.com/MeioseiP/meioseiproject/wiki/Phoenicia)
+(#52) [Phoenicia](https://github.com/MeioseiP/meioseiproject/wiki/Phoenicia)
 
-(#67) [Beirut](https://github.com/MeioseiP/meioseiproject/wiki/Beirut)
+(#53) [Beirut](https://github.com/MeioseiP/meioseiproject/wiki/Beirut)
 
-(#68) [Cancri A.E.](https://github.com/MeioseiP/meioseiproject/wiki/Cancri-A.E.)
+(#54) [Cancri A.E.](https://github.com/MeioseiP/meioseiproject/wiki/Cancri-A.E.)
 
-[Nott (TrES-2b)](https://github.com/MeioseiP/meioseiproject/wiki/Nott-(TrES-2b))
+(#55) [Nott (TrES-2b)](https://github.com/MeioseiP/meioseiproject/wiki/Nott-(TrES-2b))
 
-[Iansan (HD 189733 b)](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-(HD-189733-b))
+(#56) [Iansan (HD 189733 b)](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-(HD-189733-b))
 
-[Badé (KELT-9b)](https://github.com/MeioseiP/meioseiproject/wiki/Badé-(KELT-9b))
+(#57) [Badé (KELT-9b)](https://github.com/MeioseiP/meioseiproject/wiki/Badé-(KELT-9b))
 
-(#69) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
+(#58) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
 
-(#70) [Betelgeuse](https://github.com/MeioseiP/meioseiproject/wiki/Betelgeuse)
+(#59) [Betelgeuse](https://github.com/MeioseiP/meioseiproject/wiki/Betelgeuse)
 
-(#) ???
+(#60) ???
 
-(#) ???
+(#61) ???
 
-(#) [Wōden (Pistol star)](https://github.com/MeioseiP/meioseiproject/wiki/Wōden-(Pistol-Star))
+(#62) [Wōden (Pistol star)](https://github.com/MeioseiP/meioseiproject/wiki/Wōden-(Pistol-Star))
 
-[Alcyone](https://github.com/MeioseiP/meioseiproject/wiki/Alcyone)
+(#63) [Alcyone](https://github.com/MeioseiP/meioseiproject/wiki/Alcyone)
 
-(#71) [CoRoT-7A (Tinia)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A-(Tinia))
+(#64) [CoRoT-7A (Tinia)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A-(Tinia))
 
-(#72) [CoRoT-7B (Uni)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B-(Uni))
+(#65) [CoRoT-7B (Uni)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B-(Uni))
 
-(#73) [CoRoT-7b (Suri)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b-(Suri))
+(#66) [CoRoT-7b (Suri)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b-(Suri))
 
-(#74) [CoRoT-7c (Hercle)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c-(Hercle))
+(#67) [CoRoT-7c (Hercle)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c-(Hercle))
 
-(#75) [CoRoT-7d (Menrva)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d-(Menrva))
+(#68) [CoRoT-7d (Menrva)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d-(Menrva))
 
 (#76) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A-(Ananse))
 
