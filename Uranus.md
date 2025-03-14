@@ -22,3 +22,5 @@ Often seen as being annoying by others.
 [Earth](https://github.com/MeioseiP/meioseiproject/wiki/Earth)
 ![20240830_075719](https://github.com/user-attachments/assets/0faf4eed-4010-4c79-95ba-739f1390828e)
 [Mars](https://github.com/MeioseiP/meioseiproject/wiki/Mars)
+
+[TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A-(Ananse))
