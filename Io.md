@@ -12,11 +12,12 @@
 ## Year of creation: 2022
 
 #   Loading file "Io_description.txt"... Loading completed! 
-A little cheerful robot.☆ Io was gifted to the Solar System by one star mechanic, and since then she has been working at Jupiter's shrine. Io's skills are mostly focused on housework, but, perhaps, she has hidden destructive potential...?
+#   A little cheerful robot.☆ Io was gifted to the Solar System by one star mechanic, and since then she has been working at Jupiter's shrine. Io's skills are mostly focused on housework, but, perhaps, she has hidden destructive potential...?
  Secretly, Io's hair is full of liquid sulfur!
 End_of_text
 
 ## Relationships:
+
 ![20240830_070727](https://github.com/user-attachments/assets/967dbd83-6760-4990-bb5d-df7d6cebd03a)
 [Jupiter](https://github.com/MeioseiP/meioseiproject/wiki/Jupiter)
 
@@ -29,4 +30,4 @@ End_of_text
 [Ananse](https://github.com/MeioseiP/meioseiproject/wiki/Ananse)
 
 ![20240830_075403](https://github.com/user-attachments/assets/6599d185-c76c-4417-b21d-863d531b06a0)
-[Mercury](https://github.com/MeioseiP/meioseiproject/wiki/Mercury) (Danger!Danger)
+[Mercury](https://github.com/MeioseiP/meioseiproject/wiki/Mercury) (Danger!Danger!)
