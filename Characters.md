@@ -68,8 +68,6 @@
 
 (#23) [Titan](https://github.com/MeioseiP/meioseiproject/wiki/Titan)
 
-(#24) [Tethys](https://github.com/MeioseiP/meioseiproject/wiki/Tethys)
-
 (#25) [Rhea](https://github.com/MeioseiP/meioseiproject/wiki/Rhea)
 
 (#26) [Janus](https://github.com/MeioseiP/meioseiproject/wiki/Janus)
@@ -101,10 +99,6 @@
 (#50) [Galatea](https://github.com/MeioseiP/meioseiproject/wiki/Galatea)
 
 (#51) [Hephaistos](https://github.com/MeioseiP/meioseiproject/wiki/Hephaistos)
-
-(#52) [Dioretsa](https://github.com/MeioseiP/meioseiproject/wiki/Dioretsa)
-
-(#53) [Lemaitre](https://github.com/MeioseiP/meioseiproject/wiki/Lemaitre)
 
 (#55) [Theia](https://github.com/MeioseiP/meioseiproject/wiki/Theia)
 
@@ -144,9 +138,9 @@
 
 [Nott](https://github.com/MeioseiP/meioseiproject/wiki/Nott)
 
-[Iansan()](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-())
+[Iansan ()](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-())
 
-[Badé()](https://github.com/MeioseiP/meioseiproject/wiki/Badé-())
+[Badé ()](https://github.com/MeioseiP/meioseiproject/wiki/Badé-())
 
 (#69) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
 
@@ -337,8 +331,6 @@
 (#157) [Azurite](https://github.com/MeioseiP/meioseiproject/wiki/Azurite)
 
 (#158) [Azurite 2](https://github.com/MeioseiP/meioseiproject/wiki/Azurite-2)
-
-(#160) ???
 
 (#162) ???
 
