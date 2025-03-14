@@ -154,29 +154,29 @@
 
 [Alcyone](https://github.com/MeioseiP/meioseiproject/wiki/Alcyone)
 
-(#71) [CoRoT-7A (Tinia)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A (Tinia))
+(#71) [CoRoT-7A (Tinia)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A-(Tinia))
 
-(#72) [CoRoT-7B (Uni)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B (Uni))
+(#72) [CoRoT-7B (Uni)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B-(Uni))
 
-(#73) [CoRoT-7b (Suri)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b (Suri))
+(#73) [CoRoT-7b (Suri)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b-(Suri))
 
-(#74) [CoRoT-7c (Hercle)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c (Hercle))
+(#74) [CoRoT-7c (Hercle)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c-(Hercle))
 
-(#75) [CoRoT-7d (Menrva)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d (Menrva))
+(#75) [CoRoT-7d (Menrva)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d-(Menrva))
 
-(#76) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A (Ananse))
+(#76) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A-(Ananse))
 
-(#77) [TRAPPIST-1b (Baawamnde)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1b (Baawamnde))
+(#77) [TRAPPIST-1b (Baawamnde)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1b-(Baawamnde))
 
-(#78) [TRAPPIST-1c (Chiwara)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1c (Chiwara))
+(#78) [TRAPPIST-1c (Chiwara)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1c-(Chiwara))
 
-(#79) [TRAPPIST-1d (Ditaolane)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1d (Ditaolane))
+(#79) [TRAPPIST-1d (Ditaolane)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1d-(Ditaolane))
 
-(#80) [TRAPPIST-1e (Ekwensu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1e (Ekwensu))
+(#80) [TRAPPIST-1e (Ekwensu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1e-(Ekwensu))
 
-(#81) [TRAPPIST-1f (Foroforondu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1f (Foroforondu))
+(#81) [TRAPPIST-1f (Foroforondu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1f-(Foroforondu))
 
-(#82) [TRAPPIST-1g (Gleti)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1g (Gleti))
+(#82) [TRAPPIST-1g (Gleti)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1g-(Gleti))
 
 [Comets](https://github.com/MeioseiP/meioseiproject/wiki/Comets)
 
