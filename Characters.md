@@ -124,11 +124,11 @@
 
 (#48) [Fomalhaut](https://github.com/MeioseiP/meioseiproject/wiki/Fomalhaut)
 
-[Lakapati](https://github.com/MeioseiP/meioseiproject/wiki/Lakapati)
+[Enaiposha (GJ 1214 b)](https://github.com/MeioseiP/meioseiproject/wiki/Enaiposha-(GJ-1214-b))
 
-(#65) [59 Virginis (Inanna)](https://github.com/MeioseiP/meioseiproject/wiki/59-Virginis (Inanna))
+(#65) [Inanna (59 Virginis)](https://github.com/MeioseiP/meioseiproject/wiki/Inanna-(59-Virginis))
 
-(#66) [GJ 504 b (Nanaya)](https://github.com/MeioseiP/meioseiproject/wiki/GJ-504-b (Nanaya))
+(#66) [Nanaya (GJ 504 b)](https://github.com/MeioseiP/meioseiproject/wiki/Nanaya-(GJ-504-b))
 
 [Phoenicia](https://github.com/MeioseiP/meioseiproject/wiki/Phoenicia)
 
@@ -136,11 +136,11 @@
 
 (#68) [Cancri A.E.](https://github.com/MeioseiP/meioseiproject/wiki/Cancri-A.E.)
 
-[Nott](https://github.com/MeioseiP/meioseiproject/wiki/Nott)
+[Nott (TrES-2b)](https://github.com/MeioseiP/meioseiproject/wiki/Nott-(TrES-2b))
 
-[Iansan ()](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-())
+[Iansan (HD 189733 b)](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-(HD-189733-b))
 
-[Badé ()](https://github.com/MeioseiP/meioseiproject/wiki/Badé-())
+[Badé (KELT-9b)](https://github.com/MeioseiP/meioseiproject/wiki/Badé-(KELT-9b))
 
 (#69) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
 
