@@ -140,6 +140,8 @@
 
 (#56) [Nemesis](https://github.com/MeioseiP/meioseiproject/wiki/Nemesis)
 
+(#  ) [Gliese 915](https://github.com/MeioseiP/meioseiproject/wiki/Gliese-915)
+
 (#57) [Sirius](https://github.com/MeioseiP/meioseiproject/wiki/Sirius)
 
 (#58) [Copernicus](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus)
@@ -154,11 +156,11 @@
 
 (#63) [Lipperhey](https://github.com/MeioseiP/meioseiproject/wiki/Lipperhey)
 
-(#64) [Gliese 915](https://github.com/MeioseiP/meioseiproject/wiki/Gliese-915)
-
 (#65) [Inanna](https://github.com/MeioseiP/meioseiproject/wiki/59-Virginis (Inanna))
 
 (#66) [Nanaya](https://github.com/MeioseiP/meioseiproject/wiki/GJ-504-b (Nanaya))
+
+[Phoenicia](https://github.com/MeioseiP/meioseiproject/wiki/Phoenicia)
 
 (#67) [Beirut](https://github.com/MeioseiP/meioseiproject/wiki/Beirut)
 
@@ -192,19 +194,13 @@
 
 (#82) [TRAPPIST-1g (Gleti)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1g (Gleti))
 
-(#83) [TRAPPIST-1h (Hammadi)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A (Hammadi))
-
-(#84) [Methuselah](https://github.com/MeioseiP/meioseiproject/wiki/Methuselah)
-
-(#85) [J1407b (Endovelicus)](https://github.com/MeioseiP/meioseiproject/wiki/J1407b (Endovelicus))
-
-(#86) [Kepler-452b (Terra)](https://github.com/MeioseiP/meioseiproject/wiki/Kepler-452-b (Terra))
-
-(#87) [Qingluan](https://github.com/MeioseiP/meioseiproject/wiki/Qingluan)
+[Comets](https://github.com/MeioseiP/meioseiproject/wiki/Comets)
 
 (#88) [Shin'en](https://github.com/MeioseiP/meioseiproject/wiki/Shin'en)
 
-(#89) [Comets](https://github.com/MeioseiP/meioseiproject/wiki/Comets)
+[Black holes](https://github.com/MeioseiP/meioseiproject/wiki/Black-holes)
+
+[Nebula](https://github.com/MeioseiP/meioseiproject/wiki/Nebula)
 
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
@@ -328,8 +324,6 @@
 
 (#143) [Aquamarine](https://github.com/MeioseiP/meioseiproject/wiki/Aquamarine)
 
-(#144) [Amber](https://github.com/MeioseiP/meioseiproject/wiki/Amber)
-
 (#145) ???
 
 (#146) [Carnelian](https://github.com/MeioseiP/meioseiproject/wiki/Carnelian)
@@ -370,8 +364,6 @@
 
 (#163) [Fumiyo Kikuji](https://github.com/MeioseiP/meioseiproject/wiki/Fumiyo-Kikuji)
 
-(#164) [Gomi Terado](https://github.com/MeioseiP/meioseiproject/wiki/Gomi-Terado)
-
 (#165) [Momotaro](https://github.com/MeioseiP/meioseiproject/wiki/Momotaro)
 
 (#166) [Kimiko Amamiya](https://github.com/MeioseiP/meioseiproject/wiki/Kimiko-Amamiya)
@@ -392,29 +384,6 @@
 
 (#173) [Tsukuyomi](https://github.com/MeioseiP/meioseiproject/wiki/Tsukuyomi)
 
-(#174) [Ayame Nakamura](https://github.com/MeioseiP/meioseiproject/wiki/Ayame-Nakamura)
-
-(#175) [Yuzu Agawa](https://github.com/MeioseiP/meioseiproject/wiki/Yuzu-Agawa)
-
-(#176) [Fengli De](https://github.com/MeioseiP/meioseiproject/wiki/Fengli-De)
-
-(#177) [Yoshiki Onizuka](https://github.com/MeioseiP/meioseiproject/wiki/Yoshiki-Onizuka)
-
-(#178) [Daisuke Ishigaki](https://github.com/MeioseiP/meioseiproject/wiki/Daisuke-Ishigaki)
-
 (#179) [Misato Kikuji](https://github.com/MeioseiP/meioseiproject/wiki/Misato-Kikuji)
 
 (#180) ???
-
-(#181) [Oliver Canterville](https://github.com/MeioseiP/meioseiproject/wiki/Oliver-Canterville)
-
-# Other
-![20240830_075757](https://github.com/user-attachments/assets/ab49aaf3-7917-4ac2-89a1-f6307f4e403c)
-(#182) [Daichi](https://github.com/MeioseiP/meioseiproject/wiki/Daichi)
-
-![20240830_075822](https://github.com/user-attachments/assets/28db657c-2217-49e6-a413-c3d3bde5330c)
-(#183) [Kane](https://github.com/MeioseiP/meioseiproject/wiki/Kane)
-
-(#184) [Seji Kusuri](https://github.com/MeioseiP/meioseiproject/wiki/Seji-Kusuri)
-
-(#185) [Yukari Yudoku](https://github.com/MeioseiP/meioseiproject/wiki/Yukari-Yudoku)
