@@ -1,5 +1,5 @@
 ### With a portrait: 20
-### Total amount: 158
+### Total amount: 159
 # Cosmic Quest
 
 ![20240830_070130](https://github.com/user-attachments/assets/6c2c1d4c-a0af-40ad-beea-8f23fc072591)
@@ -110,98 +110,98 @@
 
 (#41) [Sirius](https://github.com/MeioseiP/meioseiproject/wiki/Sirius)
 
-(#42) [Copernicus](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus)
+(#42) [Mirzam](https://github.com/MeioseiP/meioseiproject/wiki/Mirzam)
 
-(#43) [Copernicus B](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus-B)
+(#43) [Copernicus](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus)
 
-(#44) [Galileo](https://github.com/MeioseiP/meioseiproject/wiki/Galileo)
+(#44) [Copernicus B](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus-B)
 
-(#45) [Brahe](https://github.com/MeioseiP/meioseiproject/wiki/Brahe)
+(#45) [Galileo](https://github.com/MeioseiP/meioseiproject/wiki/Galileo)
 
-(#46) [Harriot](https://github.com/MeioseiP/meioseiproject/wiki/Harriot)
+(#46) [Brahe](https://github.com/MeioseiP/meioseiproject/wiki/Brahe)
 
-(#47) [Lipperhey](https://github.com/MeioseiP/meioseiproject/wiki/Lipperhey)
+(#47) [Harriot](https://github.com/MeioseiP/meioseiproject/wiki/Harriot)
 
-(#48) [Fomalhaut](https://github.com/MeioseiP/meioseiproject/wiki/Fomalhaut)
+(#48) [Lipperhey](https://github.com/MeioseiP/meioseiproject/wiki/Lipperhey)
 
-(#49) [Enaiposha (GJ 1214 b)](https://github.com/MeioseiP/meioseiproject/wiki/Enaiposha-(GJ-1214-b))
+(#49) [Fomalhaut](https://github.com/MeioseiP/meioseiproject/wiki/Fomalhaut)
 
-(#50) [Inanna (59 Virginis)](https://github.com/MeioseiP/meioseiproject/wiki/Inanna-(59-Virginis))
+(#50) [Enaiposha (GJ 1214 b)](https://github.com/MeioseiP/meioseiproject/wiki/Enaiposha-(GJ-1214-b))
 
-(#51) [Nanaya (GJ 504 b)](https://github.com/MeioseiP/meioseiproject/wiki/Nanaya-(GJ-504-b))
+(#51) [Inanna (59 Virginis)](https://github.com/MeioseiP/meioseiproject/wiki/Inanna-(59-Virginis))
 
-(#52) [Phoenicia](https://github.com/MeioseiP/meioseiproject/wiki/Phoenicia)
+(#52) [Nanaya (GJ 504 b)](https://github.com/MeioseiP/meioseiproject/wiki/Nanaya-(GJ-504-b))
 
-(#53) [Beirut](https://github.com/MeioseiP/meioseiproject/wiki/Beirut)
+(#53) [Phoenicia](https://github.com/MeioseiP/meioseiproject/wiki/Phoenicia)
 
-(#54) [Cancri A.E.](https://github.com/MeioseiP/meioseiproject/wiki/Cancri-A.E.)
+(#54) [Beirut](https://github.com/MeioseiP/meioseiproject/wiki/Beirut)
 
-(#55) [Nott (TrES-2b)](https://github.com/MeioseiP/meioseiproject/wiki/Nott-(TrES-2b))
+(#55) [Cancri A.E.](https://github.com/MeioseiP/meioseiproject/wiki/Cancri-A.E.)
 
-(#56) [Iansan (HD 189733 b)](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-(HD-189733-b))
+(#56) [Nott (TrES-2b)](https://github.com/MeioseiP/meioseiproject/wiki/Nott-(TrES-2b))
 
-(#57) [Badé (KELT-9b)](https://github.com/MeioseiP/meioseiproject/wiki/Badé-(KELT-9b))
+(#57) [Iansan (HD 189733 b)](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-(HD-189733-b))
 
-(#58) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
+(#58) [Badé (KELT-9b)](https://github.com/MeioseiP/meioseiproject/wiki/Badé-(KELT-9b))
 
-(#59) [Betelgeuse](https://github.com/MeioseiP/meioseiproject/wiki/Betelgeuse)
+(#59) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
 
-(#60) ???
+(#60) [Betelgeuse](https://github.com/MeioseiP/meioseiproject/wiki/Betelgeuse)
 
 (#61) ???
 
-(#62) [Wōden (Pistol star)](https://github.com/MeioseiP/meioseiproject/wiki/Wōden-(Pistol-Star))
+(#62) ???
 
-(#63) [Alcyone](https://github.com/MeioseiP/meioseiproject/wiki/Alcyone)
+(#63) [Wōden (Pistol star)](https://github.com/MeioseiP/meioseiproject/wiki/Wōden-(Pistol-Star))
 
-(#64) [CoRoT-7A (Tinia)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A-(Tinia))
+(#64) [Alcyone](https://github.com/MeioseiP/meioseiproject/wiki/Alcyone)
 
-(#65) [CoRoT-7B (Uni)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B-(Uni))
+(#65) [CoRoT-7A (Tinia)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A-(Tinia))
 
-(#66) [CoRoT-7b (Suri)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b-(Suri))
+(#66) [CoRoT-7B (Uni)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7B-(Uni))
 
-(#67) [CoRoT-7c (Hercle)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c-(Hercle))
+(#67) [CoRoT-7b (Suri)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7b-(Suri))
 
-(#68) [CoRoT-7d (Menrva)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d-(Menrva))
+(#68) [CoRoT-7c (Hercle)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7c-(Hercle))
 
-(#69) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A-(Ananse))
+(#69) [CoRoT-7d (Menrva)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7d-(Menrva))
 
-(#70) [TRAPPIST-1b (Baawamnde)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1b-(Baawamnde))
+(#70) [TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A-(Ananse))
 
-(#71) [TRAPPIST-1c (Chiwara)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1c-(Chiwara))
+(#71) [TRAPPIST-1b (Baawamnde)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1b-(Baawamnde))
 
-(#72) [TRAPPIST-1d (Ditaolane)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1d-(Ditaolane))
+(#72) [TRAPPIST-1c (Chiwara)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1c-(Chiwara))
 
-(#73) [TRAPPIST-1e (Ekwensu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1e-(Ekwensu))
+(#73) [TRAPPIST-1d (Ditaolane)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1d-(Ditaolane))
 
-(#74) [TRAPPIST-1f (Foroforondu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1f-(Foroforondu))
+(#74) [TRAPPIST-1e (Ekwensu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1e-(Ekwensu))
 
-(#75) [TRAPPIST-1g (Gleti)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1g-(Gleti))
+(#75) [TRAPPIST-1f (Foroforondu)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1f-(Foroforondu))
 
-(#76) [Comets](https://github.com/MeioseiP/meioseiproject/wiki/Comets)
+(#76) [TRAPPIST-1g (Gleti)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1g-(Gleti))
 
-(#77) [Shin'en](https://github.com/MeioseiP/meioseiproject/wiki/Shin'en)
+(#77) [Comets](https://github.com/MeioseiP/meioseiproject/wiki/Comets)
 
-(#78) [Black holes](https://github.com/MeioseiP/meioseiproject/wiki/Black-holes)
+(#78) [Shin'en](https://github.com/MeioseiP/meioseiproject/wiki/Shin'en)
 
-(#79) [Nebula](https://github.com/MeioseiP/meioseiproject/wiki/Nebula)
+(#79) [Black holes](https://github.com/MeioseiP/meioseiproject/wiki/Black-holes)
+
+(#80) [Nebula](https://github.com/MeioseiP/meioseiproject/wiki/Nebula)
 
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
 
-(#80) [Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Mimuh)
+(#81) [Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Mimuh)
 
 ![20240830_074120](https://github.com/user-attachments/assets/24d7f434-4546-462f-9760-fd8d0ea0f609)
 
-(#81) [Hell Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Hell-Mimuh)
+(#82) [Hell Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Hell-Mimuh)
 
 ![20241005_181338](https://github.com/user-attachments/assets/d12e60fb-5485-4651-a2c9-b82958395fe4)
 
-(#82) [Shannyao Anmei](https://github.com/MeioseiP/meioseiproject/wiki/Shannyao-Anmei)
+(#83) [Shannyao Anmei](https://github.com/MeioseiP/meioseiproject/wiki/Shannyao-Anmei)
 
-(#83) [Killer](https://github.com/MeioseiP/meioseiproject/wiki/Killer)
-
-(#84) ???
+(#84) [Killer](https://github.com/MeioseiP/meioseiproject/wiki/Killer)
 
 (#85) ???
 
@@ -213,151 +213,153 @@
 
 (#89) ???
 
-(#90) [Talayah](https://github.com/MeioseiP/meioseiproject/wiki/Talayah)
+(#90) ???
 
-(#91) ???
+(#91) [Talayah](https://github.com/MeioseiP/meioseiproject/wiki/Talayah)
 
-(#92) [Marihuel](https://github.com/MeioseiP/meioseiproject/wiki/Marihuel)
+(#92) ???
 
-(#93) [Laelia](https://github.com/MeioseiP/meioseiproject/wiki/Laelia)
+(#93) [Marihuel](https://github.com/MeioseiP/meioseiproject/wiki/Marihuel)
 
-(#94) [Alheli](https://github.com/MeioseiP/meioseiproject/wiki/Alheli)
+(#94) [Laelia](https://github.com/MeioseiP/meioseiproject/wiki/Laelia)
 
-(#95) [Kernel d'Oro](https://github.com/MeioseiP/meioseiproject/wiki/Kernel-d'Oro)
+(#95) [Alheli](https://github.com/MeioseiP/meioseiproject/wiki/Alheli)
 
-(#96) [Aalto](https://github.com/MeioseiP/meioseiproject/wiki/Aalto)
+(#96) [Kernel d'Oro](https://github.com/MeioseiP/meioseiproject/wiki/Kernel-d'Oro)
 
-(#97) [Chantara](https://github.com/MeioseiP/meioseiproject/wiki/Chantara)
+(#97) [Aalto](https://github.com/MeioseiP/meioseiproject/wiki/Aalto)
 
-(#98) [Ammu](https://github.com/MeioseiP/meioseiproject/wiki/Ammu)
+(#98) [Chantara](https://github.com/MeioseiP/meioseiproject/wiki/Chantara)
 
-(#99) [Amabuye Yagaciro](https://github.com/MeioseiP/meioseiproject/wiki/Amabuye-Yagaciro)
+(#99) [Ammu](https://github.com/MeioseiP/meioseiproject/wiki/Ammu)
 
-(#100) [Edari Mantragatte](https://github.com/MeioseiP/meioseiproject/wiki/Edari-Mantragatte)
+(#100) [Amabuye Yagaciro](https://github.com/MeioseiP/meioseiproject/wiki/Amabuye-Yagaciro)
 
-(#101) [Hakuji](https://github.com/MeioseiP/meioseiproject/wiki/Hakuji)
+(#101) [Edari Mantragatte](https://github.com/MeioseiP/meioseiproject/wiki/Edari-Mantragatte)
 
-(#102) [Yami](https://github.com/MeioseiP/meioseiproject/wiki/Yami)
+(#102) [Hakuji](https://github.com/MeioseiP/meioseiproject/wiki/Hakuji)
 
-(#103) [Fukou no Inu](https://github.com/MeioseiP/meioseiproject/wiki/Fukou-no-Inu)
+(#103) [Yami](https://github.com/MeioseiP/meioseiproject/wiki/Yami)
 
-(#104) [Fleur de Morte](https://github.com/MeioseiP/meioseiproject/wiki/Fleur-de-Morte)
+(#104) [Fukou no Inu](https://github.com/MeioseiP/meioseiproject/wiki/Fukou-no-Inu)
 
-(#105) ???
+(#105) [Fleur de Morte](https://github.com/MeioseiP/meioseiproject/wiki/Fleur-de-Morte)
 
 (#106) ???
 
 (#107) ???
 
-(#108) [Laduru Rogaya](https://github.com/MeioseiP/meioseiproject/wiki/Laduru-Rogaya)
+(#108) ???
 
-(#109) ???
+(#109) [Laduru Rogaya](https://github.com/MeioseiP/meioseiproject/wiki/Laduru-Rogaya)
 
 (#110) ???
+
+(#111) ???
 
 # Bijou Story
 ![20240830_075845](https://github.com/user-attachments/assets/ceb541a8-5a35-4db4-aba5-57ca05c0bf15)
 
-(#111) [Graphitee](https://github.com/MeioseiP/Meiosei-Project/wiki/Graphitee)
+(#112) [Graphitee](https://github.com/MeioseiP/Meiosei-Project/wiki/Graphitee)
 
 ![20240830_081610](https://github.com/user-attachments/assets/6191ccea-7d9c-4c67-9894-7cb06df4e7f3)
 
-(#112) [Gemmy](https://github.com/MeioseiP/Meiosei-Project/wiki/Gemmy)
+(#113) [Gemmy](https://github.com/MeioseiP/Meiosei-Project/wiki/Gemmy)
 
 ![20240830_075907](https://github.com/user-attachments/assets/aac129dd-f429-40b6-856c-72f6a47fbded)
 
-(#113) [Emerald](https://github.com/MeioseiP/Meiosei-Project/wiki/Emerald)
+(#114) [Emerald](https://github.com/MeioseiP/Meiosei-Project/wiki/Emerald)
 
-(#114) [Almaz](https://github.com/MeioseiP/meioseiproject/wiki/Almaz)
+(#115) [Almaz](https://github.com/MeioseiP/meioseiproject/wiki/Almaz)
 
-(#115) [Ruby](https://github.com/MeioseiP/meioseiproject/wiki/Ruby)
+(#116) [Ruby](https://github.com/MeioseiP/meioseiproject/wiki/Ruby)
 
-(#116) [Sapphire](https://github.com/MeioseiP/meioseiproject/wiki/Sapphire)
+(#117) [Sapphire](https://github.com/MeioseiP/meioseiproject/wiki/Sapphire)
 
-(#117) [Padparadscha](https://github.com/MeioseiP/meioseiproject/wiki/Padparadscha)
+(#118) [Padparadscha](https://github.com/MeioseiP/meioseiproject/wiki/Padparadscha)
 
-(#118) [Dolomite](https://github.com/MeioseiP/meioseiproject/wiki/Dolomite)
+(#119) [Dolomite](https://github.com/MeioseiP/meioseiproject/wiki/Dolomite)
 
-(#119) ???
+(#120) ???
 
-(#120) [Citrine](https://github.com/MeioseiP/meioseiproject/wiki/Citrine)
+(#121) [Citrine](https://github.com/MeioseiP/meioseiproject/wiki/Citrine)
 
-(#121) ???
+(#122) ???
 
-(#122) [Detective Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Detective-Topaz)
+(#123) [Detective Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Detective-Topaz)
 
-(#123) [Onyx](https://github.com/MeioseiP/meioseiproject/wiki/Onyx)
+(#124) [Onyx](https://github.com/MeioseiP/meioseiproject/wiki/Onyx)
 
-(#124) [Sardonyx](https://github.com/MeioseiP/meioseiproject/wiki/Sardonyx)
+(#125) [Sardonyx](https://github.com/MeioseiP/meioseiproject/wiki/Sardonyx)
 
-(#125) [Spinel](https://github.com/MeioseiP/meioseiproject/wiki/Spinel)
+(#126) [Spinel](https://github.com/MeioseiP/meioseiproject/wiki/Spinel)
 
-(#126) [Benitoite](https://github.com/MeioseiP/meioseiproject/wiki/Benitoite)
+(#127) [Benitoite](https://github.com/MeioseiP/meioseiproject/wiki/Benitoite)
 
-(#127) [Phosphophyllite](https://github.com/MeioseiP/meioseiproject/wiki/Phosphophyllite)
+(#128) [Phosphophyllite](https://github.com/MeioseiP/meioseiproject/wiki/Phosphophyllite)
 
-(#128) [Amethyst](https://github.com/MeioseiP/meioseiproject/wiki/Amethyst)
+(#129) [Amethyst](https://github.com/MeioseiP/meioseiproject/wiki/Amethyst)
 
-(#129) ???
+(#130) ???
 
-(#130) [Corallie and Corallo](https://github.com/MeioseiP/meioseiproject/wiki/Corallie-and-Corallo)
+(#131) [Corallie and Corallo](https://github.com/MeioseiP/meioseiproject/wiki/Corallie-and-Corallo)
 
-(#131) [Pebble](https://github.com/MeioseiP/meioseiproject/wiki/Pebble)
+(#132) [Pebble](https://github.com/MeioseiP/meioseiproject/wiki/Pebble)
 
-(#132) [Jasper](https://github.com/MeioseiP/meioseiproject/wiki/Jasper)
+(#133) [Jasper](https://github.com/MeioseiP/meioseiproject/wiki/Jasper)
 
-(#133) [Aquamarine](https://github.com/MeioseiP/meioseiproject/wiki/Aquamarine)
+(#134) [Aquamarine](https://github.com/MeioseiP/meioseiproject/wiki/Aquamarine)
 
-(#134) [Carnelian](https://github.com/MeioseiP/meioseiproject/wiki/Carnelian)
+(#135) [Carnelian](https://github.com/MeioseiP/meioseiproject/wiki/Carnelian)
 
-(#135) [Cat's Eye](https://github.com/MeioseiP/meioseiproject/wiki/Cat's-Eye)
+(#136) [Cat's Eye](https://github.com/MeioseiP/meioseiproject/wiki/Cat's-Eye)
 
-(#136) [Milky Quartz](https://github.com/MeioseiP/meioseiproject/wiki/Milky-Quartz)
+(#137) [Milky Quartz](https://github.com/MeioseiP/meioseiproject/wiki/Milky-Quartz)
 
-(#137) [Black Agate](https://github.com/MeioseiP/meioseiproject/wiki/Black-Agate)
+(#138) [Black Agate](https://github.com/MeioseiP/meioseiproject/wiki/Black-Agate)
 
-(#138) [Yellow Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Yellow-Topaz)
+(#139) [Yellow Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Yellow-Topaz)
 
-(#139) [Iolite](https://github.com/MeioseiP/meioseiproject/wiki/Iolite)
+(#140) [Iolite](https://github.com/MeioseiP/meioseiproject/wiki/Iolite)
 
-(#140) [Star Ruby](https://github.com/MeioseiP/meioseiproject/wiki/Star-Ruby)
+(#141) [Star Ruby](https://github.com/MeioseiP/meioseiproject/wiki/Star-Ruby)
 
-(#141) [Black Kyanite](https://github.com/MeioseiP/meioseiproject/wiki/Black-Kyanite)
+(#142) [Black Kyanite](https://github.com/MeioseiP/meioseiproject/wiki/Black-Kyanite)
 
-(#142) [Sinter Chalcedony](https://github.com/MeioseiP/meioseiproject/wiki/Sinter-Chalcedony)
+(#143) [Sinter Chalcedony](https://github.com/MeioseiP/meioseiproject/wiki/Sinter-Chalcedony)
 
-(#143) ???
+(#144) ???
 
-(#144) [Azurite](https://github.com/MeioseiP/meioseiproject/wiki/Azurite)
+(#145) [Azurite](https://github.com/MeioseiP/meioseiproject/wiki/Azurite)
 
-(#145) [Azurite 2](https://github.com/MeioseiP/meioseiproject/wiki/Azurite-2)
+(#146) [Azurite 2](https://github.com/MeioseiP/meioseiproject/wiki/Azurite-2)
 
-(#146) ???
+(#147) ???
 
 # Chrysanthemum night
 
-(#147) [Fumiyo Kikuji](https://github.com/MeioseiP/meioseiproject/wiki/Fumiyo-Kikuji)
+(#148) [Fumiyo Kikuji](https://github.com/MeioseiP/meioseiproject/wiki/Fumiyo-Kikuji)
 
-(#148) [Momotaro](https://github.com/MeioseiP/meioseiproject/wiki/Momotaro)
+(#149) [Momotaro](https://github.com/MeioseiP/meioseiproject/wiki/Momotaro)
 
-(#149) [Kimiko Amamiya](https://github.com/MeioseiP/meioseiproject/wiki/Kimiko-Amamiya)
+(#150) [Kimiko Amamiya](https://github.com/MeioseiP/meioseiproject/wiki/Kimiko-Amamiya)
 
-(#150) [Chul Byun](https://github.com/MeioseiP/meioseiproject/wiki/Chul-Byun)
+(#151) [Chul Byun](https://github.com/MeioseiP/meioseiproject/wiki/Chul-Byun)
 
-(#151) [Pumpkin](https://github.com/MeioseiP/meioseiproject/wiki/Pumpkin)
+(#152) [Pumpkin](https://github.com/MeioseiP/meioseiproject/wiki/Pumpkin)
 
-(#152) [Jenny](https://github.com/MeioseiP/meioseiproject/wiki/Jenny)
+(#153) [Jenny](https://github.com/MeioseiP/meioseiproject/wiki/Jenny)
 
-(#153) [Doufu Ru](https://github.com/MeioseiP/meioseiproject/wiki/Doufu-Ru)
+(#154) [Doufu Ru](https://github.com/MeioseiP/meioseiproject/wiki/Doufu-Ru)
 
 ![20241106_121311](https://github.com/user-attachments/assets/1d5de261-a255-41fd-a819-fd4c256f4c77)
 
-(#154) [Jun Guang](https://github.com/MeioseiP/meioseiproject/wiki/Jun-Guang)
+(#155) [Jun Guang](https://github.com/MeioseiP/meioseiproject/wiki/Jun-Guang)
 
-(#155) [Kiki](https://github.com/MeioseiP/meioseiproject/wiki/Kiki)
+(#156) [Kiki](https://github.com/MeioseiP/meioseiproject/wiki/Kiki)
 
-(#156) [Tsukuyomi](https://github.com/MeioseiP/meioseiproject/wiki/Tsukuyomi)
+(#157) [Tsukuyomi](https://github.com/MeioseiP/meioseiproject/wiki/Tsukuyomi)
 
-(#157) [Misato Kikuji](https://github.com/MeioseiP/meioseiproject/wiki/Misato-Kikuji)
+(#158) [Misato Kikuji](https://github.com/MeioseiP/meioseiproject/wiki/Misato-Kikuji)
 
-(#158) ???
+(#159) ???
