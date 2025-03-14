@@ -1,0 +1,29 @@
+![europa](https://github.com/user-attachments/assets/26917edd-2f31-4c09-b8fb-0e744f136451)
+
+> I wish to visit other stellar systems!☆
+
+## Race: astral (moon-type)
+## Age: countless/adult
+## Gender: female
+## Pronouns: she/her
+## Favourite food: Dauphiné Ravioli
+## Weapon of choice: chisel
+## Hobby: sculpting (as of now...)
+## Year of creation: 2022
+
+#   Young stylish moon, full of energy!☆ Europa wants to live her astral life to the fullest, so she is always busy trying out various hobbies and activities. Europa  Europa's open-mindedness, however, often clashes with a more traditional worldview of her planet Jupiter, who is like a parental figure to her. Still, they do care about each other deeply. Overall, Europa is friendly and outgoing!☆
+ (Just a tiiiiiny bit perfectionistic.)
+
+## Relationships:
+
+![jupiter](https://github.com/user-attachments/assets/f566de56-5b86-4f15-8017-1d2ee8e3f2e3)
+
+[Jupiter](https://github.com/MeioseiP/meioseiproject/wiki/Jupiter)
+
+[Callisto](https://github.com/MeioseiP/meioseiproject/wiki/Callisto)
+
+[Io](https://github.com/MeioseiP/meioseiproject/wiki/Io)
+
+[Vesta](https://github.com/MeioseiP/meioseiproject/wiki/Vesta)
+
+[Cancri A.E.](https://github.com/MeioseiP/meioseiproject/wiki/Cancri-A.E.)
