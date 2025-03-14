@@ -11,8 +11,7 @@
 ## Favourite programming language?: Io
 ## Year of creation: 2022
 
-#   Loading file "Io_description.txt"... Loading completed! 
-#   A little cheerful robot.☆ Io was gifted to the Solar System by one star mechanic, and since then she has been working at Jupiter's shrine. Io's skills are mostly focused on housework, but, perhaps, she has hidden destructive potential...?
+#   Loading file "Io_description.txt"... Loading completed! A little cheerful robot.☆ Io was gifted to the Solar System by one star mechanic, and since then she has been working at Jupiter's shrine. Io's skills are mostly focused on housework, but, perhaps, she has hidden destructive potential...?
  Secretly, Io's hair is full of liquid sulfur!
 End_of_text
 
