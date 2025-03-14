@@ -1,4 +1,4 @@
-### With a portrait: 
+### With a portrait: 20
 ### Total amount: 158
 # Cosmic Quest
 
