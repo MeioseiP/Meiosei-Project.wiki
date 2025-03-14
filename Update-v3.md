@@ -15,5 +15,5 @@ I know, 2 characters is not many at all, but let me explain... Initially, I also
   That is why I decided to get rid of the "Other" section in my character list, and that is why Kane and Daichi are not in the list anymore... I am sorry for that, but I just do not feel strong connection to these 4 anymore.
   But! In the next update of the site I am still going to add 2 or 4 new characters. Who will it be, you wonder?~ Stay tuned to find out!
 
-  Also... I think that I am going to take a break from my Youtube and Bandlab (not like I was very active in these social media...). I plan on starting to post my art, when I finish from 50% to 80% of the character portraits on my site.
+  Also... I think that I am going to take a break from Youtube and Bandlab (not like I was very active in these social media...). I plan on starting to post my art, when I finish from 50% to 80% of the character portraits on my site.
  Well, I guess, that is all for now...? I will continues working on v4 update then. Bye-bye!☆
