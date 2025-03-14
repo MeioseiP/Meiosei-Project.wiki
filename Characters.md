@@ -3,36 +3,47 @@
 # Cosmic Quest
 
 ![20240830_070130](https://github.com/user-attachments/assets/6c2c1d4c-a0af-40ad-beea-8f23fc072591)
+
 (#1) [Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
 
 ![20240830_070727](https://github.com/user-attachments/assets/c9297db2-5aeb-4c41-9692-a3d9132baf1c)
+
 (#2) [Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
 
 ![20240830_075403](https://github.com/user-attachments/assets/993d09cd-4cdd-4772-beb6-00e72ccb405e)
+
 (#3) [Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
 
 ![20240918_130038](https://github.com/user-attachments/assets/f91df05f-eb16-4deb-b89f-432bc985613c)
+
 (#4) [Venus](https://github.com./MeioseiP/Meiosei-Project/wiki/Venus)
 
 ![20240830_075656](https://github.com/user-attachments/assets/551f2454-5691-4477-a1f3-b77e53579295)
+
 (#5) [Earth](https://github.com/MeioseiP/Meiosei-Project/wiki/Earth)
 
 ![20240830_075719](https://github.com/user-attachments/assets/d0566b25-bbfa-45d1-920e-70cd3d5363d8)
+
 (#6) [Mars](https://github.com/MeioseiP/Meiosei-Project/wiki/Mars)
 
 ![20240830_075738](https://github.com/user-attachments/assets/0797dd13-c417-4912-91c3-649f491305a2)
+
 (#7) [Jupiter](https://github.com/MeioseiP/Meiosei-Project/wiki/Jupiter)
 
 ![20241106_122244](https://github.com/user-attachments/assets/8d8ca880-cc6a-48d2-8f48-2525b5375a7e)
+
 (#8) [Saturn](https://github.com/MeioseiP/meioseiproject/wiki/Saturn)
 
 ![20240925_195737](https://github.com/user-attachments/assets/66e7e7e6-aee1-4632-b883-b0880f3bfb30)
+
 (#9) [Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
 
 ![20241004_163247](https://github.com/user-attachments/assets/ab8ee95d-44cb-403b-a0d1-7953752d3b0c)
+
 (#10) [Neptune](https://github.com/MeioseiP/meioseiproject/wiki/Neptune)
 
 ![20241030_110445](https://github.com/user-attachments/assets/6f1b5c60-4d9b-4f46-b79f-a3ec36195d96)
+
 (#11) [Pluto](https://github.com/MeioseiP/meioseiproject/wiki/Pluto)
 
 (#12) [Makemake](https://github.com/MeioseiP/meioseiproject/wiki/Makemake)
@@ -193,12 +204,15 @@
 
 # Tanoku
 ![20240830_073855](https://github.com/user-attachments/assets/6805d327-8f86-4285-b2b0-66bb7a45c8cb)
+
 (#90) [Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Mimuh)
 
 ![20240830_074120](https://github.com/user-attachments/assets/24d7f434-4546-462f-9760-fd8d0ea0f609)
+
 (#91) [Hell Mimuh](https://github.com/MeioseiP/meioseiproject/wiki/Hell-Mimuh)
 
 ![20241005_181338](https://github.com/user-attachments/assets/d12e60fb-5485-4651-a2c9-b82958395fe4)
+
 (#92) [Shannyao Anmei](https://github.com/MeioseiP/meioseiproject/wiki/Shannyao-Anmei)
 
 (#93) [Killer](https://github.com/MeioseiP/meioseiproject/wiki/Killer)
@@ -259,12 +273,15 @@
 
 # Bijou Story
 ![20240830_075845](https://github.com/user-attachments/assets/ceb541a8-5a35-4db4-aba5-57ca05c0bf15)
+
 (#121) [Graphitee](https://github.com/MeioseiP/Meiosei-Project/wiki/Graphitee)
 
 ![20240830_081610](https://github.com/user-attachments/assets/6191ccea-7d9c-4c67-9894-7cb06df4e7f3)
+
 (#122) [Gemmy](https://github.com/MeioseiP/Meiosei-Project/wiki/Gemmy)
 
 ![20240830_075907](https://github.com/user-attachments/assets/aac129dd-f429-40b6-856c-72f6a47fbded)
+
 (#123) [Emerald](https://github.com/MeioseiP/Meiosei-Project/wiki/Emerald)
 
 (#124) [Almaz](https://github.com/MeioseiP/meioseiproject/wiki/Almaz)
@@ -364,6 +381,7 @@
 (#170) [Doufu Ru](https://github.com/MeioseiP/meioseiproject/wiki/Doufu-Ru)
 
 ![20241106_121311](https://github.com/user-attachments/assets/1d5de261-a255-41fd-a819-fd4c256f4c77)
+
 (#171) [Jun Guang](https://github.com/MeioseiP/meioseiproject/wiki/Jun-Guang)
 
 (#172) [Kiki](https://github.com/MeioseiP/meioseiproject/wiki/Kiki)
