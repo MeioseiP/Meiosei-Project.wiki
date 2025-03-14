@@ -16,11 +16,13 @@
 
 ## Relationships:
 
-![jupiter](https://github.com/user-attachments/assets/f566de56-5b86-4f15-8017-1d2ee8e3f2e3)
+![20241106_122244](https://github.com/user-attachments/assets/8d8ca880-cc6a-48d2-8f48-2525b5375a7e)
 
 [Jupiter](https://github.com/MeioseiP/meioseiproject/wiki/Jupiter)
 
 [Callisto](https://github.com/MeioseiP/meioseiproject/wiki/Callisto)
+
+![20250312_142134](https://github.com/user-attachments/assets/412a57a1-25b5-4a7b-aec5-72fe7ada7b56)
 
 [Io](https://github.com/MeioseiP/meioseiproject/wiki/Io)
 
