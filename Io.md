@@ -30,7 +30,7 @@ End_of_text
 
 [Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
 
-[TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A (Ananse))
+[TRAPPIST-1A (Ananse)](https://github.com/MeioseiP/meioseiproject/wiki/TRAPPIST-1A-(Ananse))
 
 ![20240830_075403](https://github.com/user-attachments/assets/6599d185-c76c-4417-b21d-863d531b06a0)
 
