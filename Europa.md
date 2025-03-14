@@ -16,7 +16,7 @@
 
 ## Relationships:
 
-![20241106_122244](https://github.com/user-attachments/assets/8d8ca880-cc6a-48d2-8f48-2525b5375a7e)
+![20240830_075738](https://github.com/user-attachments/assets/677812b1-d51d-4b96-840c-631243a4c7bf)
 
 [Jupiter](https://github.com/MeioseiP/meioseiproject/wiki/Jupiter)
 
