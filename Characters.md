@@ -50,79 +50,79 @@
 
 (#13) [Eris](https://github.com/MeioseiP/meioseiproject/wiki/Eris)
 
-(#16) [Sedna](https://github.com/MeioseiP/meioseiproject/wiki/Sedna)
+(#14) [Sedna](https://github.com/MeioseiP/meioseiproject/wiki/Sedna)
 
-(#18) [Phobos and Deimos](https://github.com/MeioseiP/meioseiproject/wiki/Phobos-and-Deimos)
+(#15) [Phobos and Deimos](https://github.com/MeioseiP/meioseiproject/wiki/Phobos-and-Deimos)
 
-(#19) [Ganymede](https://github.com/MeioseiP/meioseiproject/wiki/Ganymede)
+(#16) [Ganymede](https://github.com/MeioseiP/meioseiproject/wiki/Ganymede)
 
-(#20) [Callisto](https://github.com/MeioseiP/meioseiproject/wiki/Callisto)
+(#17) [Callisto](https://github.com/MeioseiP/meioseiproject/wiki/Callisto)
 
 ![20250310_090746](https://github.com/user-attachments/assets/ed0b962c-ad9d-4def-b11d-c46f877f76c6)
 
-(#21) [Europa](https://github.com/MeioseiP/meioseiproject/wiki/Europa)
+(#18) [Europa](https://github.com/MeioseiP/meioseiproject/wiki/Europa)
 
 ![20250312_142134](https://github.com/user-attachments/assets/412a57a1-25b5-4a7b-aec5-72fe7ada7b56)
 
-(#22) [Io](https://github.com/MeioseiP/meioseiproject/wiki/Io)
+(#19) [Io](https://github.com/MeioseiP/meioseiproject/wiki/Io)
 
-(#23) [Titan](https://github.com/MeioseiP/meioseiproject/wiki/Titan)
+(#20) [Titan](https://github.com/MeioseiP/meioseiproject/wiki/Titan)
 
-(#25) [Rhea](https://github.com/MeioseiP/meioseiproject/wiki/Rhea)
+(#21) [Rhea](https://github.com/MeioseiP/meioseiproject/wiki/Rhea)
 
-(#26) [Janus](https://github.com/MeioseiP/meioseiproject/wiki/Janus)
+(#22) [Janus](https://github.com/MeioseiP/meioseiproject/wiki/Janus)
 
-(#27) [Titania](https://github.com/MeioseiP/meioseiproject/wiki/Titania)
+(#23) [Titania](https://github.com/MeioseiP/meioseiproject/wiki/Titania)
 
-(#28) [Oberon](https://github.com/MeioseiP/meioseiproject/wiki/Oberon)
+(#24) [Oberon](https://github.com/MeioseiP/meioseiproject/wiki/Oberon)
 
-(#29) [Umbriel](https://github.com/MeioseiP/meioseiproject/wiki/Umbriel)
+(#25) [Umbriel](https://github.com/MeioseiP/meioseiproject/wiki/Umbriel)
 
-(#32) [Triton](https://github.com/MeioseiP/meioseiproject/wiki/Triton)
+(#26) [Triton](https://github.com/MeioseiP/meioseiproject/wiki/Triton)
 
-(#36) [Dysnomia](https://github.com/MeioseiP/meioseiproject/wiki/Dysnomia)
+(#27) [Dysnomia](https://github.com/MeioseiP/meioseiproject/wiki/Dysnomia)
 
-(#38) [Ceres](https://github.com/MeioseiP/meioseiproject/wiki/Ceres)
+(#28) [Ceres](https://github.com/MeioseiP/meioseiproject/wiki/Ceres)
 
-(#39) [Vesta](https://github.com/MeioseiP/meioseiproject/wiki/Vesta)
+(#29) [Vesta](https://github.com/MeioseiP/meioseiproject/wiki/Vesta)
 
-(#41) [Juno](https://github.com/MeioseiP/meioseiproject/wiki/Juno)
+(#30) [Juno](https://github.com/MeioseiP/meioseiproject/wiki/Juno)
 
-(#42) [Hygiea](https://github.com/MeioseiP/meioseiproject/wiki/Hygiea)
+(#31) [Hygiea](https://github.com/MeioseiP/meioseiproject/wiki/Hygiea)
 
-(#44) [Eunomia](https://github.com/MeioseiP/meioseiproject/wiki/Eunomia)
+(#32) [Eunomia](https://github.com/MeioseiP/meioseiproject/wiki/Eunomia)
 
-(#45) [Themis](https://github.com/MeioseiP/meioseiproject/wiki/Themis)
+(#33) [Themis](https://github.com/MeioseiP/meioseiproject/wiki/Themis)
 
-(#46) [Astraea](https://github.com/MeioseiP/meioseiproject/wiki/Astraea)
+(#34) [Astraea](https://github.com/MeioseiP/meioseiproject/wiki/Astraea)
 
-(#50) [Galatea](https://github.com/MeioseiP/meioseiproject/wiki/Galatea)
+(#35) [Galatea](https://github.com/MeioseiP/meioseiproject/wiki/Galatea)
 
-(#51) [Hephaistos](https://github.com/MeioseiP/meioseiproject/wiki/Hephaistos)
+(#36) [Hephaistos](https://github.com/MeioseiP/meioseiproject/wiki/Hephaistos)
 
-(#55) [Theia](https://github.com/MeioseiP/meioseiproject/wiki/Theia)
+(#37) [Theia](https://github.com/MeioseiP/meioseiproject/wiki/Theia)
 
-(#56) [Nemesis](https://github.com/MeioseiP/meioseiproject/wiki/Nemesis)
+(#38) [Nemesis](https://github.com/MeioseiP/meioseiproject/wiki/Nemesis)
 
-(#  ) [Gliese 915](https://github.com/MeioseiP/meioseiproject/wiki/Gliese-915)
+(#39) [Gliese 915](https://github.com/MeioseiP/meioseiproject/wiki/Gliese-915)
 
-[Rigel](https://github.com/MeioseiP/meioseiproject/wiki/Rigel)
+(#40) [Rigel](https://github.com/MeioseiP/meioseiproject/wiki/Rigel)
 
-(#57) [Sirius](https://github.com/MeioseiP/meioseiproject/wiki/Sirius)
+(#41) [Sirius](https://github.com/MeioseiP/meioseiproject/wiki/Sirius)
 
-(#58) [Copernicus](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus)
+(#42) [Copernicus](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus)
 
-(#59) [Copernicus B](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus-B)
+(#43) [Copernicus B](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus-B)
 
-(#60) [Galileo](https://github.com/MeioseiP/meioseiproject/wiki/Galileo)
+(#44) [Galileo](https://github.com/MeioseiP/meioseiproject/wiki/Galileo)
 
-(#61) [Brahe](https://github.com/MeioseiP/meioseiproject/wiki/Brahe)
+(#45) [Brahe](https://github.com/MeioseiP/meioseiproject/wiki/Brahe)
 
-(#62) [Harriot](https://github.com/MeioseiP/meioseiproject/wiki/Harriot)
+(#46) [Harriot](https://github.com/MeioseiP/meioseiproject/wiki/Harriot)
 
-(#63) [Lipperhey](https://github.com/MeioseiP/meioseiproject/wiki/Lipperhey)
+(#47) [Lipperhey](https://github.com/MeioseiP/meioseiproject/wiki/Lipperhey)
 
-[Fomalhaut](https://github.com/MeioseiP/meioseiproject/wiki/Fomalhaut)
+(#48) [Fomalhaut](https://github.com/MeioseiP/meioseiproject/wiki/Fomalhaut)
 
 [Lakapati](https://github.com/MeioseiP/meioseiproject/wiki/Lakapati)
 
