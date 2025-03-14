@@ -64,7 +64,11 @@
 
 (#20) [Callisto](https://github.com/MeioseiP/meioseiproject/wiki/Callisto)
 
+![20250310_090746](https://github.com/user-attachments/assets/ed0b962c-ad9d-4def-b11d-c46f877f76c6)
+
 (#21) [Europa](https://github.com/MeioseiP/meioseiproject/wiki/Europa)
+
+![20250312_142134](https://github.com/user-attachments/assets/412a57a1-25b5-4a7b-aec5-72fe7ada7b56)
 
 (#22) [Io](https://github.com/MeioseiP/meioseiproject/wiki/Io)
 
