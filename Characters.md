@@ -50,13 +50,7 @@
 
 (#13) [Eris](https://github.com/MeioseiP/meioseiproject/wiki/Eris)
 
-(#14) [Quaoar](https://github.com/MeioseiP/meioseiproject/wiki/Quaoar)
-
-(#15) [Orcus](https://github.com/MeioseiP/meioseiproject/wiki/Orcus)
-
 (#16) [Sedna](https://github.com/MeioseiP/meioseiproject/wiki/Sedna)
-
-(#17) [Farfarout](https://github.com/MeioseiP/meioseiproject/wiki/Farfarout)
 
 (#18) [Phobos and Deimos](https://github.com/MeioseiP/meioseiproject/wiki/Phobos-and-Deimos)
 
@@ -86,45 +80,23 @@
 
 (#29) [Umbriel](https://github.com/MeioseiP/meioseiproject/wiki/Umbriel)
 
-(#30) [Ariel](https://github.com/MeioseiP/meioseiproject/wiki/Ariel)
-
-(#31) [Puck](https://github.com/MeioseiP/meioseiproject/wiki/Puck)
-
 (#32) [Triton](https://github.com/MeioseiP/meioseiproject/wiki/Triton)
 
-(#33) [Nix](https://github.com/MeioseiP/meioseiproject/wiki/Nix)
-
-(#34) [Styx](https://github.com/MeioseiP/meioseiproject/wiki/Styx)
-
-(#35) [Cerberus](https://github.com/MeioseiP/meioseiproject/wiki/Cerberus)
-
 (#36) [Dysnomia](https://github.com/MeioseiP/meioseiproject/wiki/Dysnomia)
-
-(#37) [Vanth](https://github.com/MeioseiP/meioseiproject/wiki/Vanth)
 
 (#38) [Ceres](https://github.com/MeioseiP/meioseiproject/wiki/Ceres)
 
 (#39) [Vesta](https://github.com/MeioseiP/meioseiproject/wiki/Vesta)
 
-(#40) [Pallas](https://github.com/MeioseiP/meioseiproject/wiki/Pallas)
-
 (#41) [Juno](https://github.com/MeioseiP/meioseiproject/wiki/Juno)
 
 (#42) [Hygiea](https://github.com/MeioseiP/meioseiproject/wiki/Hygiea)
-
-(#43) [Itokawa](https://github.com/MeioseiP/meioseiproject/wiki/Itokawa)
 
 (#44) [Eunomia](https://github.com/MeioseiP/meioseiproject/wiki/Eunomia)
 
 (#45) [Themis](https://github.com/MeioseiP/meioseiproject/wiki/Themis)
 
 (#46) [Astraea](https://github.com/MeioseiP/meioseiproject/wiki/Astraea)
-
-(#47) [Iris](https://github.com/MeioseiP/meioseiproject/wiki/Iris)
-
-(#48) [Eros](https://github.com/MeioseiP/meioseiproject/wiki/Eros)
-
-(#49) [Aphrodite](https://github.com/MeioseiP/meioseiproject/wiki/Aphrodite)
 
 (#50) [Galatea](https://github.com/MeioseiP/meioseiproject/wiki/Galatea)
 
@@ -134,13 +106,13 @@
 
 (#53) [Lemaitre](https://github.com/MeioseiP/meioseiproject/wiki/Lemaitre)
 
-(#54) [Scarlatti](https://github.com/MeioseiP/meioseiproject/wiki/Scarlatti)
-
 (#55) [Theia](https://github.com/MeioseiP/meioseiproject/wiki/Theia)
 
 (#56) [Nemesis](https://github.com/MeioseiP/meioseiproject/wiki/Nemesis)
 
 (#  ) [Gliese 915](https://github.com/MeioseiP/meioseiproject/wiki/Gliese-915)
+
+[Rigel](https://github.com/MeioseiP/meioseiproject/wiki/Rigel)
 
 (#57) [Sirius](https://github.com/MeioseiP/meioseiproject/wiki/Sirius)
 
@@ -156,9 +128,13 @@
 
 (#63) [Lipperhey](https://github.com/MeioseiP/meioseiproject/wiki/Lipperhey)
 
-(#65) [Inanna](https://github.com/MeioseiP/meioseiproject/wiki/59-Virginis (Inanna))
+[Fomalhaut](https://github.com/MeioseiP/meioseiproject/wiki/Fomalhaut)
 
-(#66) [Nanaya](https://github.com/MeioseiP/meioseiproject/wiki/GJ-504-b (Nanaya))
+[Lakapati](https://github.com/MeioseiP/meioseiproject/wiki/Lakapati)
+
+(#65) [59 Virginis (Inanna)](https://github.com/MeioseiP/meioseiproject/wiki/59-Virginis (Inanna))
+
+(#66) [GJ 504 b (Nanaya)](https://github.com/MeioseiP/meioseiproject/wiki/GJ-504-b (Nanaya))
 
 [Phoenicia](https://github.com/MeioseiP/meioseiproject/wiki/Phoenicia)
 
@@ -166,9 +142,23 @@
 
 (#68) [Cancri A.E.](https://github.com/MeioseiP/meioseiproject/wiki/Cancri-A.E.)
 
+[Nott](https://github.com/MeioseiP/meioseiproject/wiki/Nott)
+
+[Iansan()](https://github.com/MeioseiP/meioseiproject/wiki/Iansan-())
+
+[Badé()](https://github.com/MeioseiP/meioseiproject/wiki/Badé-())
+
 (#69) [Aldebaran](https://github.com/MeioseiP/meioseiproject/wiki/Aldebaran)
 
 (#70) [Betelgeuse](https://github.com/MeioseiP/meioseiproject/wiki/Betelgeuse)
+
+(#) ???
+
+(#) ???
+
+(#) [Wōden (Pistol star)](https://github.com/MeioseiP/meioseiproject/wiki/Wōden-(Pistol-Star))
+
+[Alcyone](https://github.com/MeioseiP/meioseiproject/wiki/Alcyone)
 
 (#71) [CoRoT-7A (Tinia)](https://github.com/MeioseiP/meioseiproject/wiki/CoRoT-7A (Tinia))
 
@@ -294,13 +284,11 @@
 
 (#128) [Dolomite](https://github.com/MeioseiP/meioseiproject/wiki/Dolomite)
 
-(#129) [Salt](https://github.com/MeioseiP/meioseiproject/wiki/Salt)
-
 (#130) ???
 
 (#131) [Citrine](https://github.com/MeioseiP/meioseiproject/wiki/Citrine)
 
-(#132) ???
+(#13) ???
 
 (#133) [Detective Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Detective-Topaz)
 
@@ -311,6 +299,8 @@
 (#136) [Spinel](https://github.com/MeioseiP/meioseiproject/wiki/Spinel)
 
 (#137) [Benitoite](https://github.com/MeioseiP/meioseiproject/wiki/Benitoite)
+
+(#) [Phosphophyllite](https://github.com/MeioseiP/meioseiproject/wiki/Phosphophyllite)
 
 (#138) [Amethyst](https://github.com/MeioseiP/meioseiproject/wiki/Amethyst)
 
@@ -324,8 +314,6 @@
 
 (#143) [Aquamarine](https://github.com/MeioseiP/meioseiproject/wiki/Aquamarine)
 
-(#145) ???
-
 (#146) [Carnelian](https://github.com/MeioseiP/meioseiproject/wiki/Carnelian)
 
 (#147) [Cat's Eye](https://github.com/MeioseiP/meioseiproject/wiki/Cat's-Eye)
@@ -333,8 +321,6 @@
 (#148) [Milky Quartz](https://github.com/MeioseiP/meioseiproject/wiki/Milky-Quartz)
 
 (#149) [Black Agate](https://github.com/MeioseiP/meioseiproject/wiki/Black-Agate)
-
-(#150) ???
 
 (#151) [Yellow Topaz](https://github.com/MeioseiP/meioseiproject/wiki/Yellow-Topaz)
 
@@ -352,11 +338,7 @@
 
 (#158) [Azurite 2](https://github.com/MeioseiP/meioseiproject/wiki/Azurite-2)
 
-(#159) [Bixbite](https://github.com/MeioseiP/meioseiproject/wiki/Bixbite)
-
 (#160) ???
-
-(#161) ???
 
 (#162) ???
 
