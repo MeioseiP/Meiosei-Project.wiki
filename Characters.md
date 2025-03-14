@@ -1,5 +1,5 @@
-### With a portrait: 20
-### Total amount: 185
+### With a portrait: 
+### Total amount: 158
 # Cosmic Quest
 
 ![20240830_070130](https://github.com/user-attachments/assets/6c2c1d4c-a0af-40ad-beea-8f23fc072591)
