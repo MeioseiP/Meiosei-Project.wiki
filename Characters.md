@@ -50,7 +50,7 @@
 
 (#13) [Eris](https://github.com/MeioseiP/meioseiproject/wiki/Eris)
 
-(#14) [Sedna](https://github.com/MeioseiP/meioseiproject/wiki/Sedna)
+(#14) ???
 
 (#15) [Phobos and Deimos](https://github.com/MeioseiP/meioseiproject/wiki/Phobos-and-Deimos)
 
