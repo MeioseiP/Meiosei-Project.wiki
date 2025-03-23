@@ -2,7 +2,7 @@
 ***
 ![Tiny](https://github.com/user-attachments/assets/c6559d6c-a1dc-4fc3-9cd9-e7137c35d9ab)
 
-(24.03.2025) (Tinia!☆ He is sort of a big shot in Taevassen.(U_U ))
+(24.03.2025) (Tinia!☆ He is sort of a big shot in Taevassen.( ─ v ─)🍺)
 ***
 ![20250202_144819](https://github.com/user-attachments/assets/ea03e76b-726c-42eb-9f36-850d4b187fdd)
 
