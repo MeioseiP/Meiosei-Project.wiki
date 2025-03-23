@@ -1,5 +1,9 @@
 # 2025
 ***
+![Tiny](https://github.com/user-attachments/assets/c6559d6c-a1dc-4fc3-9cd9-e7137c35d9ab)
+
+(24.03.2025) (Tinia!☆ He is sort of a big shot in Taevassen.(U_U ))
+***
 ![20250202_144819](https://github.com/user-attachments/assets/ea03e76b-726c-42eb-9f36-850d4b187fdd)
 
 (10.03.2025) (Only 1 character portrait is left for me to finish! So, update V3 will come out in 2 weeks approximately. And right now, here I present you... Brahe Fumu.☆ Or Fumbo. Or Mofu. Idk, how to call it. But here she is!💝 This is my first time sewing a plushie.~ I want to make a brother for her, but I do not have the time, nor the mindset. But maybe one day...)
