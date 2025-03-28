@@ -2,7 +2,7 @@
 ***
 ![Без названия500_20250302135718](https://github.com/user-attachments/assets/b807736a-22c1-47f5-9d7a-4dba53251c48)
 
-(28.03.2025) (Kero Kero!~☆ An unfinished sketch of Suwako Moriya from Touhou Project.🐸 I should have put it in the "Fanart" section, I know, but I am just not proud of this drawing enough...)
+(28.03.2025) (Kero Kero!~☆ An unfinished drawing of Suwako Moriya from Touhou Project.🐸 I should have put it in the "Fanart" section, I know, but I am just not proud of this drawing enough...)
 ***
 ![Tiny](https://github.com/user-attachments/assets/c6559d6c-a1dc-4fc3-9cd9-e7137c35d9ab)
 
