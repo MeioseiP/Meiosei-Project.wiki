@@ -1,5 +1,9 @@
 # 2025
 ***
+![Gothorita](https://github.com/user-attachments/assets/77d49636-44bd-4223-bc5a-319a0cd66f5b)
+
+(05.04.2025) (So, I finally played a Pokemon game for the first time (it was Pokemon Black 2, because I really wanted to see Colress-)! Gothorita is my favourite Pokemon as of now (I like its design a lot, it is cute!♡). I also tried learning how to use some art effects in IbisPaintX, and overall I am happy with the result!💫)
+***
 ![zundamn](https://github.com/user-attachments/assets/2549e413-1ed3-424c-8dbf-1d1d687f4218)
 
 (18.03.2025) (My favourite Bean!<3 I wonder if Zundamon's tail and hair taste like peas...🤔)
