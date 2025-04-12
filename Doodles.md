@@ -2,7 +2,7 @@
 ***
 ![Ananse☆](https://github.com/user-attachments/assets/62fa7332-ce7f-4cd8-8ffe-ce4468412d3b)
 
-(12.04.2025) (He will appear in Cosmic Quest 4.😼)
+(12.04.2025) (This fella will appear in Cosmic Quest 4.😼 (oh, the eyebrows...))
 ***
 ![Без названия500_20250302135718](https://github.com/user-attachments/assets/b807736a-22c1-47f5-9d7a-4dba53251c48)
 
