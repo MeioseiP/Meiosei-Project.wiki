@@ -1,5 +1,9 @@
 # 2025
 ***
+![Ananse☆](https://github.com/user-attachments/assets/62fa7332-ce7f-4cd8-8ffe-ce4468412d3b)
+
+(12.04.2025) (He will appear in Cosmic Quest 4.😼)
+***
 ![Без названия500_20250302135718](https://github.com/user-attachments/assets/b807736a-22c1-47f5-9d7a-4dba53251c48)
 
 (28.03.2025) (Kero Kero!~☆ An unfinished drawing of Suwako Moriya from Touhou Project.🐸 I should have put it in the "Fanart" section, I know, but I am just not proud of this drawing enough...)
