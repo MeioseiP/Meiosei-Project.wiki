@@ -2,7 +2,7 @@
 ***
 ![hnk Graphitee](https://github.com/user-attachments/assets/69e71348-0933-4165-9459-c632593bc8b9)
 
-(18.04.2025) (Houseki no Kuni is one of the best mangas I've ever read. (Unfortunately, I did not finish it :_3) I think that Graphitee and Phos from HNK would be rivals, if they lived in one universe.🤔) (25% of character portraits is ready!☆)
+(18.04.2025) (Houseki no Kuni is one of the best mangas I've ever read. (Unfortunately, I did not finish it :_3) I think that Graphitee and Phos from HNK would be rivals, if they lived in one universe.) (25% of character portraits is ready!☆)
 ***
 ![Ananse☆](https://github.com/user-attachments/assets/62fa7332-ce7f-4cd8-8ffe-ce4468412d3b)
 
