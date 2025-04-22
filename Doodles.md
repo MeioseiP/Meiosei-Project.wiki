@@ -1,5 +1,9 @@
 # 2025
 ***
+![Happy Earth Day!!!☆](https://github.com/user-attachments/assets/28784a13-51c5-40a5-a052-4f61865e3a1e)
+
+(It is the day of the best planet in the world — Earth Day!☆ Let's take care of our planet Earth and keep it safe and clean for future generations, because our planet is really unique.🌍💖) (This drawing is kind of an experiment ;3)
+***
 ![hnk Graphitee](https://github.com/user-attachments/assets/69e71348-0933-4165-9459-c632593bc8b9)
 
 (18.04.2025) (Houseki no Kuni is one of the best mangas I've ever read. (Unfortunately, I did not finish it :_3) I think that Graphitee and Phos from HNK would be rivals, if they lived in one universe.) (25% of character portraits is ready!☆)
