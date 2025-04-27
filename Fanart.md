@@ -10,7 +10,7 @@
 ***
 ![story of Undertale](https://github.com/user-attachments/assets/8e5b2d9c-4e93-40f7-8928-801cc236171d)
 
-(14.01.2025) (The ghost is sad... maybe it can be cheered up by a hug? I do not know what is happening. I hear a siren and I am scared... please, stay safe.💝)
+(14.01.2025) (The ghost is sad... maybe it can be cheered up by a hug?💝)
 ***
 ![krispy](https://github.com/user-attachments/assets/ebf11b43-3b0a-46d8-998d-6d7dfd8d7508)
 
