@@ -1,5 +1,11 @@
 # 2025
 ***
+![thesan](https://github.com/user-attachments/assets/451606d8-7505-4c36-88d9-11a8b60f7317)
+
+(03.05.2025) ("if I dive into
+the nuclear reactor
+then I can let it all go") (A small experiment. 50% of character portraits are ready!☆)
+***
 ![Happy Earth Day!!!☆](https://github.com/user-attachments/assets/28784a13-51c5-40a5-a052-4f61865e3a1e)
 
 (22.04.2025) (It is the day of the best planet in the world — Earth Day!☆ Let's take care of our planet Earth and keep it safe and clean for future generations, because our planet is really unique.🌍💖) (This drawing is kind of an experiment ;3)
