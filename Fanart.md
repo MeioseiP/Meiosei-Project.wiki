@@ -2,7 +2,7 @@
 ***
 ![wabanohara🌊🐟⛴](https://github.com/user-attachments/assets/b4afd6f0-74a8-4c17-9eb4-71e37836660e)
 
-(10.05.2025) (Watgbs is probably my favorite Okegom game, because I love sea animals and marine aesthetic!☆ I made this drawing in 2022... I want to redraw it.😠)
+(10.05.2025) (Watgbs is probably my favorite Okegom game, because I love sea animals and marine aesthetic!☆ I made this drawing in 2022... I want to redraw it.😠 Oh, and also now I have Reddit and Newgrounds!☆)
 ***
 ![Gothorita](https://github.com/user-attachments/assets/77d49636-44bd-4223-bc5a-319a0cd66f5b)
 
