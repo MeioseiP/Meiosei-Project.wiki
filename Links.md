@@ -1,3 +1,5 @@
 ## My social media
 * Youtube: https://youtube.com/@meioseip?si=Q60o-sT3Qvw93PdV
-* Bandlab: https://bnd.link/meioseip
+* Newgrounds: https://meioseip.newgrounds.com/
+* Reddit: MeioseiP
+* Bandlab (inactive): https://bnd.link/meioseip
