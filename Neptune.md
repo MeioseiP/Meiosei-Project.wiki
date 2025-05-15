@@ -15,7 +15,7 @@
 
 ## Relationships:
 ![20240830_070727](https://github.com/user-attachments/assets/967dbd83-6760-4990-bb5d-df7d6cebd03a)
-[Solstice](https://github.com/MeioseiP/meioseiproject/wiki/Solstice)
+[Sol](https://github.com/MeioseiP/meioseiproject/wiki/Sol)
 
 ![20240830_075719](https://github.com/user-attachments/assets/8ce89c9d-4d2e-4cdc-997c-6c7248ce2eb2)
 [Mars](https://github.com/MeioseiP/meioseiproject/wiki/Mars)
