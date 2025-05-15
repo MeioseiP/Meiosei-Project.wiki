@@ -11,8 +11,8 @@
 ## Birthday: 21 june
 ## Year of creation: 2022
 
-#  A star astral, who is a ruler of the Solar System. Because of problematic actions of the previous star, who ruled of Solar Systems, other stars don't trust Solstice and treat him and his fellow astrals of the Solar System.
- Still, Solstice is a kindhearted astral and he is friendly to others around him. He is, however, too innocent to be a ruler, but at least he is trying his best.
+#  A star astral, who is a ruler of the Solar System. Because of problematic actions of the previous star, who ruled of Solar Systems, other stars don't trust Sol and are cautious of him and his fellow astrals of the Solar System.
+ Still, Sol is a kindhearted astral and he is friendly to others around him. He is, however, too innocent to be a ruler, but at least he is trying his best...?
 
 ## Relationships:
 ![20240830_070130](https://github.com/user-attachments/assets/d969a7d1-d66b-4779-9923-e43fc2821783)
