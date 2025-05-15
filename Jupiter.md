@@ -21,7 +21,7 @@
 [Io](https://github.com/MeioseiP/meioseiproject/wiki/Io)
 
 ![20240830_070727](https://github.com/user-attachments/assets/bf40892b-37fb-4956-a4b5-8a5bae7f00c7)
-[Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
+[Sol](https://github.com/MeioseiP/Meiosei-Project/wiki/Sol)
 
 ![20240830_075403](https://github.com/user-attachments/assets/6311fbf2-8427-447f-abf8-5f1f38f281ea)
 [Mercury](https://github.com/MeioseiP/Meiosei-Project/wiki/Mercury)
