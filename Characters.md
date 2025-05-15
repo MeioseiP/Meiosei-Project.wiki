@@ -8,7 +8,7 @@
 
 ![20240830_070727](https://github.com/user-attachments/assets/c9297db2-5aeb-4c41-9692-a3d9132baf1c)
 
-(#2) [Solstice](https://github.com/MeioseiP/Meiosei-Project/wiki/Solstice)
+(#2) [Sol](https://github.com/MeioseiP/Meiosei-Project/wiki/Sol)
 
 ![20240830_075403](https://github.com/user-attachments/assets/993d09cd-4cdd-4772-beb6-00e72ccb405e)
 
