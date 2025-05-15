@@ -22,4 +22,4 @@
 [Miyako](https://github.com/MeioseiP/meioseiproject/wiki/Miyako)
 
 ![20240830_070727](https://github.com/user-attachments/assets/88229411-1e9a-42a6-9018-24fe7d575794)
-[Solstice](https://github.com/MeioseiP/meioseiproject/wiki/Solstice)
+[Sol](https://github.com/MeioseiP/meioseiproject/wiki/Sol)
