@@ -1,5 +1,8 @@
 # 2025
 ***
+![bad](https://github.com/user-attachments/assets/3c86fe8e-5c8d-4775-8a46-fb38f0b00715)
+(20.05.2025) (Unfinished.😠 Sorry, because I will be busy with certain stuff for around a month or two, the next website update will come out in June at best, and I will be working on other artworks slower too for the same reason...)
+***
 ![Sol Engarde](https://github.com/user-attachments/assets/0b502bbd-6ad9-41c7-80b2-6518ddc31ae2)
 
 (15.05.2025) (Sol Engarde>:))) I've decided to rename Solstice into Sol, because his old name does not suit the setting anymore... You know, in old canon Sol used to be a sun god and not a personification of Sun.)
