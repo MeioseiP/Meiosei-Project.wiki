@@ -1,5 +1,9 @@
 # 2025
 ***
+![1748083788526](https://github.com/user-attachments/assets/93443972-d872-4d44-9fa7-3c1bdad3d7c2)
+
+(27.05.2025) (Test sprite artworks of Graphitee, Emerald and Gemmy!☆ (or first attempts at them, to be exact) I want to start working on Bijou Story this summer, but these are mostly hopes...😔 It will be a relatively short game, around 3 hours of gameplay)
+***
 ![20240306_193745](https://github.com/user-attachments/assets/e47cd0fc-e65f-46d8-9e13-dddbd00af256)
 
 (23.05.2025) (Not much, but still something.)
