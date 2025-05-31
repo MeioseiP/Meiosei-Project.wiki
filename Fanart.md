@@ -1,5 +1,10 @@
 # 2025
 ***
+![20250530_092343](https://github.com/user-attachments/assets/2843b787-61fc-4537-8cf1-212b51ee7c2e)
+![Misdreavus](https://github.com/user-attachments/assets/2dfe8ef7-792e-4f9a-8103-2bfec1a73b77)
+
+2 versions of shading! I tried a slightly different way of doing lineart this time... it is a faster way, but it is a bit trickier to make look good in art for an amateur artist like me, keke.😗 (I would like to draw more Pokémon characters in the future, they have amazing designs, both humans and creatures!☆)
+***
 ![wabanohara🌊🐟⛴](https://github.com/user-attachments/assets/b4afd6f0-74a8-4c17-9eb4-71e37836660e)
 
 (10.05.2025) (Watgbs is probably my favorite Okegom game, because I love sea animals and marine aesthetic!☆ I made this drawing in 2022... I want to redraw it.😠 Oh, and also now I have Reddit and Newgrounds!☆)
