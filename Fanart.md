@@ -1,5 +1,13 @@
 # 2025
 ***
+![erisu](https://github.com/user-attachments/assets/8171aad8-761b-442b-b0ea-6bfa2094643a)
+
+(04.06.2025) (Featuring characters of Pyohato, Eris and Dysnomia.💫 This artwork was mostly just me testing bucket lasso feature, and I want to say that this way of drawing was quite fun!
+
+(Oh no, I forgot Dysnomia's wings—)
+
+Also, I am in process of making the last character portrait for the upcoming wiki update! ;D)
+***
 ![20250530_092343](https://github.com/user-attachments/assets/2843b787-61fc-4537-8cf1-212b51ee7c2e)
 ![Misdreavus](https://github.com/user-attachments/assets/2dfe8ef7-792e-4f9a-8103-2bfec1a73b77)
 
