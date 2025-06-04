@@ -1,3 +1,4 @@
+> I will add proper descriptions and cover art later. (>_<")
 # Voicebanks
 
 * MIYAKO V1:
@@ -12,7 +13,7 @@ https://github.com/MeioseiP/Meiosei-Project/wiki/Voicebanks
 
 * Cosmic Quest 3: Madness Festival
 
-# Cosmic Quest 4: All Stars Assemble (RPG game) (10+)
+# Cosmic Quest 4: All Stars Assemble! (RPG game) (10+)
 
 # Cosmic Quest: Blueberry Pie☆ (manga/webcomic)
 
