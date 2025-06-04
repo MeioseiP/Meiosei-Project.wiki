@@ -1,4 +1,4 @@
-> I will add proper descriptions and cover art later. (>_<")
+> I will add proper descriptions and cover artworks later... (>_<") — MeioseiP
 # Voicebanks
 
 * MIYAKO V1:
