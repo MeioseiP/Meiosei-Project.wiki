@@ -91,8 +91,10 @@ https://github.com/user-attachments/assets/ce4cf7f4-f925-4d71-80ea-c7a454001788
 ![Spooky scary☆](https://github.com/user-attachments/assets/65a06480-8f7f-4103-8683-911029039ade)
 (31.10.2024) (Happy Halloween!🎃🦇 I thought that V2 update will be ready by the end of october, but I have one more unfinished character portrait... Still, V2 update is coming soon! Stay tuned.🌟)
 ***
-![have a nice day](https://github.com/user-attachments/assets/e1096108-774f-415c-8114-d42eac7f34e8)
-(30.10.2024) (😐) (https://youtu.be/kdWiQbvAgMY?si=MIyffFByHIxjIGOO)
+![have a nice day (1)](https://github.com/user-attachments/assets/ddaf2f98-d5f7-4ba2-898e-42be90067c93)
+
+
+(30.10.2024) (😐) (https://youtu.be/kdWiQbvAgMY?si=MIyffFByHIxjIGOO) (Sorry, I made a big mistake in this drawing, so I needed to fix it. It will never happen again, I promise, I did not do that intentionally...)
 ***
 ![rabbit](https://github.com/user-attachments/assets/36ada33d-4f6d-4ca9-897f-3719e113f158)
 (26.10.2024) (A moon rabbit!☆ Drew it as a vent, but now I forgot, what I was sad about.)
