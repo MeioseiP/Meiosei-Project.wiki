@@ -8,7 +8,7 @@
 ## Gender: female
 ## Pronouns: she/her
 ## Favourite food: blackberry cheesecake...
-## Hobby: smoking... > Stop it, Astraea!
+## Hobby: smoking... — "Stop it, Astraea!"
 ## Weapon of choice: whistle
 ## Favorite place: Galatea's café...
 ## Year of creation: 2024
