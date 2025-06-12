@@ -1,7 +1,7 @@
 ![Pluto](https://github.com/user-attachments/assets/687a2172-5a49-4e86-a5de-557e9f0b6df1)
 > ...W-where is everyone?!
 
-## Race: astral (planet-type) (disputed)
+## Race: astral (planet-type) (?)
 ## Age: countless/adult
 ## Gender: female
 ## Pronouns: she/her, they/them
