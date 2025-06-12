@@ -13,8 +13,7 @@
 ## Favorite place: Galatea's café...
 ## Year of creation: 2024
 
-#   Astraea is an asteroid astral,
-who watches over the Solar System to keep it peaceful and safe!☆ She does not seem to enjoy her job that much, though. Or is it just her face?... (Surprisingly, quite sensitive.)
+#   Astraea is an asteroid astral, who watches over the Solar System to keep it peaceful and safe!☆ She does not seem to enjoy her job that much, though. Or is it just her face?... (Surprisingly, quite sensitive.)
 
 ## Relationships:
 
