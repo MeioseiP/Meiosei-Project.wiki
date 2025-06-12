@@ -1,4 +1,4 @@
-It is update v4 time!!!☆ Not so long ago I created accounts in Newgrounds and Ibis Paint X, so you can see some of my art there (It is mostly for fanart of the things I like)!
+(12.06.2025) It is update v4 time!!!☆ Not so long ago I created accounts in Newgrounds and Ibis Paint X, so you can see some of my art there (It is mostly for fanart of the things I like)!
 
 # Added pages of:
 
