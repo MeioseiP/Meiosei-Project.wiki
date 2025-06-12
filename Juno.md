@@ -13,7 +13,7 @@
 ## Year of creation: 2023
 
 #   A loyal and hardworking knight, who will do anything to protect residents of the Solar System!☆ There is, however, __someone__, who Juno and the Solar Army may not be able to defeat... Fortunately, __they__ are far away from our system (for now, at least).
-(Very serious. ( `−ㅿ−´))
+Very serious. ( `−ㅿ−´)
 
 ## Relationships:
 
