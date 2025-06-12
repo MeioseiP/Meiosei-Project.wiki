@@ -48,6 +48,8 @@
 
 (#12) [Makemake](https://github.com/MeioseiP/meioseiproject/wiki/Makemake)
 
+![20250611_105758](https://github.com/user-attachments/assets/242bed5f-6289-4d04-81a0-d0c5c5699e02)
+
 (#13) [Eris](https://github.com/MeioseiP/meioseiproject/wiki/Eris)
 
 (#14) ???
@@ -94,7 +96,11 @@
 
 (#32) [Eunomia](https://github.com/MeioseiP/meioseiproject/wiki/Eunomia)
 
+![20250415_190350](https://github.com/user-attachments/assets/3b4a6363-c58f-4a34-be8f-3afd2a449155)
+
 (#33) [Themis](https://github.com/MeioseiP/meioseiproject/wiki/Themis)
+
+![20250603_000040](https://github.com/user-attachments/assets/d4a998d9-5ba4-49ef-9517-081e6553404f)
 
 (#34) [Astraea](https://github.com/MeioseiP/meioseiproject/wiki/Astraea)
 
