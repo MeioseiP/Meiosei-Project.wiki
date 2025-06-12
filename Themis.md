@@ -1,4 +1,4 @@
-![europa](https://github.com/user-attachments/assets/26917edd-2f31-4c09-b8fb-0e744f136451)
+![themis](https://github.com/user-attachments/assets/37d05351-8e35-4a53-9022-f1831290fad6)
 
 > Now, let your fate be decided by Lady Justice herself...!
 
