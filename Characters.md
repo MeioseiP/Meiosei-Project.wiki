@@ -86,6 +86,8 @@
 
 (#29) [Vesta](https://github.com/MeioseiP/meioseiproject/wiki/Vesta)
 
+![20250430_203202](https://github.com/user-attachments/assets/991d0702-91cb-4ae1-bbad-f264aa01d754)
+
 (#30) [Juno](https://github.com/MeioseiP/meioseiproject/wiki/Juno)
 
 (#31) [Hygiea](https://github.com/MeioseiP/meioseiproject/wiki/Hygiea)
@@ -110,7 +112,7 @@
 
 (#41) [Sirius](https://github.com/MeioseiP/meioseiproject/wiki/Sirius)
 
-(#42) [Mirzam](https://github.com/MeioseiP/meioseiproject/wiki/Mirzam)
+(#42) [Sothis](https://github.com/MeioseiP/meioseiproject/wiki/Sothis)
 
 (#43) [Copernicus](https://github.com/MeioseiP/meioseiproject/wiki/Copernicus)
 
