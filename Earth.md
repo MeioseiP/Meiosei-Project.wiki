@@ -27,3 +27,6 @@
 
 ![20240925_195737](https://github.com/user-attachments/assets/2ee06653-f3ca-4572-9f8f-34ddb7db9902)
 [Uranus](https://github.com/MeioseiP/meioseiproject/wiki/Uranus)
+
+![20250603_000040](https://github.com/user-attachments/assets/42881c6e-6406-4dd6-9c8e-81ba15ceec14)
+[Astraea](https://github.com/MeioseiP/meioseiproject/wiki/Astraea)
