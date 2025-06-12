@@ -16,5 +16,15 @@
 Is fond of phylosophy.
 
 ## Relationships:
+![20250415_190350](https://github.com/user-attachments/assets/8b65ed55-fb70-4bcc-b3c5-432ad3e45e94)
+
+[Themis](https://github.com/MeioseiP/meioseiproject/wiki/Themis)
+
 ![20240830_075738](https://github.com/user-attachments/assets/677812b1-d51d-4b96-840c-631243a4c7bf)
 [Jupiter](https://github.com/MeioseiP/meioseiproject/wiki/Jupiter)
+
+[Rhea](https://github.com/MeioseiP/meioseiproject/wiki/Rhea)
+
+[Enceladus](https://github.com/MeioseiP/meioseiproject/wiki/Enceladus)
+
+[Janus](https://github.com/MeioseiP/meioseiproject/wiki/Janus)
