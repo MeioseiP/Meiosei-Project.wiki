@@ -21,6 +21,7 @@ Is fond of phylosophy.
 [Themis](https://github.com/MeioseiP/meioseiproject/wiki/Themis)
 
 ![20240830_075738](https://github.com/user-attachments/assets/677812b1-d51d-4b96-840c-631243a4c7bf)
+
 [Jupiter](https://github.com/MeioseiP/meioseiproject/wiki/Jupiter)
 
 [Rhea](https://github.com/MeioseiP/meioseiproject/wiki/Rhea)
