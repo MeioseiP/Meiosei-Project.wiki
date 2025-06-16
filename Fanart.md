@@ -2,7 +2,7 @@
 ***
 ![karma's a b](https://github.com/user-attachments/assets/96329158-c025-44af-babf-faacb0f02675)
 
-(16.06.2025) ("Ace Attorney: Phoenix Wright — Turnabout Goodbyes" be like. I haven't drawn water for 3 years, so I am sorry for it looking like that... I have a feeling, I am not the first one to do this.🤔)
+(16.06.2025) ("Ace Attorney: Phoenix Wright — Turnabout Goodbyes" be like. I haven't drawn water for 3 years, so I am sorry for it looking like that...)
 ***
 ![Uni](https://github.com/user-attachments/assets/e0e5339d-8936-48fd-b945-5f178b4114e1)
 
