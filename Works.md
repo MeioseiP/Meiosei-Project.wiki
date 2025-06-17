@@ -15,9 +15,7 @@ https://github.com/MeioseiP/Meiosei-Project/wiki/Voicebanks
 
 # Cosmic Quest 4: Super Star (RPG game) (10+)
 
-# Cosmic Quest: Blueberry Pie☆ (manga/webcomic)
-
-# Tanoku (shmup game-series) (14+)
+# Tanoku (shmup game-series) (16+)
 
 * Tanoku 1: Pulque Forest Party!☆
 
