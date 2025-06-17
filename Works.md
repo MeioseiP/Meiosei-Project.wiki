@@ -13,15 +13,15 @@ https://github.com/MeioseiP/Meiosei-Project/wiki/Voicebanks
 
 * Cosmic Quest 3: Madness Festival
 
-# Cosmic Quest 4: All Stars Assemble! (RPG game) (10+)
+# Cosmic Quest 4: Super Star (RPG game) (10+)
 
 # Cosmic Quest: Blueberry Pie☆ (manga/webcomic)
 
 # Tanoku (shmup game-series) (14+)
 
-* Tanoku 1: Beast Girls Attack!☆
+* Tanoku 1: Pulque Forest Party!☆
 
-* Tanoku 2: Pulque Forest Party!☆
+* Tanoku 2: Beast Girls Attack!☆
 
 * Tanoku 3: Legendary Sun Bird
 
