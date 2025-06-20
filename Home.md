@@ -10,7 +10,6 @@
 
 # Content
 * [Characters](https://github.com/MeioseiP/meioseiproject/wiki/Characters)
-* [Voicebanks](https://github.com/MeioseiP/Meiosei-Project/wiki/Voicebanks)
 * [Works](https://github.com/MeioseiP/meioseiproject/wiki/Works)
 * [Art](https://github.com/MeioseiP/meioseiproject/wiki/Art)
 * [Inspirations](https://github.com/MeioseiP/Meiosei-Project/wiki/Inspirations)
