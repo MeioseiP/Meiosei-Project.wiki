@@ -1,9 +1,4 @@
 > I will add proper descriptions and cover artworks later... (>_<") — MeioseiP
-# Voicebanks
-
-* MIYAKO V1:
-
-https://github.com/MeioseiP/Meiosei-Project/wiki/Voicebanks
 
 # Cosmic Quest (1—3) (RPG game-series) (10+)
 
