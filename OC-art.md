@@ -1,5 +1,9 @@
 # 2025
 ***
+![Graphite in Puyo Puyo art style!☆](https://github.com/user-attachments/assets/95417ac7-70df-46b7-a56d-f286060501bb)
+
+(21.06.2025) (One of my most beloved videogame series!☆  Honestly, I prefer Sega-era of Puyo Puyo games...)
+***
 ![death](https://github.com/user-attachments/assets/e454a73e-b9f7-4eff-b129-56d4377b03b8)
 (26.01.25) (Space Attorney...?) (I did it! I finally finished this drawing!🥳💫 I also wanted to add Betelgeuse in Damon Gant's costume and Eunomia (she is a judge after all), but then I thought that it will take me too much time to finish this artwork then. Overall, I am proud! Now, I am going to take a week break and start working on character portraits...⏰)
 ***
