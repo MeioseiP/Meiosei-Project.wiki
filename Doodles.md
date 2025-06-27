@@ -1,5 +1,9 @@
 # 2025
 ***
+![20250627_101312](https://github.com/user-attachments/assets/4b8dfb4a-0ea8-43d6-aaec-8e40f85a992d)
+
+(27.06.2025) (Tried to think of another outfit for Mars, so... yeah...😳)
+***
 ![bad](https://github.com/user-attachments/assets/3c86fe8e-5c8d-4775-8a46-fb38f0b00715)
 (20.05.2025) (Unfinished.😠 Sorry, because I will be busy with certain stuff for around a month or two, the next website update will come out in June at best, and I will be working on other artworks slower too for the same reason...)
 ***
