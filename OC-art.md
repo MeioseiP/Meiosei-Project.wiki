@@ -1,5 +1,9 @@
 # 2025
 ***
+![suspiciously similar](https://github.com/user-attachments/assets/825017c1-c362-4cba-9539-066dc351a34e)
+
+(03.07.2025) (They look kind of similar... Does it belong in "OC art" category or in "Fanart"...?🤔)
+***
 ![Graphite in Puyo Puyo art style!☆](https://github.com/user-attachments/assets/95417ac7-70df-46b7-a56d-f286060501bb)
 
 (21.06.2025) (One of my most beloved videogame series!☆  Honestly, I prefer Sega-era of Puyo Puyo games...)
