@@ -1,5 +1,9 @@
 # 2025
 ***
+![Tenna!!!📺](https://github.com/user-attachments/assets/b1990d61-1dd3-4b5e-af59-271c657c97cb)
+
+(09.07.2025) (best TV in the world!☆)
+***
 ![karma's a b](https://github.com/user-attachments/assets/96329158-c025-44af-babf-faacb0f02675)
 
 (16.06.2025) ("Ace Attorney: Phoenix Wright — Turnabout Goodbyes" be like. I haven't drawn water for 3 years, so I am sorry for it looking like that...)
