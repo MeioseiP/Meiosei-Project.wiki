@@ -33,9 +33,7 @@ then I can let it all go") (A small experiment. 50% of character portraits
 
 (28.03.2025) (Kero Kero!~☆ An unfinished drawing of Suwako Moriya from Touhou Project.🐸 I should have put it in the "Fanart" section, I know, but I am just not proud of this drawing enough...)
 ***
-![Tiny](https://github.com/user-attachments/assets/c6559d6c-a1dc-4fc3-9cd9-e7137c35d9ab)
-
-(24.03.2025) (Tinia!☆ He is sort of a big shot in Taevassen (the land, where all astrals live).( ─ v ─)🍺)
+(24.03.2025) ( ( ─ v ─)🍺)
 ***
 ![20250202_144819](https://github.com/user-attachments/assets/ea03e76b-726c-42eb-9f36-850d4b187fdd)
 
