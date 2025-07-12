@@ -1,5 +1,12 @@
 # 2025
 ***
+(!!!Creepy face warning!!!)
+
+![(SPOILERS) YOUR TOO BREAD](https://github.com/user-attachments/assets/f327aeb1-b2c2-4d99-8742-94254bb398d7)
+
+(13.07.2025) ("Look at what you've done."😠
+"Lo a v!"😊)
+***
 ![Tenna!!!📺](https://github.com/user-attachments/assets/b1990d61-1dd3-4b5e-af59-271c657c97cb)
 
 (09.07.2025) (best TV in the world!☆)
