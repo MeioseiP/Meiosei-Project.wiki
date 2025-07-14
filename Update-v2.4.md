@@ -1,1 +1,1 @@
-(01.12.2024) Fixed one link on the main page. That's all. I may not be very active this month... or maybe even year, that is because I have important exams this year. I will try my best to keep up with everything...😓
+(01.12.2024) Fixed one link on the main page. That's all. I may not be very active this month... or maybe even year, that is because I have important stuff happening this year. I will try my best to keep up with everything...😓
