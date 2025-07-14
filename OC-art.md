@@ -17,7 +17,7 @@
 
  I also started playing Pokemon Black 2 — my first Pokemon game! I think, I might as well draw some fanart of the game!~☆
 
- Oh, and also I bought myself 4 Fumofumo plushies (bootlegs, of course). I already have 8...😰 Probably will draw some Touhou fanart too!☆)
+ Oh, and also I bought myself some Fumo plushies! Probably will draw some Touhou fanart too!☆)
 
 # 2024
 ***
