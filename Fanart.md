@@ -1,4 +1,8 @@
 # 2025
+***
+![Ralsei💚💫](https://github.com/user-attachments/assets/b7e5f5ed-bcce-4345-86e7-058f9b5dfd77)
+
+(19.07.2025) (lancer)
 ****(!!!Creepy face warning!!!)****
 
 ![(SPOILERS) YOUR TOO BREAD](https://github.com/user-attachments/assets/f327aeb1-b2c2-4d99-8742-94254bb398d7)
