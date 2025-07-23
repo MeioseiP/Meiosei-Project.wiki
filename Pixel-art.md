@@ -1,5 +1,9 @@
 # 2025
 ***
+![Miyako🐈‍⬛👻](https://github.com/user-attachments/assets/0b5ccd6d-b92a-47ad-9456-174ff688e70d)
+
+(24.07.2025) (I started working on my games!☆ I am not good at coding, so it will take a lot of time for me to finish Bijou Story, Cosmic Quest and Tanoku, but I will finish them all eventually!(^_^))
+***
 ![1748083788526](https://github.com/user-attachments/assets/93443972-d872-4d44-9fa7-3c1bdad3d7c2)
 
 (27.05.2025) (Test sprite artworks of Graphitee, Emerald and Gemmy!☆ (or first attempts at them, to be exact) I want to start working on Bijou Story this summer, but these are mostly hopes...😔 It will be a relatively short game, around 3 hours of gameplay)
