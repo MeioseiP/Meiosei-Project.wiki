@@ -1,5 +1,12 @@
 # 2025
 ***
+![Wadanohara (redraw)](https://github.com/user-attachments/assets/94736680-c8b9-44d5-82c3-e3ea3f421dec)
+
+(30.07.2025) (A redraw!!! The older version was made in 2022. (I included it below for comparison.🔻🔻🔻)
+
+<img width="1280" height="1280" alt="wabanohara🌊🐟⛴" src="https://github.com/user-attachments/assets/4142320c-5154-490c-b71b-d18120b051aa" />
+
+***
 ![Ralsei💚💫](https://github.com/user-attachments/assets/b7e5f5ed-bcce-4345-86e7-058f9b5dfd77)
 
 (19.07.2025) (lancer)
