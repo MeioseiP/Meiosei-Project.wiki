@@ -1,5 +1,9 @@
 # 2025
 ***
+![elnina😰](https://github.com/user-attachments/assets/6555d9e8-be59-40ff-8116-8454b9e49303)
+
+(04.08.2025) (She's stress eating... (I love Weather Duo!)) (Did I get Shadowbanned in Instagram or...?)
+***
 ![Wadanohara (redraw)](https://github.com/user-attachments/assets/94736680-c8b9-44d5-82c3-e3ea3f421dec)
 
 (30.07.2025) (A redraw!!! The older version was made in 2022. (I included it below for comparison.🔻🔻🔻)
