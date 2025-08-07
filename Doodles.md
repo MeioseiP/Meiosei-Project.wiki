@@ -1,5 +1,9 @@
 # 2025
 ***
+![birthday2025](https://github.com/user-attachments/assets/bd98a506-8fe2-487a-886c-fc02110896be)
+
+(08.08.2025) (I am the Birthday kid today, yayyy woohooooooooo!☆ I want icy cola now...)
+***
 ![20250627_101312](https://github.com/user-attachments/assets/4b8dfb4a-0ea8-43d6-aaec-8e40f85a992d)
 
 (27.06.2025) (Tried to think of another outfit for Mars, so... yeah...😳)
