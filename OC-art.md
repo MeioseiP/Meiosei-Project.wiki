@@ -1,5 +1,9 @@
 # 2025
 ***
+![⚫⚪🤨](https://github.com/user-attachments/assets/b9f74090-ae9a-4922-8653-72976603d93d)
+
+(12.08.2025) (Requested by a friend!☆ Even Mercury would be afraid of Monokuma, I think...)
+***
 ![suspiciously similar](https://github.com/user-attachments/assets/825017c1-c362-4cba-9539-066dc351a34e)
 
 (03.07.2025) (They look kind of similar... Does it belong in "OC art" category or in "Fanart"...?🤔)
