@@ -1,5 +1,9 @@
 # 2025
 ***
+![Boykisser Miyako](https://github.com/user-attachments/assets/0d7b6d96-4a0e-4178-bbf3-aae5d2514c89)
+
+(16.08.2025) ("You like kissing star boys, don't you?~☆" eueueueueueueueu, sorry. I am working on Bijou Story these days!!!>:D)
+***
 ![birthday2025](https://github.com/user-attachments/assets/bd98a506-8fe2-487a-886c-fc02110896be)
 
 (08.08.2025) (I am the Birthday kid today, yayyy woohooooooooo!☆ I want icy cola now...)
