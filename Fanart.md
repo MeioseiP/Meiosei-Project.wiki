@@ -1,5 +1,9 @@
 # 2025
 ***
+![evil and intimidating horse](https://github.com/user-attachments/assets/601cc458-6f4f-4ec3-8fdb-32b3ca5a2525)
+
+(22.08.2025) (Luv these two. Best deltaruners.💞 I am now in process of making a plushie of Tenna, so I hope to show it someday! I also made a plush doll of TRK and... let's say it looks goofy.)
+***
 ![elnina😰](https://github.com/user-attachments/assets/6555d9e8-be59-40ff-8116-8454b9e49303)
 
 (04.08.2025) (She's stress eating... (I love Weather Duo!)) (Did I get Shadowbanned in Instagram or...?)
