@@ -1,5 +1,9 @@
 # 2025
 ***
+![赤ペンおねがいします](https://github.com/user-attachments/assets/5de50eb8-cf01-4848-9e98-e612a7631ccf)
+
+(26.08.2025) (This is a tribute to a vocaloid producer Siinamota. I was dealing with grief at the moment, when I stumbled upon his music, and it helped me calm down and deal with stress. I wish PowapowaP was happier... may he rest in peace.)
+***
 ![evil and intimidating horse](https://github.com/user-attachments/assets/601cc458-6f4f-4ec3-8fdb-32b3ca5a2525)
 
 (22.08.2025) (Luv these two. Best deltaruners.💞 I am now in process of making a plushie of Tenna, so I hope to show it someday! I also made a plush doll of TRK and... let's say it looks goofy.)
