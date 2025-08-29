@@ -1,5 +1,10 @@
 # 2025
 ***
+![ブラーエ](https://github.com/user-attachments/assets/8f887098-9ad6-4f6a-a536-57430568693a)
+![4f26ef4f-6bbe-413a-9d5f-2043dd7d787b](https://github.com/user-attachments/assets/56751eb4-234b-4cd4-a35b-7bccc2d73230)
+
+(29.08.2025) (It is Brahe!!!!! My child.♡ Drew her to try out Petpet site, hehehe😈. I spent the whole day making the main menu for Bijou Story, it was much harder than I expected...)
+***
 ![⚫⚪🤨](https://github.com/user-attachments/assets/b9f74090-ae9a-4922-8653-72976603d93d)
 
 (12.08.2025) (Requested by a friend!☆ Even Mercury would be afraid of Monokuma, I think...)
