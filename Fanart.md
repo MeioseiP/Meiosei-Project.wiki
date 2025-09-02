@@ -1,5 +1,13 @@
 # 2025
 ***
+![cutie honey](https://github.com/user-attachments/assets/22c03ea1-0809-4234-af6f-506431c3a0f5)
+
+(02.09.2025) (Honey Kisaragi from Cutie Honey! I watched the OVA recently, and I enjoyed it a ton!☆ I am not very happy with the drawing... I'll do better next time.)
+
+![Screenshot_20250901_181930_ibisPaint X](https://github.com/user-attachments/assets/47528ce8-b509-47d1-a150-ee22be0a4bf0)
+
+(Bonus.(ФωФ))
+***
 ![赤ペンおねがいします](https://github.com/user-attachments/assets/5de50eb8-cf01-4848-9e98-e612a7631ccf)
 
 (26.08.2025) (This is a tribute to a vocaloid producer Siinamota. I was dealing with grief at the moment, when I stumbled upon his music, and it helped me calm down and deal with stress. I wish PowapowaP was happier... may he rest in peace.)
