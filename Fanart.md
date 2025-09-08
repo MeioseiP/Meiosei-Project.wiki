@@ -1,5 +1,11 @@
 # 2025
 ***
+![cirno](https://github.com/user-attachments/assets/11077697-51dc-4bce-a5de-67c874638b5e)
+
+(09.09.2025) (It is that time of the year! I want to finish my first Touhou game (TD), but I can't beat even the 3rd boss. And TD is not even among the hardest Touhou games.. 
+Awkward
+I caught a cold, it seems...)
+***
 ![cutie honey](https://github.com/user-attachments/assets/22c03ea1-0809-4234-af6f-506431c3a0f5)
 
 (02.09.2025) (Honey Kisaragi from Cutie Honey! I watched the OVA recently, and I enjoyed it a ton!☆ I am not very happy with the drawing... I'll do better next time.)
