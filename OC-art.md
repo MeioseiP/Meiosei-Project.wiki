@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000000418](https://github.com/user-attachments/assets/88172f9d-e3b1-4de1-9445-2b5cc340efbf)
+
+(14.09.2025) (She is based on a star! Poyopep lore is at times disturbing, but still very interesting... My favorite pepons are Koyukii, Tsuriel and Poyoroid Sou, I think?)
+***
 ![ブラーエ](https://github.com/user-attachments/assets/8f887098-9ad6-4f6a-a536-57430568693a)
 ![4f26ef4f-6bbe-413a-9d5f-2043dd7d787b](https://github.com/user-attachments/assets/56751eb4-234b-4cd4-a35b-7bccc2d73230)
 
