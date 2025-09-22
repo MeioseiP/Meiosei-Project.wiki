@@ -1,5 +1,11 @@
 # 2025
 ***
+![1000000993](https://github.com/user-attachments/assets/053824f2-3f0a-4566-a96b-8db9c918351c)
+
+(22.09.2025) (My friend likes their duo a lot.(^_^) Oh, and the burger is made of ingredients, that can only be found in outer space!
+
+I think, next month I might be busy with studying, so I'll have less time to make art, but I'll try my best to combine! ("^~^))
+***
 ![1000000743](https://github.com/user-attachments/assets/c918353a-6831-4560-98dc-fb3229441063)
 
 (18.09.2025) (Ahaha! It is Mars and Earth! The ones! The spacey ones! Haha!)
