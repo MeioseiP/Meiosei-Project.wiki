@@ -5,4 +5,4 @@
 * Bandlab (inactive): https://bnd.link/meioseip
 * IbisPaint: MeioseiP
 * Deviantart...: https://www.deviantart.com/meioseip
-* Bluesly: https://bsky.app/profile/meioseip.bsky.social
+* Bluesky: https://bsky.app/profile/meioseip.bsky.social
