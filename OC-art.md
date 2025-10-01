@@ -1,5 +1,11 @@
 # 2025
 ***
+![1000001466](https://github.com/user-attachments/assets/1bfa95f1-e769-4965-a988-300c5d572da5)
+![1000001467](https://github.com/user-attachments/assets/8be54a5b-77cf-444d-808f-66eaf3151aca)
+
+
+(01.10.2025) (The Miyak. The Purp.)
+***
 ![1000000993](https://github.com/user-attachments/assets/053824f2-3f0a-4566-a96b-8db9c918351c)
 
 (22.09.2025) (My friend likes their duo a lot.(^_^) Oh, and the burger is made of ingredients, that can only be found in outer space!
