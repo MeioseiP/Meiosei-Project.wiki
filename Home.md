@@ -1,10 +1,13 @@
-![Без названия443](https://github.com/user-attachments/assets/3115fca2-27c3-48a0-ac7a-670a1c6fcd8c)
+
+![1000001467](https://github.com/user-attachments/assets/cd03585c-d10a-4e11-8b54-e8cf08e8e18b)
+
 # **_☆Welcome to Meiosei Project wiki!☆_**
 
 # Meiosei Project is an indie project by an amateur artist MeioseiP. Please, enjoy!☆ 
 #### (Warning! This website may contain stuff that is not suitable for younger audiences. Stay safe.☆) ####
 
-![1716307257062](https://github.com/user-attachments/assets/fd70c98b-e1a0-4cdf-a2d1-8ca41196fec1)
+![1000001466](https://github.com/user-attachments/assets/8a786987-7073-4413-98fc-0a619a71bf27)
+
 
 # [Important!](https://github.com/MeioseiP/Meiosei-Project/wiki/Important!)
 
