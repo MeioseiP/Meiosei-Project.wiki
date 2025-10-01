@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000001260](https://github.com/user-attachments/assets/f9cbe160-63a4-42c2-a892-b1d122f6a383)
+
+(01.10.2025) (Oops... Forgot to post it in time... Anyway! I miss horror games from 2010s. Many of them were not that scary, but the fansongs? They were fire.)
+***
 ![cirno](https://github.com/user-attachments/assets/11077697-51dc-4bce-a5de-67c874638b5e)
 
 (09.09.2025) (It is that time of the year! I want to finish my first Touhou game (TD), but I can't beat even the 3rd boss. And TD is not even among the hardest Touhou games.. 
