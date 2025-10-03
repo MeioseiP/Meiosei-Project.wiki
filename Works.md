@@ -1,3 +1,4 @@
+# Everything from here is still in progress!
 > I will add proper descriptions and cover artworks later... (>_<") — MeioseiP
 
 # Cosmic Quest (1—3) (RPG game-series) (10+)
