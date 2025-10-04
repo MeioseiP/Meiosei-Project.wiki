@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000001626](https://github.com/user-attachments/assets/d676fd92-8409-4b70-abb3-70a22d7d7c9f)
+
+(04.10.2025) (Hehe, Saya looks here like she is a Len'en character, because of the shading.)
+***
 ![1000001260](https://github.com/user-attachments/assets/f9cbe160-63a4-42c2-a892-b1d122f6a383)
 
 (01.10.2025) (Oops... Forgot to post it in time... Anyway! I miss horror games from 2010s. Many of them were not that scary, but the fansongs? They were fire.)
