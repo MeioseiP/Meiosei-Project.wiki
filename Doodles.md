@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000001924](https://github.com/user-attachments/assets/74131eb4-9d90-4371-b2cd-d4bf874b3bcd)
+
+(09.10.2025) (10-minute challenge!!!☆ My problem is that despite I am working on 3 titles at the same time, I mostly focus on Cosmic Quest... Which is great in some ways, but I just keep forgetting about TNK series existence. No, I still have not started coding TANOKU yet, because I do not know how to use Danmakufu... I am planning on finishing Bijou Story first, though (Cosmic Quest is about stars and planets, Tanoku is based on aztec mythology and Bijou Story is about crystal gijinka)!☆ It is still in very early development stages however (working on character overworld sprites)... I am working on games slowly, but I will eventually releasd them!☆)
+***
 ![Boykisser Miyako](https://github.com/user-attachments/assets/0d7b6d96-4a0e-4178-bbf3-aae5d2514c89)
 
 (16.08.2025) ("You like kissing star boys, don't you?~☆" eueueueueueueueu, sorry for that. Also, I am working on Bijou Story these days!!!>:D)
