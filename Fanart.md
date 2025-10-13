@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000001974](https://github.com/user-attachments/assets/24e5f200-1f63-4e52-86aa-6b193d78d26c)
+
+(13.10.2025) (I like to think that pipis are chocolate eggs)
+***
 ![1000001626](https://github.com/user-attachments/assets/d676fd92-8409-4b70-abb3-70a22d7d7c9f)
 
 (04.10.2025) (Hehe, Saya looks here like she is a Len'en character because of the shading.)
