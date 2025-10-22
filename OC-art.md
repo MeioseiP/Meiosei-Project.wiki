@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000002509](https://github.com/user-attachments/assets/ad439cee-7bf5-4229-af9f-7ada7f66fa67)
+
+(22.10.2025) (Decided to draw some planet humanizations again. Uranus' hair is hard to draw...)
+***
 ![1000001466](https://github.com/user-attachments/assets/1bfa95f1-e769-4965-a988-300c5d572da5)
 ![1000001467](https://github.com/user-attachments/assets/8be54a5b-77cf-444d-808f-66eaf3151aca)
 
