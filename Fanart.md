@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000002463](https://github.com/user-attachments/assets/b803d09a-b1b4-4dea-95d8-cec90dcf7adb)
+
+(26.10.2025) (I love this evil smurf❤️‍🔥)
+***
 ![1000001974](https://github.com/user-attachments/assets/24e5f200-1f63-4e52-86aa-6b193d78d26c)
 
 (13.10.2025) (I like to think that pipis are chocolate eggs)
