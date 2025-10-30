@@ -1,5 +1,9 @@
 # 2025
 ***
+![Ashley from Warioware (1)](https://github.com/user-attachments/assets/1d2ce01b-3b13-4dde-810e-3cf444974042)
+
+(31.10.2025) (Happy Halloween! I decided to draw Ashley, because her aesthetic reminds me a lot of this holiday.)
+***
 ![1000002463](https://github.com/user-attachments/assets/b803d09a-b1b4-4dea-95d8-cec90dcf7adb)
 
 (26.10.2025) (I love this evil smurf❤️‍🔥)
