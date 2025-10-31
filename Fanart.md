@@ -1,5 +1,11 @@
 # 2025
 ***
+![1000002929](https://github.com/user-attachments/assets/4ed88dd3-2046-437d-803f-d4bee2f76e3a)
+
+![1000002919](https://github.com/user-attachments/assets/409cdd0b-a174-4f41-9c0a-426d209826b8)
+
+(31.10.2025) (I am sorry, I was bored.)
+***
 ![Ashley from Warioware (1)](https://github.com/user-attachments/assets/1d2ce01b-3b13-4dde-810e-3cf444974042)
 
 (31.10.2025) (Happy Halloween! I decided to draw Ashley, because her aesthetic reminds me a lot of this holiday.)
