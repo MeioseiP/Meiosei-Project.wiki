@@ -61,6 +61,7 @@ I think, next month I might be busy with studying, so I'll have less time to mak
 
 (31.12.2024) (Here is my 2024 Art Summary!☆ I do not know who created the template, I am sorry... I wanted to mainly add my digital art here, but, because this whole summer I spent drawing character portraits I just added them here (I did not make much digital art other than them during this time.🙁) Also, there is one drawing that I have not posted... yet.😈)
 ***
+# Slight NSFW warning!!!
 ![TheLegendarySquad☆](https://github.com/user-attachments/assets/99c9152d-92a2-4ed9-a557-8ae959ab91e6)
 (25.12.2024) (It's CHRISTMAS!!! >:D) (Referencing >>> https://youtu.be/nhnr8RHMuog?si=hA29JAzT3XeYNoEz)
 ***
