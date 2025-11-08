@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000003512](https://github.com/user-attachments/assets/b0d06861-c456-49d5-a53a-9e610dd170e0)
+
+(08.11.2025) (The Stars!!!☆ For some reason there are not as many humanizations of stars, as there are of planets... It took me almost 15 hours to finish this!😭)
+***
 ![1000002509](https://github.com/user-attachments/assets/ad439cee-7bf5-4229-af9f-7ada7f66fa67)
 
 (22.10.2025) (Decided to draw some planet humanizations again. Uranus' hair is hard to draw...)
