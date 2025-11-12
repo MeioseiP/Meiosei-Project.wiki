@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000003654](https://github.com/user-attachments/assets/4bc21e9d-7337-4543-813a-0bca3cf8452e)
+
+(12.11.2025) (Eta Carinae humanization (request)! He is a sailor star.☆ This time I tried a slightly different shading technique:3)
+***
 ![1000003512](https://github.com/user-attachments/assets/b0d06861-c456-49d5-a53a-9e610dd170e0)
 
 (08.11.2025) (The Stars!!!☆ For some reason there are not as many humanizations of stars, as there are of planets... It took me almost 15 hours to finish this!😭)
