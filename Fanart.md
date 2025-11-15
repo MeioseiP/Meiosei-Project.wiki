@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000003801](https://github.com/user-attachments/assets/1488dd7b-3483-45bf-9975-062ca971d303)
+
+(16.11.2025) (Prosecutor Godot!☆ One of the best characters in AA franchise!)
+***
 ![1000002929](https://github.com/user-attachments/assets/4ed88dd3-2046-437d-803f-d4bee2f76e3a)
 
 ![1000002919](https://github.com/user-attachments/assets/409cdd0b-a174-4f41-9c0a-426d209826b8)
