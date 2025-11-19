@@ -1,5 +1,14 @@
 # 2025
 ***
+![2000s moe artstyle](https://github.com/user-attachments/assets/386c12f5-005c-4c39-aa86-8c30807f8107)
+
+(19.11.2025) (Something that I drew as an artstyle practice of the 2000s anime artstyle. Rendering her hair was so hard😭)
+
+![Screenshot_20251119_071224_Gallery](https://github.com/user-attachments/assets/2356cb75-43e9-41e2-85e5-2ec256d311a6)
+
+(And this is a bonus sketch for this piece. I just like how it looks. :3 )
+
+***
 ![1000003654](https://github.com/user-attachments/assets/4bc21e9d-7337-4543-813a-0bca3cf8452e)
 
 (12.11.2025) (Eta Carinae humanization (request)! He is a sailor star.☆ This time I tried a slightly different shading technique:3)
