@@ -4,7 +4,8 @@
 
 (19.11.2025) (Something that I drew as an artstyle practice of the 2000s anime artstyle. Rendering her hair was so hard😭)
 
-![Screenshot_20251119_071224_Gallery](https://github.com/user-attachments/assets/2356cb75-43e9-41e2-85e5-2ec256d311a6)
+![1000004022](https://github.com/user-attachments/assets/c5f930cc-0e17-43eb-8be2-c6f67d004373)
+
 
 (And this is a bonus sketch for this piece. I just like how it looks. :3 )
 
