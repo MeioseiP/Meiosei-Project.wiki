@@ -1,5 +1,9 @@
 # 2025
 ***
+![🚀🌟Gliese 915🚀🌟 (reference)](https://github.com/user-attachments/assets/7248670e-3956-4a6e-b146-b5aec00baf45)
+
+(22.11.2025) (Gliese 915 humanization/gijinka!🌟 This star is the size of planet Earth in real life (very small for a star)! She is going to play an important role in my story about the humanization of stellar objects. (^o^))
+***
 ![2000s moe artstyle](https://github.com/user-attachments/assets/386c12f5-005c-4c39-aa86-8c30807f8107)
 
 (19.11.2025) (Something that I drew as an artstyle practice of the 2000s anime artstyle. Rendering her hair was so hard😭)
