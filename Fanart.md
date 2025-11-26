@@ -1,5 +1,10 @@
 # 2025
 ***
+![frieren art trend](https://github.com/user-attachments/assets/234e7553-8aca-4921-9285-5d0d1e693a2d)
+![frieren art trend (unfinished)](https://github.com/user-attachments/assets/f6de0383-7e71-4449-a6ec-2c6f070396e3)
+
+(26.11.2025) (This was surprisingly hard.🤕 Second drawing was an earlier unfinished version. I've decided to include it because it looked funny to me... (also second one looks like a broken nendoroid))
+***
 ![1000003801](https://github.com/user-attachments/assets/1488dd7b-3483-45bf-9975-062ca971d303)
 
 (16.11.2025) (Prosecutor Godot!☆ One of the best characters in AA series!)
