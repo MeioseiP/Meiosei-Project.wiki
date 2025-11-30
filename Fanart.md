@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000018071](https://github.com/user-attachments/assets/4023336a-7e8e-44bb-af9c-aa1edecf82e1)
+
+(30.11.2025) (Roaring Knight is so cool. I love them)
+***
 ![frieren art trend](https://github.com/user-attachments/assets/234e7553-8aca-4921-9285-5d0d1e693a2d)
 ![frieren art trend (unfinished)](https://github.com/user-attachments/assets/f6de0383-7e71-4449-a6ec-2c6f070396e3)
 
