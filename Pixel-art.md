@@ -1,5 +1,9 @@
 # 2025
 ***
+![bannersomething](https://github.com/user-attachments/assets/748eef93-0b27-4572-b2d2-72c321434724)
+
+(30.11.2025) (Graphite, Earth, Gliese 915 and Shannyao Anmei! Unrelated, but today I've been feeling kinda paranoic... why?🤔)
+***
 ![Miyako🐈‍⬛👻](https://github.com/user-attachments/assets/0b5ccd6d-b92a-47ad-9456-174ff688e70d)
 
 (24.07.2025) (I started working on my games!☆ I am not good at coding, so it will take a lot of time for me to finish Bijou Story, Cosmic Quest and Tanoku, but I will finish them all eventually!(^_^))
