@@ -1,5 +1,9 @@
 # 2025
 ***
+![Screenshot_20251125_100228_ibisPaint X](https://github.com/user-attachments/assets/a4e96409-bdad-4811-93d3-6e6c908ad3bf)
+
+(03.12.2025) (Just one of sketches of mine that I liked!☆)
+***
 ![Screenshot_20251116_015611_FlipaClip](https://github.com/user-attachments/assets/47ab6fe5-7bf5-4cde-b8f2-0ca5936f6174)
 
 (22.11.2025) (A frame from an unfinished gif/animation. They look like children, that are being scolded by their parents in this one...)
