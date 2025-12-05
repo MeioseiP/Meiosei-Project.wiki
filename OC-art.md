@@ -1,5 +1,9 @@
 # 2025
 ***
+![earth smoking a fat blunt](https://github.com/user-attachments/assets/c93eaf1b-42da-4a77-8a9b-202639d81660)
+
+(06.12.2025) (Do not smoke. It is not cool and bad for health. (How does Earth even smoke in outer space?!))
+***
 ![🚀🌟Gliese 915🚀🌟 (reference)](https://github.com/user-attachments/assets/7248670e-3956-4a6e-b146-b5aec00baf45)
 
 (22.11.2025) (Gliese 915 humanization/gijinka!🌟 This star is the size of planet Earth in real life (very small for a star)! She is going to play an important role in my story about the humanization of stellar objects. (^o^))
