@@ -1,9 +1,5 @@
 # 2025
 ***
-![1000018526](https://github.com/user-attachments/assets/7a3c611f-691b-4c59-a165-5bc8c1e5dba1)
-
-(06.12.2025) (Unfinished...)
-***
 ![1000018071](https://github.com/user-attachments/assets/4023336a-7e8e-44bb-af9c-aa1edecf82e1)
 
 (30.11.2025) (Roaring Knight is so cool. I love them)
