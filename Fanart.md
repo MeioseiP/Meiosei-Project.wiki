@@ -1,5 +1,9 @@
 # 2025
 ***
+![1000018673](https://github.com/user-attachments/assets/c8a66d15-8802-4da2-adc9-bb1f87f68d9c)
+
+(07.12.2025) (Static Miku!📺🌈)
+***
 ![1000018071](https://github.com/user-attachments/assets/4023336a-7e8e-44bb-af9c-aa1edecf82e1)
 
 (30.11.2025) (Roaring Knight is so cool. I love them)
