@@ -1,5 +1,9 @@
 # 2025
 ***
+<img width="273" height="215" alt="1000018625" src="https://github.com/user-attachments/assets/848f272e-5bca-46b3-845d-26fbb37504ac" />
+
+(07.12.2025) (Twins!☆)
+***
 ![bannersomething](https://github.com/user-attachments/assets/748eef93-0b27-4572-b2d2-72c321434724)
 
 (30.11.2025) (Graphite, Earth, Gliese 915 and Shannyao Anmei! Unrelated, but today I've been feeling kinda paranoic... why?🤔)
