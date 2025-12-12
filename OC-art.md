@@ -1,5 +1,11 @@
 # 2025
 ***
+![cometcollection](https://github.com/user-attachments/assets/f56c57b0-89c2-44cf-81cd-c41faa1157f9)
+![cometcollection (2)](https://github.com/user-attachments/assets/15487f1b-caf7-457d-97ea-0cb57a7d22d3)
+![cometcollection (1)](https://github.com/user-attachments/assets/4abed127-0972-47f2-8289-0282bdf3e3da)
+
+(12.12.2025) (Comets Halley, Shoemaker–Levy 9 and 2I/Borisov!☆ These guys are rebellious in nature.)
+***
 ![earth smoking a fat blunt](https://github.com/user-attachments/assets/c93eaf1b-42da-4a77-8a9b-202639d81660)
 
 (06.12.2025) (Do not smoke. It is not cool and bad for health. (How does Earth even smoke in outer space?!))
