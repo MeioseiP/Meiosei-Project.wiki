@@ -1,5 +1,9 @@
 # 2025
 ***
+<img width="2048" height="2048" alt="1000019103" src="https://github.com/user-attachments/assets/694e1e9b-54ca-4ffb-9758-7d35599fab66" />
+
+(13.12.2025) (hungry)
+***
 ![Screenshot_20251125_100228_ibisPaint X](https://github.com/user-attachments/assets/a4e96409-bdad-4811-93d3-6e6c908ad3bf)
 
 (03.12.2025) (Just one of sketches of mine that I liked!☆)
