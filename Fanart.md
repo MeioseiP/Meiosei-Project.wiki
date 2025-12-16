@@ -1,5 +1,9 @@
 # 2025
 ***
+![seija kijin 😈↕️](https://github.com/user-attachments/assets/6a90a6fd-84ab-4ae1-bfff-d022f7d06a5e)
+
+(16.12.2025) (Seija Kijin!☆ My favorite 2hu ^_^)
+***
 ![1000018673](https://github.com/user-attachments/assets/c8a66d15-8802-4da2-adc9-bb1f87f68d9c)
 
 (07.12.2025) (Static Miku!📺🌈)
