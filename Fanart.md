@@ -1,5 +1,11 @@
 # 2025
 ***
+![satori](https://github.com/user-attachments/assets/bc68d9d6-9128-4cef-87d7-92f56c49a117)
+
+![Screenshot_20251216_224519_ibisPaint X](https://github.com/user-attachments/assets/beae5185-829a-4fb6-a1be-8698e194b27e)
+
+(20.12.2025) (Satori Komeiji 🩷👁)
+***
 ![seija kijin 😈↕️](https://github.com/user-attachments/assets/6a90a6fd-84ab-4ae1-bfff-d022f7d06a5e)
 
 (16.12.2025) (Seija Kijin!☆ My favorite 2hu ^_^)
