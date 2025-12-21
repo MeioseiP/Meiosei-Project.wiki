@@ -17,4 +17,7 @@
 [Pixel art](https://github.com/MeioseiP/Meiosei-Project/wiki/Pixel-art)
 ***
 
+[Art Summary](https://github.com/MeioseiP/Meiosei-Project/wiki/Art-Summary)
+***
+
 [Animations](https://github.com/MeioseiP/Meiosei-Project/wiki/Animations)
