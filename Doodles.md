@@ -1,5 +1,9 @@
 # 2025
 ***
+![padoru padoru~](https://github.com/user-attachments/assets/8c621e44-84c4-4340-ad36-0bd72a0816e7)
+
+(25.12.2025) (Star Santa wishes you a Merry Christmas (and a happy New Year)!🎄☃️)
+***
 <img width="2048" height="2048" alt="1000019103" src="https://github.com/user-attachments/assets/694e1e9b-54ca-4ffb-9758-7d35599fab66" />
 
 (13.12.2025) (hungry)
