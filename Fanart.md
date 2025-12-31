@@ -1,3 +1,8 @@
+# 2026
+***
+![Saki Kurokoma 🐴🪽](https://github.com/user-attachments/assets/5e7fe371-72b3-4011-8ab0-0166b35d1781)
+
+(01.01.2026) (2026 is the year of horse, after all.)
 # 2025
 ***
 ![Basil in Jelly Artstyle 🌻💋](https://github.com/user-attachments/assets/c47ce9ac-ad23-41b2-b2ee-6d97f587e4cb)
