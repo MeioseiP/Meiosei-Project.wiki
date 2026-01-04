@@ -1,3 +1,8 @@
+# 2026
+***
+![takawoyu art style practice 🌌☕️](https://github.com/user-attachments/assets/4a45e290-1134-4a0b-8ffa-e9f6a4895551)
+
+(04.01.2026) (Art style study. Takawoyu's art style is beautiful!)
 # 2025
 ***
 ![cometcollection](https://github.com/user-attachments/assets/f56c57b0-89c2-44cf-81cd-c41faa1157f9)
