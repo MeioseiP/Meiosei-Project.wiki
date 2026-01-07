@@ -1,5 +1,9 @@
 # 2026
 ***
+![hong meiling gets a lobotomy](https://github.com/user-attachments/assets/b849668f-34a6-43e4-a95b-6fad94959246)
+
+(07.01.2026) (Sakuya saw Meiling sleeping at work...)
+***
 ![Saki Kurokoma 🐴🪽](https://github.com/user-attachments/assets/5e7fe371-72b3-4011-8ab0-0166b35d1781)
 
 (01.01.2026) (2026 is the year of horse, after all.)
