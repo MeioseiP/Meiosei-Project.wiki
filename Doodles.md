@@ -1,3 +1,7 @@
+# 2026
+![1000020841](https://github.com/user-attachments/assets/181393b8-1a52-495b-8cf6-331abd0975ac)
+
+(10.01.2026) (friends)
 # 2025
 ***
 ![1000020292](https://github.com/user-attachments/assets/9cd5e857-c341-4ae7-83e5-20d48f77579e)
