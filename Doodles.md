@@ -1,4 +1,10 @@
 # 2026
+***
+![1000020913](https://github.com/user-attachments/assets/175aadd0-c7a0-4822-a659-f93d4673bbda)
+
+(11.01.2026) (The "bad rendering" one looks like something that I would draw in 2021/2022.🥺
+Can you guess this character?)
+***
 ![1000020841](https://github.com/user-attachments/assets/181393b8-1a52-495b-8cf6-331abd0975ac)
 
 (10.01.2026) (friends)
