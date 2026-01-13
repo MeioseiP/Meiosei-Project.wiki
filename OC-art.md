@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000020928](https://github.com/user-attachments/assets/7c40e286-13f6-4ab3-b3da-893080f3ef5c)
+
+(14.01.2026) (Jupiter☆)
+***
 ![takawoyu art style practice 🌌☕️](https://github.com/user-attachments/assets/4a45e290-1134-4a0b-8ffa-e9f6a4895551)
 
 (04.01.2026) (Art style study. Takawoyu's art style is beautiful!)
