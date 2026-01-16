@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000021044](https://github.com/user-attachments/assets/9051cb7e-61cb-440e-9066-653ae32d39f3)
+
+(16.01.2026) (Eternal Sugar Cookie and Shadow Milk Cookie. I love their duo!☆)
+***
 ![hong meiling gets a lobotomy](https://github.com/user-attachments/assets/b849668f-34a6-43e4-a95b-6fad94959246)
 
 (07.01.2026) (Sakuya saw Meiling sleeping at work...)
