@@ -1,5 +1,9 @@
 # 2026
 ***
+![fumo fumo](https://github.com/user-attachments/assets/41df280d-7d83-4856-994d-da53b3da7cf8)
+
+(20.01.2026) (fumo fumo)
+***
 ![siblings](https://github.com/user-attachments/assets/6a46f939-f914-4483-af2d-11c35b32fd72)
 
 (18.01.2026) (siblings)
