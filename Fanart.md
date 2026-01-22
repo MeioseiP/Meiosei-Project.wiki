@@ -1,5 +1,9 @@
 # 2026
 ***
+![butcher vanity](https://github.com/user-attachments/assets/e0557fc2-5d5c-444c-ad2b-a481d410814e)
+
+(22.01.2026) (I love Yi Xi ❤️)
+***
 ![1000021044](https://github.com/user-attachments/assets/9051cb7e-61cb-440e-9066-653ae32d39f3)
 
 (16.01.2026) (Eternal Sugar Cookie and Shadow Milk Cookie. I love their duo!☆)
