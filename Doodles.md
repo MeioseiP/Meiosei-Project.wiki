@@ -1,5 +1,9 @@
 # 2026
 ***
+![graphite](https://github.com/user-attachments/assets/8484f20f-e589-4b42-9e2d-a2304f3f9696)
+
+(22.01.2026) (redraw)
+***
 ![fumo fumo](https://github.com/user-attachments/assets/41df280d-7d83-4856-994d-da53b3da7cf8)
 
 (20.01.2026) (fumo fumo)
