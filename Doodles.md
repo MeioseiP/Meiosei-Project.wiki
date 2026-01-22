@@ -1,5 +1,9 @@
 # 2026
 ***
+![crude oil](https://github.com/user-attachments/assets/7b8a4074-25c4-4075-b60d-275f6c3235c8)
+
+(22.01.2026) (thanks?)
+***
 ![graphite](https://github.com/user-attachments/assets/8484f20f-e589-4b42-9e2d-a2304f3f9696)
 
 (22.01.2026) (redraw)
