@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000021820](https://github.com/user-attachments/assets/1b599713-c0e3-4421-bd28-5059fd155595)
+
+(27.01.2026) (are you immortal?)
+***
 ![butcher vanity](https://github.com/user-attachments/assets/e0557fc2-5d5c-444c-ad2b-a481d410814e)
 
 (22.01.2026) (I love Yi Xi ❤️)
