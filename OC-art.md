@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000022676](https://github.com/user-attachments/assets/68f95dc5-42b9-4c35-8949-323529ba8ebc)
+
+(06.02.2026) (Venus and Earth are like sisters to each other and Jupiter is Mercury's caretaker!★)
+***
 ![1000020928](https://github.com/user-attachments/assets/7c40e286-13f6-4ab3-b3da-893080f3ef5c)
 
 (14.01.2026) (Jupiter☆)
