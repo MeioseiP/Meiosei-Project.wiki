@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000023206](https://github.com/user-attachments/assets/f8ea27a6-9dea-4e2a-a5bb-5a9ad867977a)
+
+(13.02.2026) (important peoples)
+***
 ![crude oil](https://github.com/user-attachments/assets/7b8a4074-25c4-4075-b60d-275f6c3235c8)
 
 (22.01.2026) (thanks?)
