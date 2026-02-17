@@ -2,7 +2,7 @@
 ***
 ![1000023321](https://github.com/user-attachments/assets/7c59fc01-d135-4106-b192-7bfef5845d92)
 
-(17.02.2026) (stellar express💫)
+(17.02.2026) (stellar express💫 first time making a composition artwork!☆ I have a lot to learn, but it's good that I tried)
 ***
 ![1000022676](https://github.com/user-attachments/assets/68f95dc5-42b9-4c35-8949-323529ba8ebc)
 
