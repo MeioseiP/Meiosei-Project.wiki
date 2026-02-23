@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000023550](https://github.com/user-attachments/assets/c074e282-3c3c-4810-bbe7-c38affe57746)
+
+(23.02.2026) (favorite vocaloid song)
+***
 ![1000023238](https://github.com/user-attachments/assets/816595fc-f8bb-49f7-8619-219541e75f4d)
 
 (14.02.2026) (Sayori💝)
