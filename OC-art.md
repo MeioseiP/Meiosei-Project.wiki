@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000024444](https://github.com/user-attachments/assets/bda01735-74a8-4c65-bf39-58c0bab74fdb)
+
+(27.02.2026) (🐈‍⬛️💜)
+***
 ![1000023321](https://github.com/user-attachments/assets/7c59fc01-d135-4106-b192-7bfef5845d92)
 
 (17.02.2026) (stellar express💫 first time making a composition artwork!☆ I have a lot to learn, but it's good that I tried)
