@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000024676](https://github.com/user-attachments/assets/ee640dab-07ad-4f19-978d-b64db3f9d39a)
+
+(28.02.2026) (Late for Pokémon day...(^^;))
+***
 ![1000023550](https://github.com/user-attachments/assets/c074e282-3c3c-4810-bbe7-c38affe57746)
 
 (23.02.2026) (favorite vocaloid song)
