@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000024951](https://github.com/user-attachments/assets/56dabbbd-a239-417e-a57f-6182d366a93d)
+
+(03.03.2026) (pluey is my spirit animal)
+***
 ![1000024676](https://github.com/user-attachments/assets/ee640dab-07ad-4f19-978d-b64db3f9d39a)
 
 (28.02.2026) (Late for Pokémon day...(^^;))
