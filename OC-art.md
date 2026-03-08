@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000025226](https://github.com/user-attachments/assets/fa84dcc7-c5ba-446b-8ffb-b48260cb1dba)
+
+(08.03.2026) (They are based on the asteroids of the same name!☆ They work for space police.)
+***
 ![1000024444](https://github.com/user-attachments/assets/bda01735-74a8-4c65-bf39-58c0bab74fdb)
 
 (27.02.2026) (🐈‍⬛️💜)
