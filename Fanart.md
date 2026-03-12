@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000025499](https://github.com/user-attachments/assets/781040ba-5494-4ed2-871e-782e77c9e9f6)
+
+(12.03.2026) (how come I haven't drawn the original miku before? (-)_(-))
+***
 ![1000024951](https://github.com/user-attachments/assets/56dabbbd-a239-417e-a57f-6182d366a93d)
 
 (03.03.2026) (pluey is my spirit animal)
