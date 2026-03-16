@@ -1,5 +1,11 @@
 # 2026
 ***
+![1000026175](https://github.com/user-attachments/assets/584a79df-8007-4cac-9a0a-8abb4cd590d4)
+
+(16.03.2026) I've decided to draw 3 Touhou Project characters that the Random Touhou Character Generator gives me and Konngara was the first one!🩸🗡
+
+I wonder why Konngara has no legs in the game...)
+***
 ![1000025499](https://github.com/user-attachments/assets/781040ba-5494-4ed2-871e-782e77c9e9f6)
 
 (12.03.2026) (how come I haven't drawn the original miku before? (-)_(-))
