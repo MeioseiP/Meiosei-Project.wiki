@@ -2,7 +2,7 @@
 ***
 ![1000026175](https://github.com/user-attachments/assets/584a79df-8007-4cac-9a0a-8abb4cd590d4)
 
-(16.03.2026) I've decided to draw 3 Touhou Project characters that the Random Touhou Character Generator gives me and Konngara was the first one!🩸🗡
+(16.03.2026) (I've decided to draw 3 Touhou Project characters that the Random Touhou Character Generator gives me and Konngara was the first one!🩸🗡
 
 I wonder why Konngara has no legs in the game...)
 ***
