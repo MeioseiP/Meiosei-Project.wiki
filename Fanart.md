@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000026613](https://github.com/user-attachments/assets/07665802-4179-43c3-af52-f8f5916eeac8)
+
+(21.03.2026) (really, what's her deal with yuki...?)
+***
 ![1000026175](https://github.com/user-attachments/assets/584a79df-8007-4cac-9a0a-8abb4cd590d4)
 
 (16.03.2026) (I've decided to draw 3 Touhou Project characters that the Random Touhou Character Generator gives me and Konngara was the first one!🩸🗡
