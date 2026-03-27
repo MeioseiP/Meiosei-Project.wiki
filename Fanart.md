@@ -1,5 +1,10 @@
 # 2026
 ***
+![1000027212](https://github.com/user-attachments/assets/22aaf3f3-f295-4a9f-adaa-dd0cd3e79f68)
+
+(27.03.2026) (kanako's last spellcard gave me nightmares😖
+(random touhou character challenge finished!))
+***
 ![1000026613](https://github.com/user-attachments/assets/07665802-4179-43c3-af52-f8f5916eeac8)
 
 (21.03.2026) (really, what's her deal with yuki...?)
