@@ -1,6 +1,6 @@
 # 2026
 ***
-![1000027985](https://github.com/user-attachments/assets/f5284bcc-c439-4f43-a3fd-70c84e7113d0)
+![1000027986](https://github.com/user-attachments/assets/6442d2bc-6cdb-4e7b-8998-51e84d2a3577)
 
 (05.04.2026) (well, this stinks)
 ***
