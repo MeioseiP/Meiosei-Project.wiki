@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000027985](https://github.com/user-attachments/assets/f5284bcc-c439-4f43-a3fd-70c84e7113d0)
+
+(05.04.2026) (well, this stinks)
+***
 ![1000027598](https://github.com/user-attachments/assets/77518211-4d2a-4980-a9af-c144f70bc76c)
 
 (01.04.2026) (rock team epic!★☆)
