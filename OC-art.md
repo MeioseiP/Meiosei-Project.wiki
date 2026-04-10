@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000028382](https://github.com/user-attachments/assets/fb584ace-7014-49b5-a92a-ecdfd9a1e663)
+
+(10.04.2026) (Trappist-1 is a red dwarf star. He is very calm and spends most of his time tinkering all alone. He likes sour candy.)
+***
 ![1000025226](https://github.com/user-attachments/assets/fa84dcc7-c5ba-446b-8ffb-b48260cb1dba)
 
 (08.03.2026) (They are based on the asteroids of the same name!☆ They work for space police.)
