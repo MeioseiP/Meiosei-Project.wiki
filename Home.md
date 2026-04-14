@@ -9,10 +9,6 @@
 
 <img width="788" height="788" alt="1000028794" src="https://github.com/user-attachments/assets/dffd1a4e-986b-4e1b-af3f-e19b3dc2fb77" />
 
-
-
-# [Important!](https://github.com/MeioseiP/Meiosei-Project/wiki/Important!)
-
 # Content
 * [Works](https://github.com/MeioseiP/meioseiproject/wiki/Works)
 * [Art](https://github.com/MeioseiP/meioseiproject/wiki/Art)
