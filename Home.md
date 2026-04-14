@@ -7,7 +7,7 @@
 # Meiosei Project is an indie project by an amateur artist MeioseiP. Please, enjoy!☆ 
 #### (Warning! This website may contain stuff that is not suitable for younger audiences. You have been warned.) ####
 
-![ico (1)](https://github.com/user-attachments/assets/2f24b4f2-82f8-44ee-b864-5c0335182bfe)
+<img width="788" height="788" alt="1000028794" src="https://github.com/user-attachments/assets/dffd1a4e-986b-4e1b-af3f-e19b3dc2fb77" />
 
 
 
