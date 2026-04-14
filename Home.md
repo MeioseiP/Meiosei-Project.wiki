@@ -5,7 +5,7 @@
 # **_☆Welcome to Meiosei Project wiki!☆_**
 
 # Meiosei Project is an indie project by an amateur artist MeioseiP. Please, enjoy!☆ 
-#### (Warning! This website may contain stuff that is not suitable for younger audiences. You have been warned.) ####
+#### (Warning! This website may contain flashing lights, profanity and sensitive topics at times. Be careful.☆)
 
 <img width="788" height="788" alt="1000028794" src="https://github.com/user-attachments/assets/dffd1a4e-986b-4e1b-af3f-e19b3dc2fb77" />
 
