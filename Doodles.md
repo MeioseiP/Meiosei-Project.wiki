@@ -1,5 +1,9 @@
 # 2026
 ***
+<img width="897" height="920" alt="1000029100" src="https://github.com/user-attachments/assets/79d20ed8-f276-4c1c-a8f2-ee309ca00557" />
+
+(18.04.2026) (what 3 hours of sleep does to a person)
+***
 ![1000027986](https://github.com/user-attachments/assets/6442d2bc-6cdb-4e7b-8998-51e84d2a3577)
 
 (05.04.2026) (well, this stinks)
