@@ -1,5 +1,9 @@
 # 2026
 ***
+<img width="1456" height="2048" alt="1000029347" src="https://github.com/user-attachments/assets/fc20fc13-a8ac-423a-8e6c-adfcde118b1a" />
+
+(22.04.2026) (earth chan)
+***
 ![1000027212](https://github.com/user-attachments/assets/22aaf3f3-f295-4a9f-adaa-dd0cd3e79f68)
 
 (27.03.2026) (kanako's last spellcard gave me nightmares😖
