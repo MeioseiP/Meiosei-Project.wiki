@@ -80,9 +80,6 @@ I think, next month I might be busy with studying, so I'll have less time to mak
 ![1000000743](https://github.com/user-attachments/assets/c918353a-6831-4560-98dc-fb3229441063)
 
 (18.09.2025) (Ahaha! It is Mars and Earth! The ones! The spacey ones! Haha!)
-![1000000738](https://github.com/user-attachments/assets/1980d71b-ba35-4140-a9ac-f8883663f240)
-
-[JUPITER. EXE IS ALWAYS WATCHING.👿👿👿]
 ***
 ![1000000418](https://github.com/user-attachments/assets/88172f9d-e3b1-4de1-9445-2b5cc340efbf)
 
