@@ -1,6 +1,6 @@
 # 2026
 ***
-<img width="1536" height="2048" alt="1000029868" src="https://github.com/user-attachments/assets/f3f8cc33-fd0f-451a-b6c7-8e82c1dc7772" />
+<img width="1440" height="2560" alt="1000030029" src="https://github.com/user-attachments/assets/614f9ef4-1e24-4466-b0d8-94153c8ecbd0" />
 
 (29.04.2026) (I find ZUN's art charming. (Here I tried to imitate the artstyle of EoSD and PCB specifically!) The character is Brahe!☆)
 ***
