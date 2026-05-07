@@ -1,15 +1,9 @@
 # Everything from here is still in progress!
-> I will add proper descriptions and cover artworks later... (>_<") — MeioseiP
+> I will add proper descriptions and cover artworks later... probably.
 
-# Cosmic Quest (1—3) (RPG game-series) (10+)
+# Cosmogorie (1—3) (RPG game-series) (14+)
 
-* Cosmic Quest 1: Space Mecha!☆
-
-* Cosmic Quest 2: Into the Darkness
-
-* Cosmic Quest 3: Madness Festival
-
-# Cosmic Quest 4: Super Star (RPG game) (10+)
+# Cosmogorie (RPG game) (16+)
 
 # Tanoku (shmup game-series) (16+)
 
@@ -21,7 +15,7 @@
 
 * Tanoku 4: Lunatic Army
 
-# Bijou Story: Diamond Squad (RPG game) (10+)
+# Bijou Story: Diamond Squad (RPG game) (12+)
 
 # Bijou Story 2: Crystal Kingdom's Curse (RPG game)
 
