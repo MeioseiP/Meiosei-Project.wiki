@@ -1,9 +1,9 @@
 # Everything from here is still in progress!
 > I will add proper descriptions and cover artworks later... probably.
 
-# Cosmogorie (1—3) (RPG game-series) (14+)
+# cosmogorie (1—3) (RPG game-series) (14+)
 
-# Cosmogorie (RPG game) (16+)
+# cosmogorie (RPG game) (16+)
 
 # Tanoku (shmup game-series) (16+)
 
