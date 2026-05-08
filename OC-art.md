@@ -1,5 +1,13 @@
 # 2026
 ***
+![1000030370](https://github.com/user-attachments/assets/12f89309-896c-4c33-b584-5eb0bd27c7e8)
+
+(08.05.2026) (This is Eris. She is a very jolly fella... Is a magician of sorts.)
+
+![1000030375](https://github.com/user-attachments/assets/bb78ede3-4285-43f6-b1c9-cb0f1bb02edd)
+
+(Well, this is awkward...)
+***
 ![1000028382](https://github.com/user-attachments/assets/fb584ace-7014-49b5-a92a-ecdfd9a1e663)
 
 (10.04.2026) (Trappist-1 is a red dwarf star. He is very calm and spends most of his time tinkering all alone. He likes sour candy.)
