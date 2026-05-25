@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000031329] (https://github.com/user-attachments/assets/347ea5cd-59fa-4aae-bf5d-17536d434d72)
+
+(25.05.2026) (Graphite Cookie!🍪✨️)
+***
 ![1000030030](https://github.com/user-attachments/assets/e16224b5-8274-433c-975b-0c7d1f4165f8)
 
 (29.04.2026) (I find ZUN's art charming. (Here I tried to imitate the artstyle of EoSD and PCB specifically!) The character is Brahe!☆)
