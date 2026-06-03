@@ -1,0 +1,1 @@
+(03.06.2026) Portrait sprites for my game are ready! The rest of assets, however is not. Maybe I'll finish it by next year?
