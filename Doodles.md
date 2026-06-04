@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000031841](https://github.com/user-attachments/assets/e00c9eee-8f8f-4930-85ed-3d51633afb2a)
+
+(04.06.2026) (gyate gyate Sirius)
+***
 ![1000031660](https://github.com/user-attachments/assets/00583ab6-5de2-491c-abb1-9c318e86813f)
 
 (30.05.2026) (The Embodiment of Moon)
