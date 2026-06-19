@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000032706](https://github.com/user-attachments/assets/1fecf68c-c7c1-4b02-9832-b9ac6fc232c9)
+
+(19.06.2026) (comparison)
+***
 ![1000031841](https://github.com/user-attachments/assets/e00c9eee-8f8f-4930-85ed-3d51633afb2a)
 
 (04.06.2026) (gyate gyate Sirius)
