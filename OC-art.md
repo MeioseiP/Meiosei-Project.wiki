@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000032865](https://github.com/user-attachments/assets/0ffb1709-00ca-41cd-bdc2-74364bc00b27)
+
+(24.06.2026) (Mercury♟️🔪)
+***
 ![1000030370](https://github.com/user-attachments/assets/12f89309-896c-4c33-b584-5eb0bd27c7e8)
 
 (08.05.2026) (This is Eris. She is a very jolly fella... Is a magician of sorts.)
