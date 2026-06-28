@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000033285](https://github.com/user-attachments/assets/bb9b117f-d132-473f-96b1-69735c94aac1)
+
+(29.06.2026) (Still, why did Ralsei hate him so much...?)
+***
 ![1000032301](https://github.com/user-attachments/assets/3ddf8c91-24e4-4a2f-8b7d-3c3af28ecfcb)
 
 (15.06.2026) (Kasane Teto✨️🎵)
