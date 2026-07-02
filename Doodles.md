@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000033446](https://github.com/user-attachments/assets/fbc113db-ed46-4cfc-8012-cee3bb491881)
+
+(02.07.2026) (cosmopants)
+***
 ![1000032706](https://github.com/user-attachments/assets/1fecf68c-c7c1-4b02-9832-b9ac6fc232c9)
 
 (19.06.2026) (comparison)
