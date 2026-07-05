@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000033600](https://github.com/user-attachments/assets/a2ddc641-a7ac-415a-acb5-ce2a01aa9041)
+
+(05.07.2026) (They are like a parent and a child...)
+***
 ![1000032865](https://github.com/user-attachments/assets/0ffb1709-00ca-41cd-bdc2-74364bc00b27)
 
 (24.06.2026) (Mercury♟️🔪)
