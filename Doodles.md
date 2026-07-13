@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000034002](https://github.com/user-attachments/assets/56df405b-5d4b-4716-abf4-3f76ee4d8f8d)
+
+(13.07.2026) (dairi artstyle study🍦❄️)
+***
 ![1000033446](https://github.com/user-attachments/assets/fbc113db-ed46-4cfc-8012-cee3bb491881)
 
 (02.07.2026) (cosmopants)
