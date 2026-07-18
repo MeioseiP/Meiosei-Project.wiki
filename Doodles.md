@@ -206,7 +206,7 @@ https://github.com/user-attachments/assets/ce4cf7f4-f925-4d71-80ea-c7a454001788
 ![have a nice day (1)](https://github.com/user-attachments/assets/ddaf2f98-d5f7-4ba2-898e-42be90067c93)
 
 
-(30.10.2024) (😐) (https://youtu.be/kdWiQbvAgMY?si=MIyffFByHIxjIGOO) (09.06.2025) (Fixed version. Sorry, I made a big mistake in this drawing, without realising it. It will never happen again, I promise, I did not do that intentionally...)
+(30.10.2024) (😐) (https://youtu.be/kdWiQbvAgMY?si=MIyffFByHIxjIGOO) (09.06.2025)
 ***
 ![rabbit](https://github.com/user-attachments/assets/36ada33d-4f6d-4ca9-897f-3719e113f158)
 (26.10.2024) (A moon rabbit!☆ Drew it as a vent, but now I forgot, what I was sad about.)
