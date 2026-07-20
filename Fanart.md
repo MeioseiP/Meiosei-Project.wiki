@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000034440](https://github.com/user-attachments/assets/2e2208b6-2d75-40c8-8373-6ec5499f656b)
+
+(20.07.2026) (this came to my mind very suddenly www)
+***
 ![1000033285](https://github.com/user-attachments/assets/bb9b117f-d132-473f-96b1-69735c94aac1)
 
 (29.06.2026) (Still, why did Ralsei hate him so much...?)
