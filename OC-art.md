@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000034759](https://github.com/user-attachments/assets/daadb9a7-a118-4bc6-9d96-85b06c89bb07)
+
+(25.07.2026) (Lethe! This magical child has very poor memory...)
+***
 ![1000033600](https://github.com/user-attachments/assets/a2ddc641-a7ac-415a-acb5-ce2a01aa9041)
 
 (05.07.2026) (They are like a parent and a child...)
