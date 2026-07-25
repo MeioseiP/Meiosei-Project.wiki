@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000034762](https://github.com/user-attachments/assets/9d23c4c2-7b9a-4c3a-93ff-43f1e5302602)
+
+(25.07.2026) (silly)
+***
 ![1000034002](https://github.com/user-attachments/assets/56df405b-5d4b-4716-abf4-3f76ee4d8f8d)
 
 (13.07.2026) (dairi artstyle study🍦❄️)
