@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000035063](https://github.com/user-attachments/assets/c253fd02-06ca-414b-a418-8ddc1e3711db)
+
+(31.07.2026) (saki kurokoma!☆ The old drawing was ugly...)
+***
 ![1000034440](https://github.com/user-attachments/assets/2e2208b6-2d75-40c8-8373-6ec5499f656b)
 
 (20.07.2026) (this came to my mind very suddenly www)
