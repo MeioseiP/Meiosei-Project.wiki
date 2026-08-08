@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000035042](https://github.com/user-attachments/assets/068dbf58-6c6c-4ce3-955d-7ef74c20cf17)
+
+(08.08.2026) (It is my Birthday! I was born on Cat Day, which I find pretty cool :D)
+***
 ![1000035109](https://github.com/user-attachments/assets/f5fd60e3-16a4-4d04-964c-8315e2d93795)
 
 (04.08.2026) (applepiece?)
