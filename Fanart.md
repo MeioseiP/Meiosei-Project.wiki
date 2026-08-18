@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000036432](https://github.com/user-attachments/assets/358bd006-1552-48ca-9041-8004aa52e2aa)
+
+(18.08.2026) (madotsuki💭🥚)
+***
 ![1000036095](https://github.com/user-attachments/assets/ed66e302-cd40-4d9f-ae93-28e78f9b3066)
 
 (12.08.2026) (snuuy)
