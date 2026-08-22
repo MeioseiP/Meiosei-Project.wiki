@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000036586](https://github.com/user-attachments/assets/4f2d6358-cf73-496e-b9ac-67d3000679c4)
+
+(22.08.2026) (i love green 🌼💚)
+***
 ![1000036432](https://github.com/user-attachments/assets/358bd006-1552-48ca-9041-8004aa52e2aa)
 
 (18.08.2026) (madotsuki💭🥚)
