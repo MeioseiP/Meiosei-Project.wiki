@@ -1,5 +1,13 @@
 # 2026
 ***
+![1000036944](https://github.com/user-attachments/assets/ed720b65-aed6-4cbc-bc2f-32364841772f)
+
+![1000036941](https://github.com/user-attachments/assets/89f62740-0b24-4f53-80b5-59dde8a53166)
+
+![1000036942](https://github.com/user-attachments/assets/dc0d2c29-6a52-4aac-8758-e1215f570836)
+
+(29.08.2026) (something like a relationship chart)
+***
 ![1000035042](https://github.com/user-attachments/assets/068dbf58-6c6c-4ce3-955d-7ef74c20cf17)
 
 (08.08.2026) (It is my Birthday! I was born on Cat Day, which I find pretty cool :D)
