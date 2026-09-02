@@ -1,3 +1,8 @@
+# Sirius' Food Order
+![1000037164](https://github.com/user-attachments/assets/55b3dd83-074d-4d67-9574-bf43c093f969)
+
+(02.09.2026) (she forgot to order fries😦)
+
 # Sbeve.
 ![Sbeve (mini-comic)](https://github.com/user-attachments/assets/78dd9560-a69b-46ce-bca9-67b46144583f)
 
