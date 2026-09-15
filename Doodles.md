@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000038209](https://github.com/user-attachments/assets/cf827d03-a683-4e43-a895-d3a539bd95e4)
+
+(15.09.2026) (goner ⚓️🫧)
+***
 ![1000036944](https://github.com/user-attachments/assets/ed720b65-aed6-4cbc-bc2f-32364841772f)
 
 ![1000036941](https://github.com/user-attachments/assets/89f62740-0b24-4f53-80b5-59dde8a53166)
