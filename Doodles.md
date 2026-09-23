@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000038990](https://github.com/user-attachments/assets/a151e208-96b1-4f35-9116-ff298d035477)
+
+(23.09.2026) (stab stabby stab)
+***
 ![1000038731](https://github.com/user-attachments/assets/29419d62-ab5b-4d95-a3ac-affbd94dc82c)
 
 (20.09.2026) (2 idiots arguing)
