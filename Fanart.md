@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000039642](https://github.com/user-attachments/assets/a3d0f4c2-df62-47e5-bf54-a8fbf6756d02)
+
+(27.09.2026) (aqua🩵🔪)
+***
 ![1000037795](https://github.com/user-attachments/assets/6a0a24c3-70d7-4605-9082-53ce1e947821)
 
 (09.09.2026) (it's Cirno day!🧊🪽)
