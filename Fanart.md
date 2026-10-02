@@ -9,7 +9,7 @@ VS
 
 (2021)
 
-(02.10.2026)
+(02.10.2026) (mustard cookie)
 ***
 ![1000039642](https://github.com/user-attachments/assets/a3d0f4c2-df62-47e5-bf54-a8fbf6756d02)
 
