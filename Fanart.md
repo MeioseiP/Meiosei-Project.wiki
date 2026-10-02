@@ -1,5 +1,11 @@
 # 2026
 ***
+![1000039979](https://github.com/user-attachments/assets/1c2d7c6c-0223-4c33-b66a-7de90f35c706)
+
+![1000039982](https://github.com/user-attachments/assets/19338c26-9afd-4847-90e1-da176d988b20)
+
+(02.10.2026) (new vs old)
+***
 ![1000039642](https://github.com/user-attachments/assets/a3d0f4c2-df62-47e5-bf54-a8fbf6756d02)
 
 (27.09.2026) (aqua🩵🔪)
