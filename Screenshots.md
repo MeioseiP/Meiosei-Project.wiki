@@ -4,4 +4,4 @@
 
 ![1000040169](https://github.com/user-attachments/assets/4ae154df-b753-40e6-a796-e6c4f21a7a09)
 
-(06.10.2026) (🤫🤫🤫)
+(06.10.2026) (teasers!🤫🤫🤫 Coming... when?)
