@@ -1,22 +1,16 @@
 # Everything from here is still in progress!
 > I will add proper descriptions and cover artworks later... probably.
 
-# cosmogorie (1—3) (RPG game-series) (14+)
+# Cosmogorie (RPG game-series)
 
-# cosmogorie (RPG game) (16+)
+## Cosmogorie 0 ~ Forgotten Scarlet (14+)
 
-# Tanoku (shmup game-series) (16+)
+## Cosmogorie 1 ~ Metallic Precipitation (12+)
 
-* Tanoku 1: Pulque Forest Party!☆
+## Cosmogorie 2 ~ Concealed Dream in Blizzard (12+)
 
-* Tanoku 2: Beast Girls Attack!☆
+## Cosmogorie 3 ~ Neverending Pandemonium Play (12+)
 
-* Tanoku 3: Legendary Sun Bird
+## Cosmogorie 4 ~ Foul Star Formation (14+)
 
-* Tanoku 4: Lunatic Army
-
-# Bijou Story: Diamond Squad (RPG game) (12+)
-
-# Bijou Story 2: Crystal Kingdom's Curse (RPG game)
-
-# Chrysanthemum Night (manga/webcomic) (16+)
+## Bijou Story (RPG game) (10+)
