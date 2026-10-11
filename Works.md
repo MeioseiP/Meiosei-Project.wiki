@@ -3,14 +3,14 @@
 
 # Cosmogorie (RPG game-series)
 
-## Cosmogorie 0 ~ Forgotten Scarlet (14+)
+### Cosmogorie 0 ~ Forgotten Scarlet (14+)
 
-## Cosmogorie 1 ~ Metallic Precipitation (12+)
+### Cosmogorie 1 ~ Metallic Precipitation (12+)
 
-## Cosmogorie 2 ~ Concealed Dream in Blizzard (12+)
+### Cosmogorie 2 ~ Concealed Dream in Blizzard (12+)
 
-## Cosmogorie 3 ~ Neverending Pandemonium Play (12+)
+### Cosmogorie 3 ~ Neverending Pandemonium Play (12+)
 
-## Cosmogorie 4 ~ Foul Star Formation (14+)
+### Cosmogorie 4 ~ Foul Star Formation (14+)
 
-## Bijou Story (RPG game) (10+)
+# Bijou Story (RPG game) (10+)
