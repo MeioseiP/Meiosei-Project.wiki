@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000040527](https://github.com/user-attachments/assets/89251696-f7d5-48b4-a740-1dcdd3fca71f)
+
+(11.10.2026) (doodle⚫️⚪️)
+***
 ![1000038990](https://github.com/user-attachments/assets/a151e208-96b1-4f35-9116-ff298d035477)
 
 (23.09.2026) (stab stabby stab)
