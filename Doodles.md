@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000040819](https://github.com/user-attachments/assets/00e87114-62c9-4ca7-895e-c93383994ed7)
+
+(13.10.2026) (just 3 or 4 more days left until the weekend...!)
+***
 ![1000040527](https://github.com/user-attachments/assets/89251696-f7d5-48b4-a740-1dcdd3fca71f)
 
 (11.10.2026) (doodle⚫️⚪️)
