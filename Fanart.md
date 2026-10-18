@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000041182](https://github.com/user-attachments/assets/8845d223-e2b3-45ad-9614-611fbd405367)
+
+(18.10.2026) (frisk undertale 😑❤️)
+***
 ![1000039979](https://github.com/user-attachments/assets/1c2d7c6c-0223-4c33-b66a-7de90f35c706)
 
 (2026)
