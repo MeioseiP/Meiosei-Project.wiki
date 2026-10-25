@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000042296](https://github.com/user-attachments/assets/ce6768fd-3e4e-4550-85d1-e492c957c25d)
+
+(25.10.2026) (best touhou final boss!★)
+***
 ![1000041182](https://github.com/user-attachments/assets/8845d223-e2b3-45ad-9614-611fbd405367)
 
 (18.10.2026) (frisk undertale 😑❤️)
