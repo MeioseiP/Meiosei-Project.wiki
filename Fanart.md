@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000042727](https://github.com/user-attachments/assets/ecd2afd5-c9eb-4c6a-9952-1de734a1ba51)
+
+(31.10.2026) (Deltarune's 8th Anniversary! And Happy Halloween too!🎃🌟)
+***
 ![1000042296](https://github.com/user-attachments/assets/ce6768fd-3e4e-4550-85d1-e492c957c25d)
 
 (25.10.2026) (best touhou final boss!★)
