@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000043009](https://github.com/user-attachments/assets/3e474e16-9f11-4538-b7e2-11dcabc76ab8)
+
+(07.11.2026) (a fusion)
+***
 ![1000040819](https://github.com/user-attachments/assets/00e87114-62c9-4ca7-895e-c93383994ed7)
 
 (13.10.2026) (just 3 or 4 more days left until the weekend...!)
