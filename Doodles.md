@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000043434](https://github.com/user-attachments/assets/4d0774d8-fa52-48c0-89d2-9d233c695faa)
+
+(12.11.2026) (Neptune is a sea god after all.)
+***
 ![1000043009](https://github.com/user-attachments/assets/3e474e16-9f11-4538-b7e2-11dcabc76ab8)
 
 (07.11.2026) (a fusion)
