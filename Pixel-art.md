@@ -1,5 +1,11 @@
 # 2026
 ***
+![1000043694](https://github.com/user-attachments/assets/0e657cd9-d7ad-429c-9a26-fd51f09c42b3)
+
+![1000043689](https://github.com/user-attachments/assets/0a8b6b98-179c-4da1-a014-5e99adc4cde9)
+
+(18.11.2026) (pixel Frisk and Chara in my artstyle (^з^)-☆ and space children in Undertale style respectively 👀)
+***
 ![children](https://github.com/user-attachments/assets/6a150de4-cbc5-4222-9762-98abb952ad9d)
 
 (04.05.2026) (children)
