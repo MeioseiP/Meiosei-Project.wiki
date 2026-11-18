@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000043694](https://github.com/user-attachments/assets/62f2afeb-f054-495d-84f0-d33b1bf43163)
+
+(18.11.2026) (pixel Frisk and Chara in my artstyle (^з^)-☆)
+***
 ![1000042727](https://github.com/user-attachments/assets/ecd2afd5-c9eb-4c6a-9952-1de734a1ba51)
 
 (31.10.2026) (Deltarune's 8th Anniversary! And Happy Halloween too!🎃🌟)
