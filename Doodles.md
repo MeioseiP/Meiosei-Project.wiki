@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000044316](https://github.com/user-attachments/assets/45e28ddc-3530-4bcf-93c8-a5c8c6590e66)
+
+(28.11.2026) (I want to learn to make music like ZUN!☆)
+***
 ![1000043434](https://github.com/user-attachments/assets/4d0774d8-fa52-48c0-89d2-9d233c695faa)
 
 (12.11.2026) (Neptune is a sea god after all.)
