@@ -13,4 +13,4 @@
 
 ### Cosmogorie 4 ~ Foul Star Formation (14+)
 
-# Bijou Story (RPG game) (10+)
+# Crystallic Reverie (RPG game) (10+)
