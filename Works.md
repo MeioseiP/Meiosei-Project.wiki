@@ -13,4 +13,4 @@
 
 ### Cosmogorie 4 ~ Foul Star Formation (14+)
 
-# Crystallic Reverie (RPG game) (10+)
+# Tale of a Strange Stone (RPG game) (10+)
