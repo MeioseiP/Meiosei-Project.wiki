@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000125589](https://github.com/user-attachments/assets/6bcbf643-2905-4735-a112-6ac3bbbe96cd)
+
+(11.12.2026) (syakesan 🐋🩸 I want to replay the game once I have free time ⚓️)
+***
 ![1000044888](https://github.com/user-attachments/assets/adc6b51c-0596-4c52-838f-bc02af05301d)
 
 (05.12.2026) (melodii 🎧🩷)
