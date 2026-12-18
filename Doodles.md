@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000126028](https://github.com/user-attachments/assets/17faa9cd-ade5-4f0b-a204-a43a4bf8c9d0)
+
+(18.12.2026) (can you believe it, guys?!)
+***
 ![1000044316](https://github.com/user-attachments/assets/45e28ddc-3530-4bcf-93c8-a5c8c6590e66)
 
 (28.11.2026) (I want to learn to make music like ZUN!☆)
