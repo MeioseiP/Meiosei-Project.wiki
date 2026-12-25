@@ -1,5 +1,9 @@
 # 2026
 ***
+![1000126417](https://github.com/user-attachments/assets/488751fa-6ee0-4fc8-999f-352fdd08c569)
+
+(25.12.2026) (Merry Christmas! Wish everyone luck, happiness and health. (^з^)-☆)
+***
 ![1000034759](https://github.com/user-attachments/assets/daadb9a7-a118-4bc6-9d96-85b06c89bb07)
 
 (25.07.2026) (Lethe! This magical child has very poor memory...)
